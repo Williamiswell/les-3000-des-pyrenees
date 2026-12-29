@@ -4,3 +4,4 @@ originaux/
 .tests/
 *.log
 Thumbs.db
+outil/config.json

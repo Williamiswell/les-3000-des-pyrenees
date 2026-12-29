@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "outil": "node outil/serveur.mjs",
-    "test": "node --test tests/"
+    "test": "node --test"
   },
   "dependencies": {
     "exifr": "^7.1.3",
