@@ -17,11 +17,12 @@ export function dessinerProfil(t, reperes = []) {
     ${reperes.map(r => h`<g class="repere ${r.type}"><line x1="${X(r.m)}" x2="${X(r.m)}" y1="${HT - 6}" y2="${H - B}"/><path d="M${X(r.m)} ${HT - 20}l9 15h-18z"/><title>${r.texte}</title></g>`)}
     <circle cx="${X(m[3])}" cy="${Y(m[2])}" r="8" class="haut"/><g class="lecture" hidden><line y1="${HT}" y2="${H - B}"/><circle r="6"/></g></svg><figcaption>Touche le profil pour lire l’altitude.</figcaption></figure>`;
 }
-export function animerProfil(fig, t, surPoint) {
+export function animerProfil(fig, t, surPoint, libre = () => true) {
   if (!fig) return; const svg = fig.querySelector('svg'), g = fig.querySelector('.lecture'), cap = fig.querySelector('figcaption'), p = t.points.filter(q => q[2] != null), total = p.at(-1)[3] || 1;
   const chemin = fig.querySelector('.trait').getAttribute('d').slice(1).split('L').map(s => s.split(' ').map(Number));
-  const lire = e => { const r = svg.getBoundingClientRect(), d = ((e.clientX - r.left) * L / r.width - G) / (L - G - D) * total; let a = 0, b = p.length - 1; while (a < b) { const m = (a + b) >> 1; if (p[m][3] < d) a = m + 1; else b = m; }
-    g.removeAttribute('hidden'); const [x, y] = chemin[a]; g.querySelector('line').setAttribute('x1', x); g.querySelector('line').setAttribute('x2', x); g.querySelector('circle').setAttribute('cx', x); g.querySelector('circle').setAttribute('cy', y); cap.textContent = `Km ${nb(p[a][3] / 1000, 1)} : ${metres(Math.round(p[a][2]))}`; surPoint(p[a]); };
-  const fin = () => { g.setAttribute('hidden', ''); cap.textContent = 'Touche le profil pour lire l’altitude.'; surPoint(null); };
-  svg.addEventListener('pointerdown', lire); svg.addEventListener('pointermove', lire); svg.addEventListener('pointerleave', fin);
+  const aDistance = d => { let a = 0, b = p.length - 1; while (a < b) { const m = (a + b) >> 1; if (p[m][3] < d) a = m + 1; else b = m; } return a; };
+  const lire = e => { if (e.type === 'pointermove' && !e.buttons && !libre()) return; const r = svg.getBoundingClientRect(), d = ((e.clientX - r.left) * L / r.width - G) / (L - G - D) * total, a = aDistance(d); montrer(a); surPoint(p[a]); };
+  const montrer = a => { g.removeAttribute('hidden'); const [x, y] = chemin[a]; g.querySelector('line').setAttribute('x1', x); g.querySelector('line').setAttribute('x2', x); g.querySelector('circle').setAttribute('cx', x); g.querySelector('circle').setAttribute('cy', y); cap.textContent = `Km ${nb(p[a][3] / 1000, 1)} : ${metres(Math.round(p[a][2]))}`; };
+  svg.addEventListener('pointerdown', lire); svg.addEventListener('pointermove', lire);
+  return { montrer: d => montrer(aDistance(d)) }; // le repère reste où le doigt s'est levé
 }

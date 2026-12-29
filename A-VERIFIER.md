@@ -112,3 +112,9 @@ Balaïtous, Tour de Costérillou, Aiguille d'Ussel, Aiguille Cadier, Frondella n
 ## Cardio
 - FC max : à régler par toi, le GPX ne la donne pas. Sans elle, pas de zones.
 - Zones de la montre (fichier FIT) : lecture écrite et testée sur des données fabriquées, à vérifier avec un vrai fichier FIT Garmin.
+
+## Balisage, météo et satellite
+- Balisage : 150 parcours sur 283 n'ont aucun balisage connu dans OpenStreetMap. À compléter sur le terrain.
+- Sentinel-2 : testé avec un service simulé seulement, à vérifier avec ta vraie instance.
+- Neige vue du ciel : lien vérifié au 30/12/2026 ; Copernicus peut changer ses adresses.
+- Heatmap Strava : sans connexion, Strava renvoie vers sa carte générale. À vérifier avec ton compte.

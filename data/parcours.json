@@ -41,7 +41,27 @@
     "boucle": true,
     "duree": 13915,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0,
+     "balises": []
+    },
+    {
+     "de": 0,
+     "a": 3.6,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Le Pech de Bugarach",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-pic-de-cagire-rando-osm1",
@@ -84,7 +104,14 @@
     "boucle": true,
     "duree": 20421,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-cagire-rando-osm2",
@@ -127,7 +154,14 @@
     "boucle": true,
     "duree": 23918,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-milieu-tapou-rando-osm1",
@@ -177,7 +211,33 @@
     "boucle": true,
     "duree": 45129,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1,
+     "a": 12.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-pic-de-tapou-rando-osm1",
@@ -227,7 +287,33 @@
     "boucle": true,
     "duree": 45535,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1,
+     "a": 12.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-milieu-tapou-rando-osm2",
@@ -277,7 +363,14 @@
     "boucle": true,
     "duree": 45641,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 13.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-pic-de-tapou-rando-osm2",
@@ -327,7 +420,14 @@
     "boucle": true,
     "duree": 46034,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 13.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-estaragne-rando-osm1",
@@ -377,7 +477,14 @@
     "boucle": true,
     "duree": 16417,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 3.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-campbieil-rando-osm1",
@@ -427,7 +534,14 @@
     "boucle": true,
     "duree": 23865,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-carlit-rando-osm1",
@@ -475,7 +589,48 @@
     "boucle": true,
     "duree": 29883,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 5.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 7",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR de Pays",
+       "nom": "Tour du Carlit",
+       "couleurs": [
+        "jaune",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR5 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.4,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-carlit-rando-osm2",
@@ -523,7 +678,48 @@
     "boucle": true,
     "duree": 32441,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.4,
+     "balises": []
+    },
+    {
+     "de": 1.4,
+     "a": 6.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 7",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR de Pays",
+       "nom": "Tour du Carlit",
+       "couleurs": [
+        "jaune",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR5 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.4,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-montcalm-rando-osm1",
@@ -571,7 +767,78 @@
     "boucle": true,
     "duree": 38892,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 8.2,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.2,
+     "a": 8.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-sud-rando-osm1",
@@ -619,7 +886,14 @@
     "boucle": true,
     "duree": 38979,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-robinera-rando-osm1",
@@ -671,7 +945,33 @@
     "boucle": true,
     "duree": 39542,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.6,
+     "a": 9.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-montcalm-rando-osm2",
@@ -719,7 +1019,78 @@
     "boucle": true,
     "duree": 41298,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.3,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.3,
+     "a": 5.6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.6,
+     "a": 8.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.9,
+     "a": 9.2,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.2,
+     "a": 9.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-puigmal-rando-osm1",
@@ -767,7 +1138,33 @@
     "boucle": true,
     "duree": 41312,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 2.8,
+     "balises": []
+    },
+    {
+     "de": 2.8,
+     "a": 6.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.5,
+     "a": 10.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-des-trois-conseillers-rando-osm1",
@@ -815,7 +1212,33 @@
     "boucle": true,
     "duree": 41473,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.7,
+     "a": 11.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-turon-de-neouvielle-rando-osm1",
@@ -863,7 +1286,33 @@
     "boucle": true,
     "duree": 41752,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.7,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-reboul-vidal-rando-osm1",
@@ -911,7 +1360,33 @@
     "boucle": true,
     "duree": 41752,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.7,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-oriental-de-clarabide-rando-osm1",
@@ -959,7 +1434,74 @@
     "boucle": true,
     "duree": 45107,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Camino de la Coma",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 5.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.2,
+     "a": 5.6,
+     "balises": []
+    },
+    {
+     "de": 5.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 11.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-clarabide-rando-osm1",
@@ -1007,7 +1549,74 @@
     "boucle": true,
     "duree": 46004,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Camino de la Coma",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 5.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.2,
+     "a": 5.6,
+     "balises": []
+    },
+    {
+     "de": 5.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 12.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-maubic-ski-c2c49587",
@@ -1058,7 +1667,14 @@
     "boucle": true,
     "duree": 23280,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 5.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-neouvielle-rando-osm1",
@@ -1108,7 +1724,14 @@
     "boucle": true,
     "duree": 26688,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 5.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-sud-rando-osm2",
@@ -1158,7 +1781,14 @@
     "boucle": true,
     "duree": 32124,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-des-trois-conseillers-rando-osm2",
@@ -1208,7 +1838,14 @@
     "boucle": true,
     "duree": 35557,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-turon-de-neouvielle-rando-osm2",
@@ -1258,7 +1895,14 @@
     "boucle": true,
     "duree": 35836,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-reboul-vidal-rando-osm2",
@@ -1308,7 +1952,14 @@
     "boucle": true,
     "duree": 35836,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grande-fache-rando-osm1",
@@ -1360,7 +2011,14 @@
     "boucle": true,
     "duree": 44018,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 13.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grande-fache-rando-osm2",
@@ -1417,7 +2075,52 @@
     "boucle": true,
     "duree": 45380,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 7.6,
+     "balises": []
+    },
+    {
+     "de": 7.6,
+     "a": 8.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.6,
+     "a": 12.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-neouvielle-rando-osm2",
@@ -1469,7 +2172,14 @@
     "boucle": true,
     "duree": 18665,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 3.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-carlit-ski-c2c51803",
@@ -1521,7 +2231,72 @@
     "boucle": true,
     "duree": 24161,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR de Pays",
+       "nom": "Tour du Capcir",
+       "couleurs": [
+        "jaune",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR5 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.2,
+     "a": 13.8,
+     "balises": []
+    },
+    {
+     "de": 13.8,
+     "a": 14.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR de Pays",
+       "nom": "Tour du Capcir",
+       "couleurs": [
+        "jaune",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR5 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-pic-du-taillon-rando-osm1",
@@ -1583,7 +2358,14 @@
     "boucle": true,
     "duree": 27957,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuc-de-molieres-mulleres-rando-osm1",
@@ -1636,7 +2418,14 @@
     "boucle": true,
     "duree": 29341,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tusse-de-remune-rando-osm1",
@@ -1693,7 +2482,14 @@
     "boucle": true,
     "duree": 30533,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-lustou-rando-osm1",
@@ -1746,7 +2542,39 @@
     "boucle": true,
     "duree": 30791,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0,
+     "balises": []
+    },
+    {
+     "de": 0,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 6.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-rabada-rando-osm1",
@@ -1803,7 +2631,14 @@
     "boucle": true,
     "duree": 30886,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tusse-de-remune-rando-osm2",
@@ -1856,7 +2691,14 @@
     "boucle": true,
     "duree": 31008,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gabietou-oriental-rando-osm1",
@@ -1918,7 +2760,14 @@
     "boucle": true,
     "duree": 31052,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-rabada-rando-osm2",
@@ -1971,7 +2820,14 @@
     "boucle": true,
     "duree": 31362,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-de-literole-rando-osm1",
@@ -2024,7 +2880,14 @@
     "boucle": true,
     "duree": 31676,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuc-de-molieres-mulleres-rando-osm2",
@@ -2077,7 +2940,14 @@
     "boucle": true,
     "duree": 32088,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-de-literole-rando-osm1",
@@ -2130,7 +3000,14 @@
     "boucle": true,
     "duree": 33411,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-hito-oriental-du-perdiguere-rando-osm1",
@@ -2187,7 +3064,14 @@
     "boucle": true,
     "duree": 34463,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-de-literole-rando-osm2",
@@ -2240,7 +3124,14 @@
     "boucle": true,
     "duree": 34970,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-perdiguere-rando-osm1",
@@ -2297,7 +3188,14 @@
     "boucle": true,
     "duree": 35821,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-araguells-rando-osm1",
@@ -2350,7 +3248,41 @@
     "boucle": true,
     "duree": 36238,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.6,
+     "balises": []
+    },
+    {
+     "de": 0.6,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 8.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-de-literole-rando-osm2",
@@ -2403,7 +3335,14 @@
     "boucle": true,
     "duree": 36706,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-hito-occidental-du-perdiguere-rando-osm1",
@@ -2460,7 +3399,14 @@
     "boucle": true,
     "duree": 37132,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-alta-de-comalesbienes-rando-osm1",
@@ -2513,7 +3459,14 @@
     "boucle": true,
     "duree": 38069,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-araguells-rando-osm2",
@@ -2566,7 +3519,41 @@
     "boucle": true,
     "duree": 38261,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.6,
+     "balises": []
+    },
+    {
+     "de": 1.6,
+     "a": 2.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.4,
+     "a": 9.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-sotllo-port-de-sullo-rando-osm1",
@@ -2619,7 +3606,91 @@
     "boucle": true,
     "duree": 38379,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6,
+     "a": 7.4,
+     "balises": []
+    },
+    {
+     "de": 7.4,
+     "a": 7.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.8,
+     "a": 8.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuca-de-lliterola-rando-osm1",
@@ -2676,7 +3747,14 @@
     "boucle": true,
     "duree": 39124,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petit-astazou-rando-osm1",
@@ -2733,7 +3811,14 @@
     "boucle": true,
     "duree": 39431,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-batoua-culfreda-rando-osm1",
@@ -2786,7 +3871,117 @@
     "boucle": true,
     "duree": 39808,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.9,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Baricave",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.9,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 10.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-astazou-rando-osm1",
@@ -2843,7 +4038,14 @@
     "boucle": true,
     "duree": 40254,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-culfreda-central-rando-osm1",
@@ -2896,7 +4098,117 @@
     "boucle": true,
     "duree": 40752,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.9,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Baricave",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.9,
+     "a": 1.3,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.3,
+     "a": 2.1,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.1,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 10.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-sotllo-port-de-sullo-rando-osm2",
@@ -2949,7 +4261,91 @@
     "boucle": true,
     "duree": 40786,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.3,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.3,
+     "a": 5.6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.6,
+     "a": 6.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.9,
+     "a": 8.3,
+     "balises": []
+    },
+    {
+     "de": 8.3,
+     "a": 8.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.7,
+     "a": 9.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-culfreda-nord-est-rando-osm1",
@@ -3002,7 +4398,117 @@
     "boucle": true,
     "duree": 41186,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.9,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Baricave",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.9,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Sentier de Péguère",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sentier de Gerbelongue",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Paso de los Caballos - Vielle-Aure",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 10.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-vallibierna-rando-osm1",
@@ -3055,7 +4561,83 @@
     "boucle": true,
     "duree": 42227,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.2,
+     "a": 10.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-montcalm-rando-c2c240995",
@@ -3098,7 +4680,102 @@
     "boucle": true,
     "duree": 42522,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.7,
+     "balises": []
+    },
+    {
+     "de": 8.7,
+     "a": 9.6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.6,
+     "a": 9.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.8,
+     "a": 11.4,
+     "balises": []
+    },
+    {
+     "de": 11.4,
+     "a": 12.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 12.7,
+     "a": 14.7,
+     "balises": []
+    },
+    {
+     "de": 14.7,
+     "a": 16.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 16.9,
+     "a": 18.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-tuca-de-las-culebras-rando-osm1",
@@ -3151,7 +4828,14 @@
     "boucle": true,
     "duree": 43640,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-alta-de-comalesbienes-rando-osm2",
@@ -3204,7 +4888,14 @@
     "boucle": true,
     "duree": 43743,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-des-spijeoles-rando-osm1",
@@ -3257,7 +4948,33 @@
     "boucle": true,
     "duree": 43776,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 10.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-vallibierna-rando-osm2",
@@ -3310,7 +5027,88 @@
     "boucle": true,
     "duree": 44125,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 8.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.1,
+     "a": 8.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.5,
+     "a": 8.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.7,
+     "a": 8.9,
+     "balises": []
+    },
+    {
+     "de": 8.9,
+     "a": 9.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.3,
+     "a": 11.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-antecime-sud-est-du-russell-rando-osm1",
@@ -3363,7 +5161,83 @@
     "boucle": true,
     "duree": 44527,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.9,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-forqueta-rando-osm1",
@@ -3416,7 +5290,85 @@
     "boucle": true,
     "duree": 45395,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 7.7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.7,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.7,
+     "balises": []
+    },
+    {
+     "de": 8.7,
+     "a": 9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9,
+     "a": 9.3,
+     "balises": []
+    },
+    {
+     "de": 9.3,
+     "a": 10.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.7,
+     "a": 11.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-russell-rando-osm1",
@@ -3469,7 +5421,83 @@
     "boucle": true,
     "duree": 45479,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.9,
+     "a": 11.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-taillon-rando-osm2",
@@ -3529,7 +5557,52 @@
     "boucle": true,
     "duree": 45569,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Bujaruelo - Gavarnie",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 3.7,
+     "balises": []
+    },
+    {
+     "de": 3.7,
+     "a": 5.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Bujaruelo - Gavarnie",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.1,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-sud-est-de-la-forqueta-rando-osm1",
@@ -3582,7 +5655,85 @@
     "boucle": true,
     "duree": 45682,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 7.7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.7,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 8.8,
+     "balises": []
+    },
+    {
+     "de": 8.8,
+     "a": 9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9,
+     "a": 9.3,
+     "balises": []
+    },
+    {
+     "de": 9.3,
+     "a": 10.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.7,
+     "a": 11.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-lourde-rocheblave-rando-osm1",
@@ -3635,7 +5786,74 @@
     "boucle": true,
     "duree": 46172,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Camino de la Coma",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 5.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.2,
+     "a": 5.6,
+     "balises": []
+    },
+    {
+     "de": 5.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 12.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-des-spijeoles-rando-osm2",
@@ -3688,7 +5906,33 @@
     "boucle": true,
     "duree": 46341,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 11.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-antecime-sud-est-du-russell-rando-osm2",
@@ -3741,7 +5985,88 @@
     "boucle": true,
     "duree": 46425,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 8.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.1,
+     "a": 8.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.5,
+     "a": 8.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.7,
+     "a": 8.9,
+     "balises": []
+    },
+    {
+     "de": 8.9,
+     "a": 10,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10,
+     "a": 12.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-gourdon-rando-osm1",
@@ -3794,7 +6119,33 @@
     "boucle": true,
     "duree": 46475,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tour-armengaud-rando-osm1",
@@ -3847,7 +6198,74 @@
     "boucle": true,
     "duree": 46768,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 2.2,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Camino de la Coma",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 5.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.2,
+     "a": 5.6,
+     "balises": []
+    },
+    {
+     "de": 5.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 12.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-maubic-rando-osm1",
@@ -3902,7 +6320,14 @@
     "boucle": true,
     "duree": 23751,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-campbieil-rando-c2c787206",
@@ -3947,7 +6372,14 @@
     "boucle": true,
     "duree": 27502,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-estaragne-rando-c2c787206",
@@ -3992,7 +6424,14 @@
     "boucle": true,
     "duree": 27502,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-astazou-rando-osm2",
@@ -4052,7 +6491,14 @@
     "boucle": true,
     "duree": 38572,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petit-astazou-rando-osm2",
@@ -4112,7 +6558,14 @@
     "boucle": true,
     "duree": 38836,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-mont-valier-rando-osm1",
@@ -4163,7 +6616,71 @@
     "boucle": true,
     "duree": 39299,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0,
+     "balises": []
+    },
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 2.6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Pont de Pedrosa - Pla de la Lau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.6,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 5.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Pont de Pedrosa - Pla de la Lau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.5,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-mont-valier-rando-osm2",
@@ -4214,7 +6731,52 @@
     "boucle": true,
     "duree": 41434,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": []
+    },
+    {
+     "de": 1.9,
+     "a": 3.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Pont de Pedrosa - Pla de la Lau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 3.5,
+     "a": 4.4,
+     "balises": []
+    },
+    {
+     "de": 4.4,
+     "a": 6.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Pont de Pedrosa - Pla de la Lau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.4,
+     "a": 9.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gabietou-oriental-rando-osm2",
@@ -4274,7 +6836,14 @@
     "boucle": true,
     "duree": 43994,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 13.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-maubic-rando-osm2",
@@ -4331,7 +6900,14 @@
     "boucle": true,
     "duree": 37811,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-boum-rando-osm1",
@@ -4393,7 +6969,14 @@
     "boucle": true,
     "duree": 26175,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 5.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-casque-du-marbore-rando-osm1",
@@ -4460,7 +7043,14 @@
     "boucle": true,
     "duree": 26273,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-alba-rando-osm1",
@@ -4522,7 +7112,41 @@
     "boucle": true,
     "duree": 26958,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 5.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-le-bondidier-rando-osm1",
@@ -4584,7 +7208,41 @@
     "boucle": true,
     "duree": 28766,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 6.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-sayo-rando-osm1",
@@ -4646,7 +7304,41 @@
     "boucle": true,
     "duree": 29600,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 6.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-alba-rando-osm2",
@@ -4704,7 +7396,68 @@
     "boucle": true,
     "duree": 30354,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.7,
+     "balises": []
+    },
+    {
+     "de": 0.7,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 1.9,
+     "balises": []
+    },
+    {
+     "de": 1.9,
+     "a": 2.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.1,
+     "a": 6.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-boum-rando-osm2",
@@ -4762,7 +7515,14 @@
     "boucle": true,
     "duree": 31031,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-jean-garnier-rando-osm1",
@@ -4824,7 +7584,14 @@
     "boucle": true,
     "duree": 31471,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-cordier-rando-osm1",
@@ -4886,7 +7653,41 @@
     "boucle": true,
     "duree": 31818,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 6.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-jean-garnier-rando-osm2",
@@ -4944,7 +7745,14 @@
     "boucle": true,
     "duree": 31947,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-oriental-des-crabioules-rando-osm1",
@@ -5006,7 +7814,14 @@
     "boucle": true,
     "duree": 33093,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-oriental-des-crabioules-rando-osm2",
@@ -5064,7 +7879,14 @@
     "boucle": true,
     "duree": 33581,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-occidental-des-crabioules-rando-osm1",
@@ -5126,7 +7948,14 @@
     "boucle": true,
     "duree": 34094,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-royo-rando-osm1",
@@ -5188,7 +8017,14 @@
     "boucle": true,
     "duree": 35053,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-occidental-des-crabioules-rando-osm2",
@@ -5246,7 +8082,14 @@
     "boucle": true,
     "duree": 35102,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-maladeta-rando-osm1",
@@ -5313,7 +8156,60 @@
     "boucle": true,
     "duree": 35858,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 9.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-juncadella-rando-osm1",
@@ -5371,7 +8267,41 @@
     "boucle": true,
     "duree": 36167,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.6,
+     "balises": []
+    },
+    {
+     "de": 0.6,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 8.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-juncadella-rando-osm2",
@@ -5429,7 +8359,41 @@
     "boucle": true,
     "duree": 38190,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.6,
+     "balises": []
+    },
+    {
+     "de": 1.6,
+     "a": 2.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.4,
+     "a": 9.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-quayrat-rando-osm1",
@@ -5487,7 +8451,33 @@
     "boucle": true,
     "duree": 40011,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 9.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-tchihatcheff-rando-osm1",
@@ -5545,7 +8535,55 @@
     "boucle": true,
     "duree": 40504,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.5,
+     "balises": []
+    },
+    {
+     "de": 0.5,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 8.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.2,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-argarot-rando-osm1",
@@ -5603,7 +8641,55 @@
     "boucle": true,
     "duree": 40504,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.5,
+     "balises": []
+    },
+    {
+     "de": 0.5,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 8.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.2,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aneto-rando-osm1",
@@ -5670,7 +8756,60 @@
     "boucle": true,
     "duree": 41312,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-maladeta-rando-osm2",
@@ -5733,7 +8872,60 @@
     "boucle": true,
     "duree": 42188,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 2.9,
+     "balises": []
+    },
+    {
+     "de": 2.9,
+     "a": 3.3,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 3.3,
+     "a": 6,
+     "balises": []
+    },
+    {
+     "de": 6,
+     "a": 8.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.8,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-eriste-sud-rando-osm1",
@@ -5791,7 +8983,52 @@
     "boucle": true,
     "duree": 42338,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 1.1,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.1,
+     "a": 1.7,
+     "balises": []
+    },
+    {
+     "de": 1.7,
+     "a": 6.7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "PR-HU 51",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.7,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-pic-d-eriste-rando-osm1",
@@ -5849,7 +9086,52 @@
     "boucle": true,
     "duree": 42409,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 1.1,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.1,
+     "a": 1.7,
+     "balises": []
+    },
+    {
+     "de": 1.7,
+     "a": 6.7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "PR-HU 51",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.7,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-verdaguer-rando-osm1",
@@ -5907,7 +9189,28 @@
     "boucle": true,
     "duree": 42573,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.4,
+     "balises": []
+    },
+    {
+     "de": 8.4,
+     "a": 9.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-grand-quayrat-rando-osm2",
@@ -5965,7 +9268,33 @@
     "boucle": true,
     "duree": 42577,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-eriste-sud-rando-osm2",
@@ -6023,7 +9352,28 @@
     "boucle": true,
     "duree": 42696,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "PR-HU 51",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 10.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-pic-d-eriste-rando-osm2",
@@ -6081,7 +9431,28 @@
     "boucle": true,
     "duree": 42766,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "PR-HU 51",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 10.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pique-d-estats-rando-osm1",
@@ -6139,7 +9510,28 @@
     "boucle": true,
     "duree": 42839,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.4,
+     "balises": []
+    },
+    {
+     "de": 8.4,
+     "a": 9.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-epaule-de-l-aneto-rando-osm1",
@@ -6206,7 +9598,60 @@
     "boucle": true,
     "duree": 42918,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-casque-du-marbore-rando-osm2",
@@ -6271,7 +9716,52 @@
     "boucle": true,
     "duree": 43885,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Bujaruelo - Gavarnie",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 3.7,
+     "balises": []
+    },
+    {
+     "de": 3.7,
+     "a": 5.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Bujaruelo - Gavarnie",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.1,
+     "a": 10.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-frondella-centrale-rando-osm1",
@@ -6334,7 +9824,52 @@
     "boucle": true,
     "duree": 46146,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 3.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 3.3,
+     "a": 4.1,
+     "balises": []
+    },
+    {
+     "de": 4.1,
+     "a": 10.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.5,
+     "a": 12.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-tchihatcheff-rando-osm2",
@@ -6392,7 +9927,41 @@
     "boucle": true,
     "duree": 46411,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.6,
+     "balises": []
+    },
+    {
+     "de": 0.6,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-argarot-rando-osm2",
@@ -6450,7 +10019,41 @@
     "boucle": true,
     "duree": 46411,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.6,
+     "balises": []
+    },
+    {
+     "de": 0.6,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gabietou-occidental-rando-osm1",
@@ -6508,7 +10111,60 @@
     "boucle": true,
     "duree": 46696,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 1.2,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Camino de Artica Fiasta y Camino de Fabatons",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.2,
+     "a": 3.6,
+     "balises": []
+    },
+    {
+     "de": 3.6,
+     "a": 6.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.7,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-tourrat-rando-osm1",
@@ -6568,7 +10224,14 @@
     "boucle": true,
     "duree": 24828,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-frondella-centrale-rando-osm2",
@@ -6635,7 +10298,33 @@
     "boucle": true,
     "duree": 38320,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-frondella-rando-osm1",
@@ -6702,7 +10391,33 @@
     "boucle": true,
     "duree": 38998,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 9.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-frondella-rando-osm2",
@@ -6769,7 +10484,47 @@
     "boucle": true,
     "duree": 40494,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.9,
+     "a": 1.6,
+     "balises": []
+    },
+    {
+     "de": 1.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 10.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gabietou-occidental-rando-osm2",
@@ -6831,7 +10586,33 @@
     "boucle": true,
     "duree": 42641,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": []
+    },
+    {
+     "de": 1.9,
+     "a": 5.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.1,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-le-bondidier-rando-osm2",
@@ -6894,7 +10675,28 @@
     "boucle": true,
     "duree": 26219,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 5.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-sayo-rando-osm2",
@@ -6957,7 +10759,28 @@
     "boucle": true,
     "duree": 27053,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-cordier-rando-osm2",
@@ -7020,7 +10843,28 @@
     "boucle": true,
     "duree": 29283,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 6.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aneto-rando-osm2",
@@ -7088,7 +10932,28 @@
     "boucle": true,
     "duree": 31143,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 6.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-epaule-de-l-aneto-rando-osm2",
@@ -7156,7 +11021,28 @@
     "boucle": true,
     "duree": 32761,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-tourrat-rando-osm2",
@@ -7218,7 +11104,14 @@
     "boucle": true,
     "duree": 38888,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gendarme-d-alba-rando-osm1",
@@ -7280,7 +11173,41 @@
     "boucle": true,
     "duree": 27694,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 5.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-midi-d-ossau-rando-osm1",
@@ -7334,7 +11261,33 @@
     "boucle": true,
     "duree": 29711,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 2.7,
+     "balises": []
+    },
+    {
+     "de": 2.7,
+     "a": 5.6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Tour du Pic du Midi d'Ossau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.6,
+     "a": 7.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-gendarme-d-alba-rando-osm2",
@@ -7392,7 +11345,68 @@
     "boucle": true,
     "duree": 31089,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.7,
+     "balises": []
+    },
+    {
+     "de": 0.7,
+     "a": 1.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.4,
+     "a": 1.9,
+     "balises": []
+    },
+    {
+     "de": 1.9,
+     "a": 2.1,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.1,
+     "a": 6.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-midi-d-ossau-rando-osm2",
@@ -7446,7 +11460,33 @@
     "boucle": true,
     "duree": 31360,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Tour du Pic du Midi d'Ossau",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.4,
+     "a": 8.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-navarro-rando-osm1",
@@ -7508,7 +11548,14 @@
     "boucle": true,
     "duree": 32446,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-navarro-rando-osm2",
@@ -7566,7 +11613,14 @@
     "boucle": true,
     "duree": 32921,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pico-de-comaloforno-rando-osm1",
@@ -7624,7 +11678,48 @@
     "boucle": true,
     "duree": 33871,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 7.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-mamy-rando-osm1",
@@ -7682,7 +11777,14 @@
     "boucle": true,
     "duree": 34149,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-balaitous-rando-osm1",
@@ -7745,7 +11847,14 @@
     "boucle": true,
     "duree": 34582,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-lacq-rando-osm1",
@@ -7803,7 +11912,14 @@
     "boucle": true,
     "duree": 35060,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-mamy-rando-osm2",
@@ -7865,7 +11981,14 @@
     "boucle": true,
     "duree": 35138,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-maupas-rando-osm1",
@@ -7923,7 +12046,14 @@
     "boucle": true,
     "duree": 35551,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-lacq-rando-osm2",
@@ -7985,7 +12115,14 @@
     "boucle": true,
     "duree": 36061,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pico-de-comaloforno-rando-osm2",
@@ -8043,7 +12180,48 @@
     "boucle": true,
     "duree": 36419,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.2,
+     "balises": []
+    },
+    {
+     "de": 1.2,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-del-mig-sud-jolis-rando-osm1",
@@ -8101,7 +12279,48 @@
     "boucle": true,
     "duree": 36447,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 8.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-del-mig-nord-simo-rando-osm1",
@@ -8159,7 +12378,48 @@
     "boucle": true,
     "duree": 36748,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 8.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-balaitous-rando-osm2",
@@ -8222,7 +12482,14 @@
     "boucle": true,
     "duree": 36767,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-maupas-rando-osm2",
@@ -8284,7 +12551,14 @@
     "boucle": true,
     "duree": 38797,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-del-mig-sud-jolis-rando-osm2",
@@ -8342,7 +12616,48 @@
     "boucle": true,
     "duree": 38996,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.2,
+     "balises": []
+    },
+    {
+     "de": 1.2,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-del-mig-nord-simo-rando-osm2",
@@ -8400,7 +12715,48 @@
     "boucle": true,
     "duree": 39285,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.2,
+     "balises": []
+    },
+    {
+     "de": 1.2,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 9.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-verdaguer-rando-osm2",
@@ -8458,7 +12814,91 @@
     "boucle": true,
     "duree": 39413,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6,
+     "a": 7.4,
+     "balises": []
+    },
+    {
+     "de": 7.4,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pique-d-estats-rando-osm2",
@@ -8516,7 +12956,91 @@
     "boucle": true,
     "duree": 40272,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6,
+     "a": 7.4,
+     "balises": []
+    },
+    {
+     "de": 7.4,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-nord-rando-osm1",
@@ -8574,7 +13098,48 @@
     "boucle": true,
     "duree": 40351,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Aran Pirineos. Camino de Santiago",
+       "couleurs": [
+        "bleu"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 17",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-besiberri-nord-rando-osm2",
@@ -8632,7 +13197,14 @@
     "boucle": true,
     "duree": 41472,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-gabarro-rando-osm1",
@@ -8690,7 +13262,91 @@
     "boucle": true,
     "duree": 41564,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6,
+     "a": 7.4,
+     "balises": []
+    },
+    {
+     "de": 7.4,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuca-du-col-de-coronas-rando-osm1",
@@ -8757,7 +13413,60 @@
     "boucle": true,
     "duree": 41638,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-daviu-rando-osm1",
@@ -8824,7 +13533,60 @@
     "boucle": true,
     "duree": 42179,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-coronas-rando-osm1",
@@ -8891,7 +13653,60 @@
     "boucle": true,
     "duree": 42405,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-escudier-rando-osm1",
@@ -8958,7 +13773,60 @@
     "boucle": true,
     "duree": 42554,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuca-de-las-culebras-rando-osm2",
@@ -9016,7 +13884,83 @@
     "boucle": true,
     "duree": 42737,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.2,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-rodo-de-canalbona-rando-osm1",
@@ -9074,7 +14018,110 @@
     "boucle": true,
     "duree": 43509,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - Marc",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 4.7,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 4.7,
+     "a": 6,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6,
+     "a": 7.4,
+     "balises": []
+    },
+    {
+     "de": 7.4,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "La Molinasa - L'Artigue",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.3,
+     "balises": []
+    },
+    {
+     "de": 8.3,
+     "a": 8.5,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.5,
+     "a": 9.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-sud-ouest-du-russell-rando-osm1",
@@ -9132,7 +14179,55 @@
     "boucle": true,
     "duree": 43749,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.5,
+     "balises": []
+    },
+    {
+     "de": 0.5,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 9.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.8,
+     "a": 13,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-gabarro-rando-osm2",
@@ -9190,7 +14285,33 @@
     "boucle": true,
     "duree": 44143,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.4,
+     "balises": []
+    },
+    {
+     "de": 8.4,
+     "a": 9.2,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.2,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-milieu-rando-osm1",
@@ -9257,7 +14378,60 @@
     "boucle": true,
     "duree": 44338,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 0.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Transfronterizo",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.8,
+     "a": 3.5,
+     "balises": []
+    },
+    {
+     "de": 3.5,
+     "a": 6.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.3,
+     "a": 12,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-sud-du-russell-rando-osm1",
@@ -9315,7 +14489,83 @@
     "boucle": true,
     "duree": 44776,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.9,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-dent-de-llardana-rando-osm1",
@@ -9373,7 +14623,85 @@
     "boucle": true,
     "duree": 45387,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 7.7,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.7,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.7,
+     "balises": []
+    },
+    {
+     "de": 8.7,
+     "a": 9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9,
+     "a": 9.3,
+     "balises": []
+    },
+    {
+     "de": 9.3,
+     "a": 9.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.6,
+     "a": 11.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-cadier-rando-osm1",
@@ -9441,7 +14769,52 @@
     "boucle": true,
     "duree": 45800,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 3.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 3.3,
+     "a": 4.1,
+     "balises": []
+    },
+    {
+     "de": 4.1,
+     "a": 10.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.5,
+     "a": 12.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-rodo-de-canalbona-rando-osm2",
@@ -9499,7 +14872,33 @@
     "boucle": true,
     "duree": 46087,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.3,
+     "balises": []
+    },
+    {
+     "de": 8.3,
+     "a": 9.2,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "Porta del Cel",
+       "couleurs": [
+        "noir",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.2,
+     "a": 9.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-belloc-sud-rando-osm1",
@@ -9557,7 +14956,33 @@
     "boucle": true,
     "duree": 46338,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 11.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-belloc-centrale-rando-osm1",
@@ -9615,7 +15040,33 @@
     "boucle": true,
     "duree": 46436,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 11.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-sud-du-russell-rando-osm2",
@@ -9673,7 +15124,88 @@
     "boucle": true,
     "duree": 46675,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 8.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.1,
+     "a": 8.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.5,
+     "a": 8.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.7,
+     "a": 8.9,
+     "balises": []
+    },
+    {
+     "de": 8.9,
+     "a": 10,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10,
+     "a": 12.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-belloc-rando-osm1",
@@ -9731,7 +15263,33 @@
     "boucle": true,
     "duree": 46796,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 5.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.8,
+     "a": 11.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-cadier-rando-osm2",
@@ -9803,7 +15361,33 @@
     "boucle": true,
     "duree": 37974,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 9.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-frondella-nord-rando-osm1",
@@ -9870,7 +15454,33 @@
     "boucle": true,
     "duree": 39033,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.8,
+     "balises": []
+    },
+    {
+     "de": 0.8,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 9.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-frondella-nord-rando-osm2",
@@ -9937,7 +15547,47 @@
     "boucle": true,
     "duree": 40529,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.9,
+     "a": 1.6,
+     "balises": []
+    },
+    {
+     "de": 1.6,
+     "a": 8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8,
+     "a": 10.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuca-du-col-de-coronas-rando-osm2",
@@ -10005,7 +15655,28 @@
     "boucle": true,
     "duree": 31480,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-daviu-rando-osm2",
@@ -10073,7 +15744,28 @@
     "boucle": true,
     "duree": 32022,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-coronas-rando-osm2",
@@ -10141,7 +15833,28 @@
     "boucle": true,
     "duree": 32248,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-escudier-rando-osm2",
@@ -10209,7 +15922,28 @@
     "boucle": true,
     "duree": 32398,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-milieu-rando-osm2",
@@ -10277,7 +16011,28 @@
     "boucle": true,
     "duree": 34180,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.5",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 7.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-taillon-rando-c2c54516",
@@ -10338,7 +16093,14 @@
     "boucle": true,
     "duree": 22332,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-midi-de-bigorre-rando-osm1",
@@ -10381,7 +16143,14 @@
     "boucle": true,
     "duree": 21000,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-anie-rando-osm2",
@@ -10430,7 +16199,50 @@
     "boucle": true,
     "duree": 21921,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 1.8,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Barétous - Tête Sauvage",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 1.9,
+     "balises": []
+    },
+    {
+     "de": 1.9,
+     "a": 2.5,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Barétous - Tête Sauvage",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.5,
+     "a": 6.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-midi-de-bigorre-rando-osm2",
@@ -10473,7 +16285,14 @@
     "boucle": true,
     "duree": 22264,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-de-pondiellos-rando-osm1",
@@ -10521,7 +16340,14 @@
     "boucle": true,
     "duree": 23914,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-arnales-rando-osm1",
@@ -10569,7 +16395,14 @@
     "boucle": true,
     "duree": 24547,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-bugarach-rando-osm2",
@@ -10612,7 +16445,65 @@
     "boucle": true,
     "duree": 24580,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.6,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Sources de la Salz",
+       "couleurs": [
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR",
+       "nom": "Fleur de Sel",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.6,
+     "a": 4.1,
+     "balises": []
+    },
+    {
+     "de": 4.1,
+     "a": 5.5,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Le Pech de Bugarach",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.5,
+     "a": 5.9,
+     "balises": []
+    },
+    {
+     "de": 5.9,
+     "a": 7.4,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Le Pech de Bugarach",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-antecime-nord-d-algas-rando-osm1",
@@ -10660,7 +16551,14 @@
     "boucle": true,
     "duree": 24905,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-algas-rando-osm1",
@@ -10708,7 +16606,14 @@
     "boucle": true,
     "duree": 24984,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-argualas-rando-osm1",
@@ -10756,7 +16661,14 @@
     "boucle": true,
     "duree": 25060,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-garmo-negro-rando-osm1",
@@ -10804,7 +16716,14 @@
     "boucle": true,
     "duree": 25479,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-anie-ski-c2c439201",
@@ -10852,7 +16771,14 @@
     "boucle": true,
     "duree": 25805,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-central-rando-osm1",
@@ -10900,7 +16826,14 @@
     "boucle": true,
     "duree": 26537,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tour-du-marbore-rando-osm1",
@@ -10967,7 +16900,14 @@
     "boucle": true,
     "duree": 26805,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-occidental-rando-osm1",
@@ -11015,7 +16955,14 @@
     "boucle": true,
     "duree": 27352,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 5.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-puigmal-rando-osm2",
@@ -11063,7 +17010,28 @@
     "boucle": true,
     "duree": 29171,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.2,
+     "a": 8.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-estaragne-rando-osm2",
@@ -11113,7 +17081,14 @@
     "boucle": true,
     "duree": 29941,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-anie-rando-osm1",
@@ -11156,7 +17131,14 @@
     "boucle": true,
     "duree": 30214,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-hito-oriental-du-perdiguere-rando-osm2",
@@ -11209,7 +17191,14 @@
     "boucle": true,
     "duree": 31116,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-serre-mourene-rando-osm2",
@@ -11271,7 +17260,14 @@
     "boucle": true,
     "duree": 31901,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-perdiguere-rando-osm2",
@@ -11324,7 +17320,14 @@
     "boucle": true,
     "duree": 32486,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-epaule-du-marbore-rando-osm1",
@@ -11391,7 +17394,14 @@
     "boucle": true,
     "duree": 33668,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-hito-occidental-du-perdiguere-rando-osm2",
@@ -11444,7 +17454,14 @@
     "boucle": true,
     "duree": 33797,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-occidental-de-la-cascade-rando-osm1",
@@ -11511,7 +17528,14 @@
     "boucle": true,
     "duree": 34566,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-port-de-la-pez-rando-osm1",
@@ -11569,7 +17593,14 @@
     "boucle": true,
     "duree": 35158,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-pez-rando-osm1",
@@ -11627,7 +17658,14 @@
     "boucle": true,
     "duree": 35365,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tuca-de-lliterola-rando-osm2",
@@ -11680,7 +17718,14 @@
     "boucle": true,
     "duree": 35789,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-brulle-cascade-centrale-rando-osm1",
@@ -11742,7 +17787,14 @@
     "boucle": true,
     "duree": 36390,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-royo-rando-osm2",
@@ -11795,7 +17847,14 @@
     "boucle": true,
     "duree": 36960,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-campbieil-rando-osm2",
@@ -11845,7 +17904,14 @@
     "boucle": true,
     "duree": 37390,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-de-pondiellos-rando-osm2",
@@ -11893,7 +17959,14 @@
     "boucle": true,
     "duree": 37700,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-oriental-de-la-cascade-rando-osm1",
@@ -11960,7 +18033,14 @@
     "boucle": true,
     "duree": 37712,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-occidental-rando-osm2",
@@ -12008,7 +18088,14 @@
     "boucle": true,
     "duree": 38057,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-l-abeille-rando-osm1",
@@ -12061,7 +18148,14 @@
     "boucle": true,
     "duree": 38128,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-arnales-rando-osm2",
@@ -12109,7 +18203,14 @@
     "boucle": true,
     "duree": 38304,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-de-las-olas-rando-osm1",
@@ -12166,7 +18267,91 @@
     "boucle": true,
     "duree": 38426,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 1.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.9,
+     "a": 2.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.4,
+     "a": 6.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.2,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 8.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-central-rando-osm2",
@@ -12214,7 +18399,14 @@
     "boucle": true,
     "duree": 38849,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-garmo-negro-rando-osm2",
@@ -12262,7 +18454,14 @@
     "boucle": true,
     "duree": 39265,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-marbore-rando-osm1",
@@ -12329,7 +18528,14 @@
     "boucle": true,
     "duree": 39355,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-oriental-rando-osm1",
@@ -12377,7 +18583,14 @@
     "boucle": true,
     "duree": 39561,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-marcos-feliu-rando-osm1",
@@ -12435,7 +18648,14 @@
     "boucle": true,
     "duree": 40089,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-robinera-rando-osm2",
@@ -12483,7 +18703,14 @@
     "boucle": true,
     "duree": 40162,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-antecime-nord-d-algas-rando-osm2",
@@ -12531,7 +18758,14 @@
     "boucle": true,
     "duree": 40557,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-algas-rando-osm2",
@@ -12579,7 +18813,14 @@
     "boucle": true,
     "duree": 40637,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-enfer-oriental-rando-osm2",
@@ -12627,7 +18868,41 @@
     "boucle": true,
     "duree": 40701,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 0.3,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Sallent de Gállego - Sallent de Gállego",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      },
+      {
+       "type": "PR espagnol",
+       "nom": "Sallent de Gállego - Hoz de Jaca",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.3,
+     "a": 9.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-d-argualas-rando-osm2",
@@ -12675,7 +18950,14 @@
     "boucle": true,
     "duree": 40712,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-centrale-nord-ouest-de-lezat-rando-osm1",
@@ -12733,7 +19015,14 @@
     "boucle": true,
     "duree": 40745,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-superieure-de-lezat-rando-osm1",
@@ -12791,7 +19080,14 @@
     "boucle": true,
     "duree": 40802,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-munia-rando-osm1",
@@ -12848,7 +19144,33 @@
     "boucle": true,
     "duree": 41094,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 10,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-maou-rando-osm1",
@@ -12913,7 +19235,14 @@
     "boucle": true,
     "duree": 41127,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petit-batchimale-rando-osm1",
@@ -12971,7 +19300,14 @@
     "boucle": true,
     "duree": 41301,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tour-du-marbore-rando-osm2",
@@ -13036,7 +19372,14 @@
     "boucle": true,
     "duree": 41345,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-centrale-sud-est-de-lezat-rando-osm1",
@@ -13094,7 +19437,14 @@
     "boucle": true,
     "duree": 41697,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-centrale-nord-ouest-de-lezat-rando-osm2",
@@ -13156,7 +19506,14 @@
     "boucle": true,
     "duree": 41826,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-piton-sud-ouest-du-cylindre-rando-osm1",
@@ -13223,7 +19580,14 @@
     "boucle": true,
     "duree": 41852,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.7,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-superieure-de-lezat-rando-osm2",
@@ -13285,7 +19649,14 @@
     "boucle": true,
     "duree": 41884,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petite-munia-rando-osm1",
@@ -13342,7 +19713,33 @@
     "boucle": true,
     "duree": 41926,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.6,
+     "a": 10.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-inferieure-de-lezat-rando-osm1",
@@ -13400,7 +19797,14 @@
     "boucle": true,
     "duree": 42035,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-baudrimont-sud-est-rando-osm1",
@@ -13462,7 +19866,91 @@
     "boucle": true,
     "duree": 42077,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 1.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 2.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.4,
+     "a": 6.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.1,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 9.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-badet-rando-osm1",
@@ -13527,7 +20015,14 @@
     "boucle": true,
     "duree": 42119,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-lezat-rando-osm1",
@@ -13580,7 +20075,14 @@
     "boucle": true,
     "duree": 42519,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-doigt-du-mont-perdu-rando-osm1",
@@ -13647,7 +20149,14 @@
     "boucle": true,
     "duree": 42570,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-lezat-rando-osm2",
@@ -13704,7 +20213,14 @@
     "boucle": true,
     "duree": 42667,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-del-ibon-rando-osm1",
@@ -13762,7 +20278,14 @@
     "boucle": true,
     "duree": 42750,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-centrale-sud-est-de-lezat-rando-osm2",
@@ -13824,7 +20347,14 @@
     "boucle": true,
     "duree": 42779,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-inferieure-de-lezat-rando-osm2",
@@ -13886,7 +20416,14 @@
     "boucle": true,
     "duree": 43121,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-cylindre-du-marbore-rando-osm1",
@@ -13953,7 +20490,14 @@
     "boucle": true,
     "duree": 43580,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-oriental-de-clarabide-rando-osm2",
@@ -14006,7 +20550,14 @@
     "boucle": true,
     "duree": 43669,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-du-port-de-la-pez-rando-osm2",
@@ -14064,7 +20615,27 @@
     "boucle": true,
     "duree": 44096,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Val d'Aube 8",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.2,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-ledormeur-rando-osm1",
@@ -14122,7 +20693,14 @@
     "boucle": true,
     "duree": 44097,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 9.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-badet-rando-osm1",
@@ -14187,7 +20765,14 @@
     "boucle": true,
     "duree": 44110,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-lourde-rocheblave-rando-osm2",
@@ -14240,7 +20825,14 @@
     "boucle": true,
     "duree": 44270,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-pez-rando-osm2",
@@ -14298,7 +20890,27 @@
     "boucle": true,
     "duree": 44304,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": [
+      {
+       "type": "PR",
+       "nom": "Val d'Aube 8",
+       "couleurs": [
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.2,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-clarabide-rando-osm2",
@@ -14351,7 +20963,14 @@
     "boucle": true,
     "duree": 44565,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-serre-mourene-rando-osm1",
@@ -14408,7 +21027,33 @@
     "boucle": true,
     "duree": 44600,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.1,
+     "balises": []
+    },
+    {
+     "de": 0.1,
+     "a": 1.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 10.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-tour-armengaud-rando-osm2",
@@ -14461,7 +21106,14 @@
     "boucle": true,
     "duree": 44855,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-mont-perdu-rando-osm1",
@@ -14528,7 +21180,14 @@
     "boucle": true,
     "duree": 44860,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-la-munia-rando-osm2",
@@ -14581,7 +21240,14 @@
     "boucle": true,
     "duree": 44902,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petit-vignemale-rando-osm2",
@@ -14643,7 +21309,33 @@
     "boucle": true,
     "duree": 44940,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.5,
+     "balises": []
+    },
+    {
+     "de": 10.5,
+     "a": 10.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.7,
+     "a": 12,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-pavots-rando-osm1",
@@ -14701,7 +21393,104 @@
     "boucle": true,
     "duree": 45611,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1.8,
+     "balises": []
+    },
+    {
+     "de": 1.8,
+     "a": 5.4,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.4,
+     "a": 5.8,
+     "balises": []
+    },
+    {
+     "de": 5.8,
+     "a": 7.3,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Eriste – Refugio Ángel Orús o El Forcau",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.3,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 8.3,
+     "balises": []
+    },
+    {
+     "de": 8.3,
+     "a": 8.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.5,
+     "a": 8.9,
+     "balises": []
+    },
+    {
+     "de": 8.9,
+     "a": 9.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.2",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.8,
+     "a": 11.3,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-grand-batchimale-pic-schrader-rando-osm1",
@@ -14759,7 +21548,14 @@
     "boucle": true,
     "duree": 45713,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petite-munia-rando-osm2",
@@ -14812,7 +21608,14 @@
     "boucle": true,
     "duree": 45733,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-des-gourgs-blancs-rando-osm1",
@@ -14865,7 +21668,14 @@
     "boucle": true,
     "duree": 45813,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-de-gias-rando-osm1",
@@ -14918,7 +21728,14 @@
     "boucle": true,
     "duree": 45849,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-gourdon-rando-osm2",
@@ -14971,7 +21788,14 @@
     "boucle": true,
     "duree": 45897,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-long-rando-osm1",
@@ -15036,7 +21860,14 @@
     "boucle": true,
     "duree": 46192,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 12.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-soum-de-ramond-pic-d-anisclo-rando-osm1",
@@ -15098,7 +21929,91 @@
     "boucle": true,
     "duree": 46218,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 1,
+     "balises": []
+    },
+    {
+     "de": 1,
+     "a": 1.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 2.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 2.4,
+     "a": 6.1,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 6.1,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 10.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-piton-sud-ouest-du-cylindre-rando-osm2",
@@ -15165,7 +22080,14 @@
     "boucle": true,
     "duree": 46298,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 10.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-de-las-olas-rando-osm2",
@@ -15218,7 +22140,83 @@
     "boucle": true,
     "duree": 46585,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 4.6,
+     "balises": []
+    },
+    {
+     "de": 4.6,
+     "a": 5,
+     "balises": [
+      {
+       "type": "PR espagnol",
+       "nom": "Bielsa - Refugio de Ronatiza | Bielsa - Tella",
+       "couleurs": [
+        "blanc",
+        "jaune"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5,
+     "a": 5.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 5.5,
+     "a": 9.3,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.3,
+     "a": 10.7,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11.9",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.7,
+     "a": 11.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-doigt-du-mont-perdu-rando-osm2",
@@ -15285,7 +22283,14 @@
     "boucle": true,
     "duree": 46687,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 11,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-maou-rando-osm2",
@@ -15350,7 +22355,14 @@
     "boucle": true,
     "duree": 24190,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-badet-rando-osm2",
@@ -15415,7 +22427,14 @@
     "boucle": true,
     "duree": 25182,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.2,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-aiguille-badet-rando-osm2",
@@ -15480,7 +22499,14 @@
     "boucle": true,
     "duree": 27173,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pointe-reboul-vidal-ski-c2c277821",
@@ -15533,7 +22559,14 @@
     "boucle": true,
     "duree": 27934,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-turon-de-neouvielle-ski-c2c277821",
@@ -15586,7 +22619,14 @@
     "boucle": true,
     "duree": 28026,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.4,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-pic-long-rando-osm2",
@@ -15651,7 +22691,14 @@
     "boucle": true,
     "duree": 29255,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 6.9,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-dent-d-estibere-male-rando-osm1",
@@ -15716,7 +22763,14 @@
     "boucle": true,
     "duree": 32798,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.5,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-dent-d-estibere-male-rando-osm2",
@@ -15781,7 +22835,14 @@
     "boucle": true,
     "duree": 36188,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 8.6,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-petit-vignemale-rando-osm1",
@@ -15833,7 +22894,52 @@
     "boucle": true,
     "duree": 42176,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.4,
+     "balises": []
+    },
+    {
+     "de": 0.4,
+     "a": 3.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 3.5,
+     "a": 3.7,
+     "balises": []
+    },
+    {
+     "de": 3.7,
+     "a": 11.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 11.9,
+     "a": 12.8,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-canigou-rando-osm1",
@@ -15880,7 +22986,90 @@
     "boucle": true,
     "duree": 42433,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 3.6,
+     "balises": []
+    },
+    {
+     "de": 3.6,
+     "a": 7.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.2,
+     "a": 7.6,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Col de Malrems - Prades",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.6,
+     "a": 8.1,
+     "balises": []
+    },
+    {
+     "de": 8.1,
+     "a": 9.2,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Col de Malrems - Prades",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 9.2,
+     "a": 11.8,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR1 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-canigou-rando-osm2",
@@ -15927,7 +23116,76 @@
     "boucle": true,
     "duree": 42563,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 7.2,
+     "balises": []
+    },
+    {
+     "de": 7.2,
+     "a": 7.5,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Col de Malrems - Prades",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.5,
+     "a": 7.8,
+     "balises": []
+    },
+    {
+     "de": 7.8,
+     "a": 8.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 10",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      },
+      {
+       "type": "Sentier balisé",
+       "nom": "Col de Malrems - Prades",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 8.4,
+     "a": 10.9,
+     "balises": [
+      {
+       "type": "Sentier balisé",
+       "nom": "El Camí IT1TR1 El Camí Capçaler: de Salzes a Balaguer",
+       "couleurs": [
+        "rouge"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "p-epaule-du-marbore-rando-osm2",
@@ -15992,7 +23250,14 @@
     "boucle": true,
     "duree": 46598,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 14.1,
+     "balises": []
+    }
+   ]
   },
   {
    "id": "p-punta-de-las-escaleras-rando-osm1",
@@ -16055,7 +23320,71 @@
     "boucle": true,
     "duree": 45118,
     "dureeEstimee": true
-   }
+   },
+   "balisage": [
+    {
+     "de": 0,
+     "a": 0.2,
+     "balises": []
+    },
+    {
+     "de": 0.2,
+     "a": 0.4,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 0.4,
+     "a": 3.4,
+     "balises": []
+    },
+    {
+     "de": 3.4,
+     "a": 7.9,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 7.9,
+     "a": 8.9,
+     "balises": []
+    },
+    {
+     "de": 8.9,
+     "a": 10.8,
+     "balises": [
+      {
+       "type": "GR",
+       "nom": "GR 11",
+       "couleurs": [
+        "blanc",
+        "rouge"
+       ]
+      }
+     ]
+    },
+    {
+     "de": 10.8,
+     "a": 13.1,
+     "balises": []
+    }
+   ]
   }
  ],
  "recherches": {

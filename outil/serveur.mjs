@@ -1,6 +1,6 @@
 // Outil d'ajout, accessible seulement depuis ce PC (127.0.0.1).
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { spawn } from 'node:child_process';
-import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs'; import * as C from './cardio.mjs';
+import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs'; import * as C from './cardio.mjs'; import { relever } from './meteo.mjs'; import { baliser } from './balisage.mjs';
 const PORT = +(process.env.LES3000_PORT ?? 3300), MAX = 150 * 1048576;
 const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', webmanifest: 'application/manifest+json', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8', gpx: 'application/gpx+xml' };
 const attente = new Map(); // fichiers déposés mais pas encore enregistrés
@@ -43,6 +43,7 @@ const API = {
     const { r } = S.analyser(trace, { genre: 'sortie', activite: c.activite, ancien }); if (c.trace) exiger(!(r.alertes.length || r.perdus?.length) || c.confirme, 'Les alertes doivent être confirmées.');
     const id = ancien?.id ?? `${(r.stats.debut ?? new Date().toISOString()).slice(0, 10)}-${S.slug(c.nom)}-${S.nouvelId().slice(0, 4)}`;
     const refusees = new Set(c.sommetsRetires ?? []), s = { id, nom: texte(c.nom), activite: c.activite, date: r.stats.debut ?? jour(c.date), sommets: r.atteints.map(a => a.id).filter(i => !refusees.has(i)), recit: texte(c.recit, 8000), stats: r.stats, photos: enregistrerPhotos(c.photos, ancien?.photos ?? [], trace, +c.decalage || 0), ...(ancien?.cardioPublic && !c.trace ? { cardioPublic: true } : {}) };
+    const meteo = c.trace || !ancien?.meteo ? await relever(trace).catch(e => { console.log('Météo non récupérée :', e.message); return null; }) : ancien.meteo; if (meteo) s.meteo = meteo;
     if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) { S.jeter(...S.fichiersTrace(id)); C.oublier(id); } S.ecrireTrace(id, trace, s.nom); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
     S.ecrireJson('sorties.json', ancien ? l.map(x => x.id === id ? s : x) : [...l, s]); purger([c.trace, ...(c.photos ?? []).map(p => p.jeton)]); return s;
   },
@@ -60,7 +61,8 @@ const API = {
     // accès : si la trace change, le parking est celui du nouveau départ et redevient « à vérifier », sauf choix de ma part
     const va = c.trace ? null : ancien?.acces, pt = trace.points[0], note = texte(c.accesNote, 600), memeNote = va && note === (va.notes ?? []).join(' '), choixAcces = ['libre', 'verifier', 'reglemente'].includes(c.acces) ? c.acces : null;
     const acces = { parking: texte(c.depart) || va?.parking || null, route: va?.route ?? null, lat: va?.lat ?? +pt.lat.toFixed(5), lon: va?.lon ?? +pt.lon.toFixed(5), altitude: va?.altitude ?? (pt.ele == null ? null : Math.round(pt.ele)), statut: choixAcces ?? va?.statut ?? 'verifier', notes: memeNote ? va.notes : note ? [note] : [], sources: memeNote ? va.sources ?? [] : [], ...(choixAcces === 'libre' || (va?.moi && !choixAcces) ? { moi: true } : {}) };
-    const p = { ...(ancien ?? {}), acces, id, sommet, activite, nom: texte(c.nom) || 'Parcours', depart: texte(c.depart) || null, type: r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', difficulte: { ...(ancien?.difficulte ?? {}), texte: texte(c.difficulte) || null }, alertes, source: c.trace ? { nom: texte(c.source) || 'Mon fichier' } : ancien.source, statut: c.valide ? 'validé' : 'à vérifier', stats: r.stats };
+    const type = r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', balisage = c.trace || !ancien?.balisage ? baliser(trace.points, calculer(trace).cumul, type, 25) : ancien.balisage;
+    const p = { ...(ancien ?? {}), acces, balisage, id, sommet, activite, nom: texte(c.nom) || 'Parcours', depart: texte(c.depart) || null, type: r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', difficulte: { ...(ancien?.difficulte ?? {}), texte: texte(c.difficulte) || null }, alertes, source: c.trace ? { nom: texte(c.source) || 'Mon fichier' } : ancien.source, statut: c.valide ? 'validé' : 'à vérifier', stats: r.stats };
     if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) S.jeter(...S.fichiersTrace(id)); S.ecrireTrace(id, trace, p.nom, `Source : ${p.source.nom}`); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
     // un parcours ajouté par moi passe en référence pour cette activité
     d.parcours = ancien ? d.parcours.map(x => x.id === id ? p : x) : [p, ...d.parcours]; S.ecrireJson('parcours.json', d); purger([c.trace]); return p;
@@ -75,6 +77,14 @@ const API = {
   async cardiopublic(q, b) {
     const c = JSON.parse(b), l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); exiger(c.publier !== true || (c.confirme === true && await C.lire(s.id)), 'Confirme la publication du cardio.');
     if (c.publier === true) s.cardioPublic = true; else delete s.cardioPublic; S.ecrireJson('sorties.json', l); return { publier: !!s.cardioPublic };
+  },
+  async meteo(q, b) {
+    const { id } = JSON.parse(b), l = S.lireJson('sorties.json', []), s = l.find(x => x.id === id); exiger(s, 'Sortie introuvable.'); let m; try { m = await relever(S.lireTracePubliee(id)); } catch (e) { throw new Refus(`Météo indisponible (${e.message}). Réessaie plus tard.`); }
+    exiger(m, 'Cette trace n’a pas d’horaires : météo impossible à estimer.'); s.meteo = m; S.ecrireJson('sorties.json', l); return {};
+  },
+  async sentinel(q, b) {
+    const c = JSON.parse(b), r = S.reglages(), i = texte(c.instance).toLowerCase(); if (!i) delete r.sentinel; else { exiger(/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(i), 'Identifiant attendu : 36 caractères, comme 1a2b3c4d-…. Ne colle jamais ton mot de passe ici.'); exiger(/^[A-Za-z0-9_-]{1,60}$/.test(c.couche ?? ''), 'Nom de couche invalide.'); r.sentinel = { instance: i, couche: c.couche }; }
+    S.ecrireJson('reglages.json', r); return {};
   },
   async preparer() { return P.preparer(); }, async configurer(q, b) { try { return P.configurer(JSON.parse(b).depot); } catch (e) { throw new Refus(e.message); } }, async publier() { try { return await P.publier(); } catch (e) { throw new Refus(e.message); } },
 };

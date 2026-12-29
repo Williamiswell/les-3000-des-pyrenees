@@ -79,6 +79,10 @@ Sans GPX : « Parcours à venir ».
 **Durée** : pour une sortie, temps total et temps en mouvement du fichier. Pour un parcours sans horodatage,
 estimation marquée « estimée » (base modifiable : 4 km/h et 300 m de D+ par heure). Je peux la corriger.
 
+**Balisage** : pour chaque parcours, balisage réel d'après les itinéraires balisés d'OpenStreetMap, avec leurs couleurs
+(GR blanc et rouge, GR de Pays jaune et rouge, PR jaune, balisages espagnols), dans l'ordre et par kilomètres.
+Le reste est marqué « hors sentier balisé ou non renseigné ». Pas de drapeau décoratif à côté des titres.
+
 ## 4 ter. Fréquence cardiaque d'une sortie
 Visuel : ajout-cardio/maquette/sortie-cardio.png (chiffres inventés). Sur la page d'une sortie, de haut en bas :
 1. FC moyenne, FC max, D+, distance.
@@ -95,6 +99,21 @@ rien d'estimé. Trous du capteur : courbe interrompue.
 dans le dépôt. Option « Publier le cardio » par sortie, désactivée par défaut, avec l'avertissement que le site est
 public. Une fois activée, il apparaît aussi sur iPhone et pour toute personne qui consulte le site.
 Si je remplace la trace d'une sortie, l'option revient à désactivée.
+
+## 4 quater. Météo, satellite et lecture d'une sortie
+- **Prévisions** : widget gratuit meteoblue, réglé sur les coordonnées et l'altitude du sommet, jamais par nom. Adresse
+  du widget non modifiée et lien vers meteoblue toujours visible. Cartes animées chargées seulement à l'ouverture.
+- **Météo d'une sortie** : Open-Meteo, aux heures de la sortie, au départ et au point le plus haut : température,
+  ressenti, vent, rafales, pluie, neige, nuages. Toujours « estimation par modèle » avec la source. Seuls une position
+  arrondie, l'altitude et la date sont envoyés. Sans réponse : « Météo à venir ».
+- **Fonds satellite** : « Satellite d'hier » (NASA GIBS) et « Sentinel-2 récent » (Copernicus), avec la date de l'image,
+  nuages visibles. Service indisponible ou quota épuisé : message, puis retour au fond normal.
+- Aucun mot de passe dans le projet. L'identifiant d'instance Sentinel-2 est visible dans le site publié : me le rappeler
+  avant chaque publication. Sans identifiant, ce fond n'apparaît pas.
+- « Neige vue du ciel » ouvre Copernicus Browser ; « Voir la heatmap Strava » ouvre Strava. Rien n'est intégré.
+- **Lecture** : le repère reste où je lève le doigt. Bouton Lecture avec pause et vitesse ; heure, kilomètre et altitude
+  affichés ; carte et profil visibles ensemble sur iPhone.
+- La politique de sécurité (CSP) n'autorise que les domaines nécessaires.
 
 ## 5. Publication et vie privée (GitHub Pages)
 - J'ajoute, valide, modifie et supprime uniquement sur mon PC, puis je clique sur « Publier ».

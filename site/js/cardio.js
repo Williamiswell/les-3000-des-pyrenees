@@ -1,5 +1,5 @@
 // Affichage du cardio d'une sortie : zones sur la trace, courbes, tableau par tranche de D+.
-import { h, $, $$, poser, balisage, nb, km, metres } from './ui.js';
+import { h, $, $$, poser, nb, km, metres } from './ui.js';
 import { POURCENTS, zoneDe } from './cardio-calcul.js';
 export const COULEURS = ['#E99C65', '#DD7534', '#C25612', '#8F3A0C', '#5A2205']; const UNIE = '#F07F2F', SANS = '#5E7F66';
 const L = 400, H = 172, G = 48, D = 12, HT = 12, B = 26;
@@ -17,9 +17,9 @@ const legende = c => { const trous = c.points.some(p => p[5] == null), z = c.zon
 export function dessinerCardio(c) {
   const z = c.zones, monte = c.tranches.length > 0;
   return h`<section class="cardio"><dl class="chiffres quatre">${[[c.moyenne, 'FC moyenne'], [c.max, 'FC max'], [c.dplus == null ? '–' : '+' + metres(c.dplus), 'D+'], [km(c.distance), 'Distance']].map(([a, b]) => h`<div><dd>${a}</dd><dt>${b}</dt></div>`)}</dl>
-    <div class="carte-cardio"><h2>${balisage}Cardio sur la trace</h2>${legende(c)}<p class="sources">${z?.source === 'montre' ? 'Zones enregistrées par la montre, en battements par minute.' : z ? 'Zones en % de la FC max réglée.' : 'Zones à venir : la FC max n’est pas réglée. La trace garde une seule couleur.'}</p></div>
-    <div class="carte-cardio"><h2>${balisage}Évolution</h2>${monte ? h`<div class="bascule" role="group" aria-label="Axe des courbes"><button data-axe="km" aria-pressed="true">Selon la distance</button><button data-axe="dp" aria-pressed="false">Selon le D+</button></div>` : ''}<div id="courbes"></div><p class="repere-texte" aria-live="off"></p></div>
-    ${monte ? h`<div class="carte-cardio"><h2>${balisage}Cardio par D+</h2><table class="tranches"><thead><tr><th scope="col">Tranche de D+</th><th scope="col">FC moy.</th><th scope="col">FC max</th></tr></thead><tbody>${c.tranches.map(t => { const k = zoneDe(t.moyenne, z); return h`<tr><td>${nb(t.de)} à ${nb(Math.round(t.a))} m</td><td>${k != null ? h`<i style="background:${COULEURS[k]}" title="Zone ${k + 1}"></i>` : ''}${t.moyenne ?? '–'}</td><td>${t.max ?? '–'}</td></tr>`; })}</tbody></table><p class="sources">Mesures en montée seulement : la descente n’ajoute pas de D+.</p></div>` : ''}</section>`;
+    <div class="carte-cardio"><h2>Cardio sur la trace</h2>${legende(c)}<p class="sources">${z?.source === 'montre' ? 'Zones enregistrées par la montre, en battements par minute.' : z ? 'Zones en % de la FC max réglée.' : 'Zones à venir : la FC max n’est pas réglée. La trace garde une seule couleur.'}</p></div>
+    <div class="carte-cardio"><h2>Évolution</h2>${monte ? h`<div class="bascule" role="group" aria-label="Axe des courbes"><button data-axe="km" aria-pressed="true">Selon la distance</button><button data-axe="dp" aria-pressed="false">Selon le D+</button></div>` : ''}<div class="lecteur"></div><div id="courbes"></div><p class="repere-texte" aria-live="off"></p></div>
+    ${monte ? h`<div class="carte-cardio"><h2>Cardio par D+</h2><table class="tranches"><thead><tr><th scope="col">Tranche de D+</th><th scope="col">FC moy.</th><th scope="col">FC max</th></tr></thead><tbody>${c.tranches.map(t => { const k = zoneDe(t.moyenne, z); return h`<tr><td>${nb(t.de)} à ${nb(Math.round(t.a))} m</td><td>${k != null ? h`<i style="background:${COULEURS[k]}" title="Zone ${k + 1}"></i>` : ''}${t.moyenne ?? '–'}</td><td>${t.max ?? '–'}</td></tr>`; })}</tbody></table><p class="sources">Mesures en montée seulement : la descente n’ajoute pas de D+.</p></div>` : ''}</section>`;
 }
 
 const pasDe = (e, n, l) => l.find(s => e / s <= n) ?? l.at(-1);
@@ -30,8 +30,8 @@ function graphe(pts, X, xMax, v, { titre, unite, lo, hi, pas, aire, classe, axe,
   const connus = pts.filter(p => v(p) != null), surface = aire && connus.length > 1 ? connus.map((p, i) => `${i ? 'L' : 'M'}${X(p).toFixed(1)} ${Y(v(p)).toFixed(1)}`).join('') + `L${X(connus.at(-1)).toFixed(1)} ${H - B}L${X(connus[0]).toFixed(1)} ${H - B}Z` : '';
   return { Y, v, svg: h`<figure class="courbe ${classe}"><figcaption>${titre} (${unite})</figcaption><svg viewBox="0 0 ${L} ${H}" role="img" aria-label="${titre}">${gr.map(a => h`<line class="g" x1="${G}" x2="${L - D}" y1="${Y(a)}" y2="${Y(a)}"/><text x="${G - 7}" y="${Y(a) + 4}" text-anchor="end">${nb(a)}</text>`)}${ab.map((k, i) => h`<text x="${G + (L - G - D) * k / xMax}" y="${H - 7}" text-anchor="middle">${nb(axe === 'km' ? k / 1000 : k, axe === 'km' && px < 1000 ? 1 : 0)}${i ? '' : axe === 'km' ? ' km' : ' m'}</text>`)}${surface ? h`<path class="aire" d="${surface}"/>` : ''}<path class="trait" d="${d}"/><g class="lecture" hidden><line y1="${HT}" y2="${H - B}"/><circle r="5"/></g></svg></figure>` };
 }
-export function animerCardio(racine, c, surPoint) {
-  const zone = $('#courbes', racine), txt = $('.repere-texte', racine), coup = new Set(c.coupures); let axe = 'km', choisi = null;
+export function animerCardio(racine, c, surPoint, libre = () => true) {
+  const zone = $('#courbes', racine), txt = $('.repere-texte', racine), coup = new Set(c.coupures); let axe = 'km', choisi = null, aller = () => {};
   const tracer = () => {
     const dp = axe === 'dp', pts = dp ? c.points.filter(p => p[6]) : c.points, xi = dp ? 4 : 3, xMax = (dp ? c.tranches.at(-1).a : c.points.at(-1)[3]) || 1, X = p => G + (L - G - D) * Math.min(1, p[xi] / xMax);
     const rang = new Map(c.points.map((p, i) => [p, i])), rompt = p => coup.has(rang.get(p)), saut = (p, i) => i && (rompt(p) || (dp && p[3] - pts[i - 1][3] > 150));
@@ -41,11 +41,13 @@ export function animerCardio(racine, c, surPoint) {
     g.push(graphe(pts, X, xMax, p => p[5], { titre: 'Fréquence cardiaque', unite: 'bpm', ...bornes(fc, [10, 20, 30, 40, 50]), classe: 'fc', axe, rompt: saut }));
     poser(zone, h`${g.map(x => x.svg)}${dp ? h`<p class="sources">La descente n’apparaît pas ici : elle est dans la vue distance.</p>` : ''}`);
     const svgs = $$('svg', zone);
-    const montrer = p => { choisi = p; svgs.forEach((s, k) => { const l = $('.lecture', s), v = g[k].v(p), x = X(p); l.removeAttribute('hidden'); const li = $('line', l), ce = $('circle', l); li.setAttribute('x1', x); li.setAttribute('x2', x); ce.style.display = v == null ? 'none' : ''; if (v != null) { ce.setAttribute('cx', x); ce.setAttribute('cy', g[k].Y(v)); } });
-      poser(txt, h`<b>Au repère :</b> km ${nb(p[3] / 1000, 1)}${p[4] != null ? ` · D+ ${metres(p[4])}` : ''}${p[2] != null ? ` · ${metres(Math.round(p[2]))}` : ''} · ${p[5] == null ? 'FC non mesurée' : `${p[5]} bpm`}`); surPoint(p); };
-    const lire = e => { const r = e.currentTarget.getBoundingClientRect(), v = ((e.clientX - r.left) * L / r.width - G) / (L - G - D) * xMax; let a = 0, b = pts.length - 1; while (a < b) { const m = (a + b) >> 1; if (pts[m][xi] < v) a = m + 1; else b = m; } montrer(pts[a]); };
+    const montrer = (p, muet = false) => { choisi = p; svgs.forEach((s, k) => { const l = $('.lecture', s), v = g[k].v(p), x = X(p); l.removeAttribute('hidden'); const li = $('line', l), ce = $('circle', l); li.setAttribute('x1', x); li.setAttribute('x2', x); ce.style.display = v == null ? 'none' : ''; if (v != null) { ce.setAttribute('cx', x); ce.setAttribute('cy', g[k].Y(v)); } });
+      poser(txt, h`<b>Au repère :</b> km ${nb(p[3] / 1000, 1)}${p[4] != null ? ` · D+ ${metres(p[4])}` : ''}${p[2] != null ? ` · ${metres(Math.round(p[2]))}` : ''} · ${p[5] == null ? 'FC non mesurée' : `${p[5]} bpm`}`); if (!muet) surPoint(p); };
+    aller = d => { let a = 0, b = pts.length - 1; while (a < b) { const m = (a + b) >> 1; if (pts[m][3] < d) a = m + 1; else b = m; } montrer(pts[a], true); };
+    const lire = e => { if (e.type === 'pointermove' && !e.buttons && !libre()) return; const r = e.currentTarget.getBoundingClientRect(), v = ((e.clientX - r.left) * L / r.width - G) / (L - G - D) * xMax; let a = 0, b = pts.length - 1; while (a < b) { const m = (a + b) >> 1; if (pts[m][xi] < v) a = m + 1; else b = m; } montrer(pts[a]); };
     for (const s of svgs) { s.addEventListener('pointerdown', lire); s.addEventListener('pointermove', lire); }
     if (choisi && pts.includes(choisi)) montrer(choisi); else { choisi = null; surPoint(null); txt.textContent = 'Touche une courbe pour lire les valeurs.'; }
   };
   $$('[data-axe]', racine).forEach(b => { b.onclick = () => { axe = b.dataset.axe; $$('[data-axe]', racine).forEach(x => x.setAttribute('aria-pressed', x === b)); tracer(); }; }); tracer();
+  return { montrer(d) { if (axe !== 'km') $('[data-axe=km]', racine).click(); aller(d); } };
 }

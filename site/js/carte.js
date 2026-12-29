@@ -4,7 +4,7 @@ import { $, $$, h, poser, icone, message } from './ui.js';
 
 // Avis propre à la carte : posé dans la carte, à l'écart des boutons, bref, effacé dès qu'on change d'écran.
 let fin; const cacherAvis = () => { clearTimeout(fin); $('#avis-carte').hidden = true; };
-function avis(t) { const e = $('#avis-carte'); e.textContent = t; e.hidden = false; const vu = e.offsetParent !== null; if (!vu) cacherAvis(); else { clearTimeout(fin); fin = setTimeout(cacherAvis, 5000); } return vu; }
+function avis(t, demande = false) { const e = $('#avis-carte'); e.textContent = t; e.className = demande ? 'demande' : ''; e.hidden = false; const vu = e.offsetParent !== null; if (!vu) cacherAvis(); else { clearTimeout(fin); fin = setTimeout(cacherAvis, 5000); } return vu; }
 addEventListener('hashchange', cacherAvis);
 
 const FORET = '#0B2E24', ALPAGE = '#5E7F66', ORANGE = '#F07F2F';
@@ -16,7 +16,28 @@ export const FONDS = {
   plan: { nom: 'Plan IGN', detail: 'Côté français surtout', tuiles: [wmts(GP, 'GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2', 'normal', 'PM', 'image/png')], max: 18, credit: '<a href="https://www.ign.fr">© IGN – Plan IGN</a>' },
   espagne: { nom: 'Carte espagnole', detail: 'MTN, Espagne seulement', tuiles: [wmts(`${ES}/mapa-raster`, 'MTN', 'default', 'GoogleMapsCompatible', 'image/jpeg')], max: 17, credit: '<a href="https://www.ign.es">MTN CC-BY 4.0 ign.es</a>' },
   photo: { nom: 'Vue aérienne', detail: 'Photos IGN et PNOA', tuiles: ['aerien://{z}/{x}/{y}'], max: 17, credit: '<a href="https://www.ign.fr">© IGN</a>, <a href="https://www.ign.es">PNOA CC-BY 4.0 scne.es</a>' },
+  hier: { nom: 'Satellite d’hier', detail: 'NASA, couleurs naturelles, vue large', max: 9, preparer: imageNasa, credit: 'Imagerie <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA GIBS / ESDIS</a>' },
+  sentinel: { nom: 'Sentinel-2 récent', detail: 'Copernicus, 10 m, tous les 2 à 5 jours', min: 8, max: 14, preparer: imageSentinel, visible: () => !!etat.reglages.sentinel?.instance, credit: `Contient des données <a href="https://dataspace.copernicus.eu">Copernicus Sentinel</a> modifiées ${new Date().getFullYear()}` },
 };
+const dateFr = d => new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }), jourUtc = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+// NASA : l'image d'hier, avec repli sur un autre satellite, puis sur la veille. La date affichée est toujours celle de l'image.
+const jourLocal = n => { const d = new Date(); d.setDate(d.getDate() - n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+async function imageNasa() {
+  for (const n of [1, 2]) for (const c of ['VIIRS_NOAA20', 'VIIRS_NOAA21', 'MODIS_Aqua']) { const u = `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/${c}_CorrectedReflectance_TrueColor/default/${jourLocal(n)}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg`;
+    if ((await fetch(u.replace('{z}/{y}/{x}', '8/94/128')).catch(() => null))?.ok) return { tuiles: [u], date: `Image NASA du ${dateFr(jourLocal(n))}${n > 1 ? ' (celle d’hier n’est pas encore prête)' : ''}`, zoom: 8.5 }; }
+  throw new Error('NASA');
+}
+// Sentinel-2 : mosaïque des 10 derniers jours, image la plus récente en premier, nuages compris.
+const SH = 'https://sh.dataspace.copernicus.eu/ogc', plage = () => `${jourUtc(10)}/${jourUtc(0)}`;
+async function dateSentinel() {
+  const c = map.getCenter(), R = 6378137, x = c.lng * Math.PI / 180 * R, y = Math.log(Math.tan(Math.PI / 4 + c.lat * Math.PI / 360)) * R, q = new URLSearchParams({ SERVICE: 'WFS', VERSION: '2.0.0', REQUEST: 'GetFeature', TYPENAMES: 'DSS2', SRSNAME: 'EPSG:3857', BBOX: [x - 50, y - 50, x + 50, y + 50].map(Math.round).join(), TIME: plage(), MAXCC: '100', MAXFEATURES: '20', OUTPUTFORMAT: 'application/json' });
+  const r = await fetch(`${SH}/wfs/${etat.reglages.sentinel.instance}?${q}`); if (!r.ok) throw Object.assign(new Error('Sentinel'), { status: r.status }); const l = (await r.json()).features.map(f => f.properties.date).filter(Boolean).sort(); return l.at(-1) ?? null;
+}
+const texteSentinel = d => d ? `Image Sentinel-2 du ${dateFr(d)} au centre de la carte` : 'Aucune image Sentinel-2 depuis 10 jours au centre de la carte';
+async function imageSentinel() {
+  const { instance, couche } = etat.reglages.sentinel, d = await dateSentinel();
+  return { date: texteSentinel(d), zoom: 11, tuiles: [`${SH}/wmts/${instance}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${encodeURIComponent(couche)}&TILEMATRIXSET=PopularWebMercator256&FORMAT=image/jpeg&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&TIME=${plage()}&MAXCC=100&PRIORITY=mostRecent&SHOWLOGO=false`] };
+}
 
 // Vue aérienne : photo française, complétée par la photo espagnole là où la française est vide (blanche).
 const image = async (u, s) => { const r = await fetch(u, { signal: s }); return r.ok ? createImageBitmap(await r.blob()) : null; };
@@ -68,7 +89,7 @@ function ajouterCouches() {
 // Au sud de 42,03° N, le Plan IGN détaillé est vide : on y affiche la carte espagnole.
 const SUD = { type: 'raster', tiles: FONDS.espagne.tuiles, tileSize: 256, minzoom: 8, maxzoom: 17, bounds: [-4, 40, 5.5, 42.02], attribution: FONDS.espagne.credit };
 const poserSud = () => { if (fond === 'plan' && !map.getSource('sud')) { map.addSource('sud', SUD); map.addLayer({ id: 'sud', type: 'raster', source: 'sud' }, 'trace-bord'); } else if (fond !== 'plan' && map.getSource('sud')) { map.removeLayer('sud'); map.removeSource('sud'); } };
-const attributionFond = k => ({ type: 'raster', tiles: FONDS[k].tuiles, tileSize: 256, maxzoom: FONDS[k].max, attribution: FONDS[k].credit });
+const attributionFond = (k, tuiles = FONDS[k].tuiles) => ({ type: 'raster', tiles: tuiles, tileSize: 256, minzoom: FONDS[k].min ?? 0, maxzoom: FONDS[k].max, attribution: FONDS[k].credit });
 
 export function creerCarte(surChoix) {
   choisir = surChoix;
@@ -82,10 +103,10 @@ export function creerCarte(surChoix) {
     map.addImage(id, rond(r, g => { disque(g, r, FORET, '#fff', 3); if (+m[2]) { g.beginPath(); g.arc(0, 0, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * m[2] / n); g.strokeStyle = ORANGE; g.lineWidth = 4; g.stroke(); } g.fillStyle = '#fff'; g.font = `700 ${r * .85}px Barlow, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n, 0, 1); }), { pixelRatio: DPR });
   });
   pret = new Promise(r => map.once('style.load', async () => { await document.fonts.load('700 18px Barlow').catch(() => {}); ajouterCouches(); poserSud(); r(); }));
-  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); avis('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (++creerCarte.echecs > 3 && !creerCarte.averti) creerCarte.averti = avis('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.'); } else console.warn(e.error); });
+  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (FONDS[fond].preparer && e.sourceId === 'fond') { if (++creerCarte.echecs >= 3 || [401, 403, 429].includes(e.error?.status)) { const n = FONDS[fond].nom; changerFond('topo'); avis(`${n} : service indisponible ou quota épuisé. Retour au fond normal.`, true); } } else if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); avis('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (++creerCarte.echecs > 3 && !creerCarte.averti) creerCarte.averti = avis('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.'); } else console.warn(e.error); });
   // ferme l'encart des sources sur petit écran pour libérer la carte
   map.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
-  boutons(); return pret;
+  map.on('moveend', majDate); boutons(); return pret;
 }
 
 function boutons() {
@@ -95,10 +116,16 @@ function boutons() {
 }
 function menuFonds(ouvrir = $('#menu-fonds').hidden) {
   const m = $('#menu-fonds'); m.hidden = !ouvrir; $('[data-a=fonds]').setAttribute('aria-expanded', ouvrir); if (!ouvrir) return;
-  poser(m, Object.entries(FONDS).map(([k, f]) => h`<button data-f="${k}" aria-pressed="${k === fond}"><b>${f.nom}</b><small>${f.detail}</small></button>`));
+  poser(m, Object.entries(FONDS).filter(([, f]) => f.visible?.() ?? true).map(([k, f]) => h`<button data-f="${k}" aria-pressed="${k === fond}"><b>${f.nom}</b><small>${f.detail}</small></button>`));
   m.onclick = e => { const k = e.target.closest('button')?.dataset.f; if (k) { changerFond(k); menuFonds(false); } };
 }
-export function changerFond(k) { if (k === fond) return; fond = k; creerCarte.echecs = 0; creerCarte.averti = false; cacherAvis(); map.removeLayer('fond'); map.removeSource('fond'); map.addSource('fond', attributionFond(k)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); }
+let demande = 0;
+export function changerFond(k) {
+  const n = ++demande; if (k === fond) return; if (!FONDS[k].preparer) return poserFond(k); avis('Recherche de l’image la plus récente…', true);
+  return FONDS[k].preparer().then(p => { if (n !== demande) return; poserFond(k, p); if (map.getZoom() > (k === 'hier' ? 10 : 15) || map.getZoom() < (FONDS[k].min ?? 0) + 1) map.easeTo({ zoom: p.zoom, ...(choisi ? { center: [choisi.longitude, choisi.latitude] } : {}) }); }).catch(e => { if (n !== demande) return; console.warn(e); if (fond !== 'topo') poserFond('topo'); avis(`${FONDS[k].nom} : service indisponible ou quota épuisé. Retour au fond normal.`, true); });
+}
+let dateVue = ''; const majDate = async () => { if (fond !== 'sentinel') return; const c = map.getCenter(), k = `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; if (k === dateVue) return; dateVue = k; const d = await dateSentinel().catch(() => undefined); if (fond === 'sentinel' && k === dateVue && d !== undefined) $('#date-image').textContent = texteSentinel(d); };
+function poserFond(k, p) { fond = k; const de = $('#date-image'); de.hidden = !p; de.textContent = p?.date ?? ''; { const c = map.getCenter(); dateVue = `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; } creerCarte.echecs = 0; creerCarte.averti = false; cacherAvis(); map.removeLayer('fond'); map.removeSource('fond'); map.addSource('fond', attributionFond(k, p?.tuiles)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); }
 
 creerCarte.echecs = 0;
 let fondAvant = 'topo';
@@ -132,6 +159,8 @@ export async function afficherTrace(t, photos = [], surPhoto, zones = null) {
   photos.forEach((p, i) => { if (p.lat == null) return; const e = document.createElement('button'); e.className = 'photo-carte'; e.setAttribute('aria-label', `Voir la photo ${i + 1}`); e.style.backgroundImage = `url("${p.petite}")`; e.onclick = ev => { ev.stopPropagation(); surPhoto?.(i); }; marqueurs.push(new ml.Marker({ element: e, anchor: 'bottom' }).setLngLat([p.lon, p.lat]).addTo(map)); });
 }
 export function pointer(p) { if (!p) { curseur?.remove(); curseur = null; return; } if (!curseur) { const e = document.createElement('div'); e.className = 'curseur'; curseur = new ml.Marker({ element: e }).setLngLat([p[0], p[1]]).addTo(map); } else curseur.setLngLat([p[0], p[1]]); }
+// garde le point visible pendant la lecture
+export function suivre(p) { const q = map.project([p[0], p[1]]), z = map.getContainer(), m = mobile() ? { h: 110, b: 40, g: 30, d: 75 } : { h: 90, b: 60, g: 40, d: 90 }; if (!map.isMoving() && (q.x < m.g || q.x > z.clientWidth - m.d || q.y < m.h || q.y > z.clientHeight - m.b)) map.easeTo({ center: [p[0], p[1]], duration: 500 }); }
 let filtreCourant = ''; export async function filtrer(d = filtreCourant) { filtreCourant = d; await pret; map.getSource('sommets').setData(points(d)); if (!d) return; const l = etat.sommets.filter(s => s.departements.includes(d)); const b = new ml.LngLatBounds(); l.forEach(s => b.extend([s.longitude, s.latitude])); map.fitBounds(b, { padding: mobile() ? { top: 170, bottom: 60, left: 40, right: 70 } : 80, maxZoom: 12 }); }
 export const enRelief = () => relief;
 function maPosition() {

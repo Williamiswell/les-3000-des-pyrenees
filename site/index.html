@@ -6,7 +6,7 @@
 <title>Les 3000 des Pyrénées</title>
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://data.geopf.fr https://www.ign.es https://*.tile.opentopomap.org; connect-src 'self' blob: https://data.geopf.fr https://www.ign.es https://*.tile.opentopomap.org https://tiles.mapterhorn.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; frame-src https://www.meteoblue.com; img-src 'self' data: blob: https://gibs.earthdata.nasa.gov https://sh.dataspace.copernicus.eu https://data.geopf.fr https://www.ign.es https://*.tile.opentopomap.org; connect-src 'self' blob: https://gibs.earthdata.nasa.gov https://sh.dataspace.copernicus.eu https://data.geopf.fr https://www.ign.es https://*.tile.opentopomap.org https://tiles.mapterhorn.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#0B2E24">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,6 +30,7 @@
   <div id="fiche-titre" hidden></div>
   <div id="boutons-carte"></div>
   <div id="menu-fonds" hidden></div>
+  <div id="date-image" role="status" hidden></div>
   <div id="avis-carte" role="status" hidden></div>
 </div>
 <main id="panneau" tabindex="-1"></main>
