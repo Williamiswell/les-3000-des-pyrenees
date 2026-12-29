@@ -107,7 +107,10 @@ Si je remplace la trace d'une sortie, l'option revient à désactivée.
   ressenti, vent, rafales, pluie, neige, nuages. Toujours « estimation par modèle » avec la source. Seuls une position
   arrondie, l'altitude et la date sont envoyés. Sans réponse : « Météo à venir ».
 - **Fonds satellite** : « Satellite d'hier » (NASA GIBS) et « Sentinel-2 récent » (Copernicus), avec la date de l'image,
-  nuages visibles. Service indisponible ou quota épuisé : message, puis retour au fond normal.
+  nuages visibles. En cas de refus : message avec la vraie raison, puis retour au fond normal. « Quota épuisé » seulement
+  si le service le dit.
+- **Sentinel-2 trop dézoomé** : le service refuse plus de 1 500 m par pixel (tuiles de zoom 7 au minimum, zoom de carte
+  5,5). En dessous, aucune demande : le fond reste choisi, « Zoome pour voir Sentinel-2 » et le fond normal s'affichent.
 - Aucun mot de passe dans le projet. L'identifiant d'instance Sentinel-2 est visible dans le site publié : me le rappeler
   avant chaque publication. Sans identifiant, ce fond n'apparaît pas.
 - « Neige vue du ciel » ouvre Copernicus Browser ; « Voir la heatmap Strava » ouvre Strava. Rien n'est intégré.

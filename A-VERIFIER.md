@@ -115,6 +115,6 @@ Balaïtous, Tour de Costérillou, Aiguille d'Ussel, Aiguille Cadier, Frondella n
 
 ## Balisage, météo et satellite
 - Balisage : 150 parcours sur 283 n'ont aucun balisage connu dans OpenStreetMap. À compléter sur le terrain.
-- Sentinel-2 : testé avec un service simulé seulement, à vérifier avec ta vraie instance.
+- Sentinel-2 : vérifié avec le vrai service le 30/12/2026. Quota mensuel épuisé : jamais rencontré, message testé en simulation seulement.
 - Neige vue du ciel : lien vérifié au 30/12/2026 ; Copernicus peut changer ses adresses.
 - Heatmap Strava : sans connexion, Strava renvoie vers sa carte générale. À vérifier avec ton compte.

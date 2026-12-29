@@ -17,7 +17,7 @@ export const FONDS = {
   espagne: { nom: 'Carte espagnole', detail: 'MTN, Espagne seulement', tuiles: [wmts(`${ES}/mapa-raster`, 'MTN', 'default', 'GoogleMapsCompatible', 'image/jpeg')], max: 17, credit: '<a href="https://www.ign.es">MTN CC-BY 4.0 ign.es</a>' },
   photo: { nom: 'Vue aérienne', detail: 'Photos IGN et PNOA', tuiles: ['aerien://{z}/{x}/{y}'], max: 17, credit: '<a href="https://www.ign.fr">© IGN</a>, <a href="https://www.ign.es">PNOA CC-BY 4.0 scne.es</a>' },
   hier: { nom: 'Satellite d’hier', detail: 'NASA, couleurs naturelles, vue large', max: 9, preparer: imageNasa, credit: 'Imagerie <a href="https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api">NASA GIBS / ESDIS</a>' },
-  sentinel: { nom: 'Sentinel-2 récent', detail: 'Copernicus, 10 m, tous les 2 à 5 jours', min: 8, max: 14, preparer: imageSentinel, visible: () => !!etat.reglages.sentinel?.instance, credit: `Contient des données <a href="https://dataspace.copernicus.eu">Copernicus Sentinel</a> modifiées ${new Date().getFullYear()}` },
+  sentinel: { nom: 'Sentinel-2 récent', detail: 'Copernicus, 10 m, tous les 2 à 5 jours', min: 7, max: 14, preparer: imageSentinel, visible: () => !!etat.reglages.sentinel?.instance, credit: `Contient des données <a href="https://dataspace.copernicus.eu">Copernicus Sentinel</a> modifiées ${new Date().getFullYear()}` },
 };
 const dateFr = d => new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }), jourUtc = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 // NASA : l'image d'hier, avec repli sur un autre satellite, puis sur la veille. La date affichée est toujours celle de l'image.
@@ -27,16 +27,36 @@ async function imageNasa() {
     if ((await fetch(u.replace('{z}/{y}/{x}', '8/94/128')).catch(() => null))?.ok) return { tuiles: [u], date: `Image NASA du ${dateFr(jourLocal(n))}${n > 1 ? ' (celle d’hier n’est pas encore prête)' : ''}`, zoom: 8.5 }; }
   throw new Error('NASA');
 }
+// Vraie raison d'un refus, d'après le code et le texte du service. « Quota épuisé » seulement s'il le dit.
+export function raison(code, texte = '') {
+  if (/insufficient (processing units|requests)|quota/i.test(texte)) return 'quota épuisé, d’après le service';
+  if (code === 429 || /rate limit/i.test(texte)) return 'trop d’images demandées en peu de temps. Attends une minute, puis choisis à nouveau ce fond';
+  if (code === 401 || code === 403) return `accès refusé par le service (code ${code})`;
+  if (code >= 500) return `service en panne (code ${code})`;
+  if (code) return `demande refusée par le service (code ${code})`;
+  return navigator.onLine === false ? 'pas de connexion internet' : 'le service ne répond pas';
+}
+const refus = async r => Object.assign(new Error(`Refus ${r.status}`), { status: r.status, texte: await r.text().catch(() => '') });
+const annonceRetour = (nom, e) => avis(`${nom} : ${raison(e?.status, e?.texte)}. Retour au fond normal.`, true);
+// Copernicus refuse plus de 1 500 m par pixel : tuiles de zoom 7 au minimum, soit un zoom de carte de 5,5.
+const TUILE_MIN = 7, SEUIL = TUILE_MIN - 1.5, ZOOME = 'Zoome pour voir Sentinel-2', tropLoin = () => map.getZoom() < SEUIL;
+// Courte attente avant chaque demande : les zooms seulement traversés ne consomment rien.
+const VIDE = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='), c => c.charCodeAt(0));
+ml.addProtocol('sentinel', async (p, ctl) => {
+  if (+p.url.match(/TILEMATRIX=(\d+)/)[1] < TUILE_MIN) return { data: VIDE.slice().buffer };
+  await new Promise((ok, non) => { const arret = () => { clearTimeout(t); non(new DOMException('Annulé', 'AbortError')); }, t = setTimeout(() => { ctl.signal.removeEventListener('abort', arret); ok(); }, 350); if (ctl.signal.aborted) arret(); else ctl.signal.addEventListener('abort', arret, { once: true }); });
+  const r = await fetch(p.url.replace('sentinel://', 'https://'), { signal: ctl.signal }); if (!r.ok) throw await refus(r); return { data: await r.arrayBuffer() };
+});
 // Sentinel-2 : mosaïque des 10 derniers jours, image la plus récente en premier, nuages compris.
 const SH = 'https://sh.dataspace.copernicus.eu/ogc', plage = () => `${jourUtc(10)}/${jourUtc(0)}`;
 async function dateSentinel() {
   const c = map.getCenter(), R = 6378137, x = c.lng * Math.PI / 180 * R, y = Math.log(Math.tan(Math.PI / 4 + c.lat * Math.PI / 360)) * R, q = new URLSearchParams({ SERVICE: 'WFS', VERSION: '2.0.0', REQUEST: 'GetFeature', TYPENAMES: 'DSS2', SRSNAME: 'EPSG:3857', BBOX: [x - 50, y - 50, x + 50, y + 50].map(Math.round).join(), TIME: plage(), MAXCC: '100', MAXFEATURES: '20', OUTPUTFORMAT: 'application/json' });
-  const r = await fetch(`${SH}/wfs/${etat.reglages.sentinel.instance}?${q}`); if (!r.ok) throw Object.assign(new Error('Sentinel'), { status: r.status }); const l = (await r.json()).features.map(f => f.properties.date).filter(Boolean).sort(); return l.at(-1) ?? null;
+  const r = await fetch(`${SH}/wfs/${etat.reglages.sentinel.instance}?${q}`); if (!r.ok) throw await refus(r); const l = (await r.json()).features.map(f => f.properties.date).filter(Boolean).sort(); return l.at(-1) ?? null;
 }
 const texteSentinel = d => d ? `Image Sentinel-2 du ${dateFr(d)} au centre de la carte` : 'Aucune image Sentinel-2 depuis 10 jours au centre de la carte';
 async function imageSentinel() {
-  const { instance, couche } = etat.reglages.sentinel, d = await dateSentinel();
-  return { date: texteSentinel(d), zoom: 11, tuiles: [`${SH}/wmts/${instance}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${encodeURIComponent(couche)}&TILEMATRIXSET=PopularWebMercator256&FORMAT=image/jpeg&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&TIME=${plage()}&MAXCC=100&PRIORITY=mostRecent&SHOWLOGO=false`] };
+  const { instance, couche } = etat.reglages.sentinel;
+  return { date: tropLoin() ? ZOOME : texteSentinel(await dateSentinel()), zoom: 11, tuiles: [`${SH.replace('https', 'sentinel')}/wmts/${instance}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${encodeURIComponent(couche)}&TILEMATRIXSET=PopularWebMercator256&FORMAT=image/jpeg&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}&TIME=${plage()}&MAXCC=100&PRIORITY=mostRecent&SHOWLOGO=false`] };
 }
 
 // Vue aérienne : photo française, complétée par la photo espagnole là où la française est vide (blanche).
@@ -103,10 +123,10 @@ export function creerCarte(surChoix) {
     map.addImage(id, rond(r, g => { disque(g, r, FORET, '#fff', 3); if (+m[2]) { g.beginPath(); g.arc(0, 0, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * m[2] / n); g.strokeStyle = ORANGE; g.lineWidth = 4; g.stroke(); } g.fillStyle = '#fff'; g.font = `700 ${r * .85}px Barlow, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n, 0, 1); }), { pixelRatio: DPR });
   });
   pret = new Promise(r => map.once('style.load', async () => { await document.fonts.load('700 18px Barlow').catch(() => {}); ajouterCouches(); poserSud(); r(); }));
-  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (FONDS[fond].preparer && e.sourceId === 'fond') { if (++creerCarte.echecs >= 3 || [401, 403, 429].includes(e.error?.status)) { const n = FONDS[fond].nom; changerFond('topo'); avis(`${n} : service indisponible ou quota épuisé. Retour au fond normal.`, true); } } else if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); avis('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (++creerCarte.echecs > 3 && !creerCarte.averti) creerCarte.averti = avis('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.'); } else console.warn(e.error); });
+  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (FONDS[fond].preparer && e.sourceId === 'fond') { if (++creerCarte.echecs >= 3 || [401, 403, 429].includes(e.error?.status)) { const n = FONDS[fond].nom; changerFond('topo'); annonceRetour(n, e.error); } } else if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); avis('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (++creerCarte.echecs > 3 && !creerCarte.averti) creerCarte.averti = avis('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.'); } else console.warn(e.error); });
   // ferme l'encart des sources sur petit écran pour libérer la carte
   map.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
-  map.on('moveend', majDate); boutons(); return pret;
+  map.on('moveend', majDate); map.on('zoom', () => { if (fond === 'sentinel' && tropLoin()) majDate(); }); boutons(); return pret;
 }
 
 function boutons() {
@@ -122,10 +142,10 @@ function menuFonds(ouvrir = $('#menu-fonds').hidden) {
 let demande = 0;
 export function changerFond(k) {
   const n = ++demande; if (k === fond) return; if (!FONDS[k].preparer) return poserFond(k); avis('Recherche de l’image la plus récente…', true);
-  return FONDS[k].preparer().then(p => { if (n !== demande) return; poserFond(k, p); if (map.getZoom() > (k === 'hier' ? 10 : 15) || map.getZoom() < (FONDS[k].min ?? 0) + 1) map.easeTo({ zoom: p.zoom, ...(choisi ? { center: [choisi.longitude, choisi.latitude] } : {}) }); }).catch(e => { if (n !== demande) return; console.warn(e); if (fond !== 'topo') poserFond('topo'); avis(`${FONDS[k].nom} : service indisponible ou quota épuisé. Retour au fond normal.`, true); });
+  return FONDS[k].preparer().then(p => { if (n !== demande) return; poserFond(k, p); if (map.getZoom() > (k === 'hier' ? 10 : 15)) map.easeTo({ zoom: p.zoom, ...(choisi ? { center: [choisi.longitude, choisi.latitude] } : {}) }); }).catch(e => { if (n !== demande) return; console.warn(e); if (fond !== 'topo') poserFond('topo'); annonceRetour(FONDS[k].nom, e); });
 }
-let dateVue = ''; const majDate = async () => { if (fond !== 'sentinel') return; const c = map.getCenter(), k = `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; if (k === dateVue) return; dateVue = k; const d = await dateSentinel().catch(() => undefined); if (fond === 'sentinel' && k === dateVue && d !== undefined) $('#date-image').textContent = texteSentinel(d); };
-function poserFond(k, p) { fond = k; const de = $('#date-image'); de.hidden = !p; de.textContent = p?.date ?? ''; { const c = map.getCenter(); dateVue = `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; } creerCarte.echecs = 0; creerCarte.averti = false; cacherAvis(); map.removeLayer('fond'); map.removeSource('fond'); map.addSource('fond', attributionFond(k, p?.tuiles)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); }
+let dateVue = ''; const majDate = async () => { if (fond !== 'sentinel') return; const de = $('#date-image'); if (tropLoin()) { dateVue = ''; if (de.textContent !== ZOOME) de.textContent = ZOOME; return; } const c = map.getCenter(), k = `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; if (k === dateVue) return; dateVue = k; if (de.textContent === ZOOME) de.textContent = 'Recherche de la date de l’image…'; const d = await dateSentinel().catch(() => undefined); if (fond === 'sentinel' && k === dateVue) de.textContent = d === undefined ? 'Date de l’image non disponible' : texteSentinel(d); };
+function poserFond(k, p) { fond = k; const de = $('#date-image'); de.hidden = !p; de.textContent = p?.date ?? ''; { const c = map.getCenter(); dateVue = p?.date === ZOOME ? '' : `${c.lng.toFixed(1)},${c.lat.toFixed(1)}`; } creerCarte.echecs = 0; creerCarte.averti = false; cacherAvis(); map.removeLayer('fond'); map.removeSource('fond'); if (map.getSource('dessous')) { map.removeLayer('dessous'); map.removeSource('dessous'); } if (k === 'sentinel') { map.addSource('dessous', attributionFond('topo')); map.addLayer({ id: 'dessous', type: 'raster', source: 'dessous', maxzoom: SEUIL }, 'trace-bord'); } map.addSource('fond', attributionFond(k, p?.tuiles)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', ...(k === 'sentinel' ? { minzoom: SEUIL } : {}), paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); if (k === 'sentinel') majDate(); }
 
 creerCarte.echecs = 0;
 let fondAvant = 'topo';
