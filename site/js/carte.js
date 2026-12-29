@@ -15,11 +15,13 @@ export const FONDS = {
 
 // Vue aérienne : photo française, complétée par la photo espagnole là où la française est vide (blanche).
 const image = async (u, s) => { const r = await fetch(u, { signal: s }); return r.ok ? createImageBitmap(await r.blob()) : null; };
+// Élargit le vide de 3 pixels pour effacer le liseré blanc au bord des photos.
+function elargir(p) { for (let k = 0; k < 3; k++) { const v = new Uint8Array(65536); for (let i = 0; i < 65536; i++) v[i] = p[i * 4 + 3] ? 0 : 1; for (let y = 0; y < 256; y++) for (let x = 0; x < 256; x++) { const i = y * 256 + x; if (!v[i] && ((x && v[i - 1]) || (x < 255 && v[i + 1]) || (y && v[i - 256]) || (y < 255 && v[i + 256]))) p[i * 4 + 3] = 0; } } }
 ml.addProtocol('aerien', async (p, ctl) => {
   const [z, x, y] = p.url.replace('aerien://', '').split('/'), u = t => t.replace('{z}', z).replace('{x}', x).replace('{y}', y);
   const fr = await image(u(URL_FR), ctl.signal).catch(() => null);
   const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d', { willReadFrequently: true });
-  let trou = !fr, d; if (fr) { g.drawImage(fr, 0, 0); d = g.getImageData(0, 0, 256, 256); let n = 0; for (let i = 0; i < d.data.length; i += 4) if (d.data[i] > 252 && d.data[i + 1] > 252 && d.data[i + 2] > 252) { d.data[i + 3] = 0; n++; } trou = n > 300; }
+  let trou = !fr, d; if (fr) { g.drawImage(fr, 0, 0); d = g.getImageData(0, 0, 256, 256); let n = 0; for (let i = 0; i < d.data.length; i += 4) if (d.data[i] > 250 && d.data[i + 1] > 250 && d.data[i + 2] > 250) { d.data[i + 3] = 0; n++; } trou = n > 300; if (trou) elargir(d.data); }
   if (trou) { const es = await image(u(URL_ES), ctl.signal).catch(() => null); if (es) { g.clearRect(0, 0, 256, 256); g.drawImage(es, 0, 0); if (d) { const t = document.createElement('canvas'); t.width = t.height = 256; t.getContext('2d').putImageData(d, 0, 0); g.drawImage(t, 0, 0); } } else if (!fr) throw new Error('Tuile absente'); }
   const b = await new Promise(r => c.toBlob(r, 'image/jpeg', .9)); return { data: await b.arrayBuffer() };
 });
@@ -97,9 +99,9 @@ export async function basculerRelief(actif = !relief, { cadrer = true } = {}) {
   await pret; if (actif === relief) return; relief = actif; const b = $('[data-a=relief]'); b.textContent = actif ? '2D' : '3D'; b.setAttribute('aria-pressed', actif); b.setAttribute('aria-label', actif ? 'Revenir en vue 2D' : 'Passer en vue 3D');
   if (actif) {
     if (!map.getSource('relief')) map.addSource('relief', { type: 'raster-dem', tiles: ['https://tiles.mapterhorn.com/{z}/{x}/{y}.webp'], encoding: 'terrarium', tileSize: 512, maxzoom: 14, attribution: '<a href="https://mapterhorn.com/attribution">Relief © Mapterhorn</a>' });
-    fondAvant = fond; changerFond('photo'); map.setTerrain({ source: 'relief', exaggeration: 1 }); map.setSky({ 'sky-color': '#5b93c7', 'horizon-color': '#dfe9ef', 'fog-color': '#dfe9ef', 'sky-horizon-blend': .6, 'horizon-fog-blend': .6, 'fog-ground-blend': .85 });
+    fondAvant = fond; changerFond('photo'); map.setTerrain({ source: 'relief', exaggeration: 1 }); map.setPaintProperty('arriere', 'background-color', '#c9d8e2'); map.setSky({ 'sky-color': '#5b93c7', 'horizon-color': '#dfe9ef', 'fog-color': '#dfe9ef', 'sky-horizon-blend': .6, 'horizon-fog-blend': .6, 'fog-ground-blend': .85 });
     if (cadrer) cadrerRelief();
-  } else { map.setTerrain(null); if (fond === 'photo') changerFond(fondAvant); map.easeTo({ pitch: 0, bearing: 0, duration: 600 }); if (cadrer) recentrer(); }
+  } else { map.setTerrain(null); map.setPaintProperty('arriere', 'background-color', '#DDE3D3'); if (fond === 'photo') changerFond(fondAvant); map.easeTo({ pitch: 0, bearing: 0, duration: 600 }); if (cadrer) recentrer(); }
 }
 function cadrerRelief() {
   const c = choisi ? [choisi.longitude, choisi.latitude] : map.getCenter();
