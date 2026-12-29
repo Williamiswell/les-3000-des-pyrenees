@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "id": "2026-10-31-canigou-27e2",
+  "nom": "Canigou",
+  "activite": "rando",
+  "date": "2026-10-31T06:16:37.000Z",
+  "sommets": [
+   "canigou"
+  ],
+  "recit": "",
+  "stats": {
+   "distance": 30042,
+   "dplus": 1879,
+   "dmoins": 1965,
+   "altMax": 2783,
+   "altMin": 1127,
+   "dureeTotale": 29247,
+   "dureeMouvement": 24211,
+   "debut": "2026-10-31T06:16:37.000Z",
+   "boucle": false
+  },
+  "photos": [
+   {
+    "id": "016f904006",
+    "legende": "",
+    "lat": 42.519023,
+    "lon": 2.456713,
+    "placement": "heure",
+    "date": "2026-10-31T09:37:49.000Z"
+   },
+   {
+    "id": "0482a3b64a",
+    "legende": "",
+    "lat": 42.519055,
+    "lon": 2.456612,
+    "placement": "heure",
+    "date": "2026-10-31T09:40:13.000Z"
+   },
+   {
+    "id": "33eaca7804",
+    "legende": "",
+    "lat": 42.519053,
+    "lon": 2.456603,
+    "placement": "heure",
+    "date": "2026-10-31T09:44:34.000Z"
+   },
+   {
+    "id": "919628c6d8",
+    "legende": "",
+    "lat": 42.518981,
+    "lon": 2.456584,
+    "placement": "heure",
+    "date": "2026-10-31T09:47:48.000Z"
+   },
+   {
+    "id": "3be6e982f7",
+    "legende": "",
+    "lat": 42.51897,
+    "lon": 2.456582,
+    "placement": "heure",
+    "date": "2026-10-31T09:48:03.000Z"
+   }
+  ]
+ }
+]

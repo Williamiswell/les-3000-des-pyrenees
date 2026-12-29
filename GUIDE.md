@@ -12,7 +12,7 @@
 2. Donne un nom, par exemple `3000-pyrenees`. Choisis **Public**. Ne coche rien d'autre : le dépôt doit être vide. **Create repository**.
 3. Copie son adresse (`https://github.com/ton-pseudo/3000-pyrenees`).
 4. Dans l'outil, **Profil** : colle l'adresse, puis publie. Une fenêtre GitHub demande de te connecter : c'est normal. Aucun mot de passe n'est gardé dans le projet.
-5. Sur GitHub, dans le dépôt : **Settings > Pages > Build and deployment**. Source : **Deploy from a branch**. Branche : **main**, dossier **/ (root)**. **Save**.
+5. Sur GitHub, dans le dépôt : **Settings > Pages > Build and deployment**. Source : **Deploy from a branch**. Branche : **gh-pages** (le site ; `main` contient le projet), dossier **/ (root)**. **Save**.
 6. Après quelques minutes, ouvre l'adresse affichée. Sur iPhone, dans Safari : **Partager > Sur l'écran d'accueil**.
 
 ## Sauvegarde

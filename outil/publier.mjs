@@ -43,11 +43,11 @@ export async function publier() {
   const c = config(); if (!c.depot) throw new Error("L'adresse du dépôt GitHub n'est pas encore réglée.");
   const v = await preparer(); if (v.problemes.length) throw new Error('Publication arrêtée : ' + v.problemes.slice(0, 5).join(' ; '));
   if (fs.existsSync(path.join(SORTIE, '.git'))) fs.rmSync(path.join(SORTIE, '.git'), { recursive: true, force: true });
-  await git(['init', '-q', '-b', 'main']); await git(['config', 'core.autocrlf', 'false']); await git(['remote', 'add', 'origin', c.depot]);
+  await git(['init', '-q', '-b', 'gh-pages']); await git(['config', 'core.autocrlf', 'false']); await git(['remote', 'add', 'origin', c.depot]);
   // garde-fou : ne jamais écraser un dépôt qui contient autre chose que ce site
-  const distant = await git(['ls-remote', 'origin', 'refs/heads/main']); let bail = 'refs/heads/main:';
-  if (distant) { const sha = distant.split(/\s/)[0]; await git(['fetch', '-q', '--depth', '1', 'origin', 'main']); const l = await git(['ls-tree', '--name-only', 'FETCH_HEAD']); if (!l.split('\n').includes(MARQUE)) throw new Error('Ce dépôt contient déjà autre chose. Choisis un dépôt vide pour ne rien écraser.'); bail += sha; }
+  const distant = await git(['ls-remote', 'origin', 'refs/heads/gh-pages']); let bail = 'refs/heads/gh-pages:';
+  if (distant) { const sha = distant.split(/\s/)[0]; await git(['fetch', '-q', '--depth', '1', 'origin', 'gh-pages']); const l = await git(['ls-tree', '--name-only', 'FETCH_HEAD']); if (!l.split('\n').includes(MARQUE)) throw new Error('La branche gh-pages contient déjà autre chose : rien n’a été écrasé.'); bail += sha; }
   await git(['add', '-A']); await git(['-c', 'user.name=Les 3000 des Pyrénées', '-c', 'user.email=publication@localhost', 'commit', '-q', '-m', `Publication du ${new Date().toLocaleDateString('fr-FR')}`]);
-  await git(['push', `--force-with-lease=${bail}`, 'origin', 'main']);
+  await git(['push', `--force-with-lease=${bail}`, 'origin', 'gh-pages']);
   c.dernierePublication = new Date().toISOString(); fs.writeFileSync(CONF, JSON.stringify(c, null, 1)); return { ...v, adresse: c.adresse };
 }
