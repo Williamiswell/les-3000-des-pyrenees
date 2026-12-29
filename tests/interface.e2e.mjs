@@ -1,0 +1,13 @@
+// Recherche, filtre, favoris et téléchargement sur iPhone (WebKit) et PC. node tests/interface.e2e.mjs <url> <dossier captures>
+import { chromium, webkit, devices } from 'playwright'; import fs from 'node:fs'; import assert from 'node:assert/strict';
+const [,, url, cap] = process.argv, S = JSON.parse(fs.readFileSync('data/sommets.json')), R = JSON.parse(fs.readFileSync('data/parcours.json')); let ko = 0;
+await Promise.all([['iphone', () => webkit.launch(), devices['iPhone 14']], ['pc', () => chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] }), { viewport: { width: 1440, height: 900 } }]].map(async ([n, f, o]) => {
+  const b = await f(), p = await (await b.newContext({ ...o, locale: 'fr-FR' })).newPage(), err = []; p.setDefaultTimeout(10000); p.on('pageerror', e => err.push(e.message)); const ok = m => console.log('✔', n, m);
+  try {
+    await p.goto(url); await p.waitForTimeout(1500); if (n === 'iphone') await p.click('#btn-recherche'); await p.fill('#q', 'neouvielle'); await p.waitForTimeout(400); assert.match(await p.textContent('#resultats'), /Néouvielle/); ok('recherche sans accent');
+    await p.fill('#q', ''); const dep = S.find(s => s.departement === 'Ariège')?.departement ?? S[0].departement; await p.selectOption('#dep', { label: dep }); await p.waitForTimeout(500); assert.equal(await p.locator('#resultats a').count(), S.filter(s => s.departements.includes(dep)).length); await p.screenshot({ path: `${cap}/int-${n}-filtre.png` }); ok(`filtre ${dep}`);
+    await p.goto(url + '#/sommet/aneto'); await p.locator('[aria-label*="favori" i]').first().click(); await p.goto('about:blank'); await p.goto(url + '#/favoris'); await p.waitForTimeout(800); assert.match(await p.textContent('#panneau, main'), /Aneto/); ok('favori gardé après rechargement');
+    const sans = Object.entries(R.recherches).find(([, r]) => r.resultat === 'aucun')[0]; await p.goto(url + '#/sommet/' + sans); await p.waitForTimeout(900); assert.match(await p.textContent('body'), /Pas de parcours à la journée trouvé/); ok('sommet sans parcours à la journée');
+    await p.goto(url + '#/sommet/aneto'); await p.click('#dl'); await p.waitForSelector('#dlg-oui'); const [d] = await Promise.all([p.waitForEvent('download'), p.click('#dlg-oui')]); assert.match(fs.readFileSync(await d.path(), 'utf8'), /OpenStreetMap[\s\S]*<trkpt/); ok('GPX avec source, après avertissement'); assert.deepEqual(err, []);
+  } catch (e) { ko++; console.log('✖', n, e.message.slice(0, 500)); await p.screenshot({ path: `${cap}/int-${n}-echec.png` }); } await b.close(); }));
+process.exit(ko ? 1 : 0);
