@@ -1,0 +1,20 @@
+{
+  "name": "les-3000-des-pyrenees",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "outil": "node outil/serveur.mjs",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "exifr": "^7.1.3",
+    "fit-file-parser": "^7.2.0",
+    "heic-convert": "^2.1.0",
+    "maplibre-gl": "^6.23.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

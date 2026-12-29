@@ -1,0 +1,4 @@
+Lis CLAUDE.md, CAHIER-DES-CHARGES.md et les images de maquette/.
+Présente-moi d'abord ton plan, les services choisis, leur coût, et la liste de tout ce que tu attends de moi
+(comptes, clés, fichiers). Après mon accord, réalise les étapes A à I à la suite sans t'arrêter entre elles,
+en testant chacune. Arrête-toi seulement si tu es bloqué ou si CLAUDE.md demande mon accord.
