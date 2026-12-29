@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Les 3000 des Pyrénées" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><desc>© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn - ODbL - https://www.openstreetmap.org/copyright - parcours à vérifier</desc></metadata>
-<trk><name>Depuis un parking à 1543 m d&apos;altitude</name>
+<trk><name>Depuis un parking à 1534 m d&apos;altitude</name>
 <trkseg>
-<trkpt lat="42.667772" lon="0.582067"><ele>1543.1</ele></trkpt>
-<trkpt lat="42.667783" lon="0.581926"><ele>1543.3</ele></trkpt>
-<trkpt lat="42.667766" lon="0.581745"><ele>1543.7</ele></trkpt>
-<trkpt lat="42.667727" lon="0.581627"><ele>1544.5</ele></trkpt>
+<trkpt lat="42.666915" lon="0.583251"><ele>1534.2</ele></trkpt>
+<trkpt lat="42.666993" lon="0.583248"><ele>1534.7</ele></trkpt>
+<trkpt lat="42.6671" lon="0.583219"><ele>1535.4</ele></trkpt>
+<trkpt lat="42.667204" lon="0.583175"><ele>1536.5</ele></trkpt>
+<trkpt lat="42.667304" lon="0.583137"><ele>1536.9</ele></trkpt>
+<trkpt lat="42.667476" lon="0.583012"><ele>1537.3</ele></trkpt>
+<trkpt lat="42.667507" lon="0.582823"><ele>1536.5</ele></trkpt>
+<trkpt lat="42.667521" lon="0.582626"><ele>1537.3</ele></trkpt>
+<trkpt lat="42.66751" lon="0.582526"><ele>1538</ele></trkpt>
+<trkpt lat="42.667524" lon="0.582391"><ele>1538.6</ele></trkpt>
+<trkpt lat="42.667558" lon="0.582321"><ele>1539.2</ele></trkpt>
+<trkpt lat="42.667606" lon="0.582204"><ele>1540.4</ele></trkpt>
+<trkpt lat="42.66762" lon="0.582107"><ele>1540.7</ele></trkpt>
+<trkpt lat="42.667644" lon="0.582004"><ele>1541.4</ele></trkpt>
+<trkpt lat="42.667656" lon="0.581878"><ele>1542.3</ele></trkpt>
+<trkpt lat="42.667637" lon="0.581644"><ele>1544</ele></trkpt>
 <trkpt lat="42.667653" lon="0.581506"><ele>1545.1</ele></trkpt>
 <trkpt lat="42.667613" lon="0.581299"><ele>1546.5</ele></trkpt>
 <trkpt lat="42.667584" lon="0.581217"><ele>1547.1</ele></trkpt>
@@ -1228,10 +1240,22 @@
 <trkpt lat="42.667584" lon="0.581217"><ele>1547.1</ele></trkpt>
 <trkpt lat="42.667613" lon="0.581299"><ele>1546.5</ele></trkpt>
 <trkpt lat="42.667653" lon="0.581506"><ele>1545.1</ele></trkpt>
-<trkpt lat="42.667727" lon="0.581627"><ele>1544.5</ele></trkpt>
-<trkpt lat="42.667766" lon="0.581745"><ele>1543.7</ele></trkpt>
-<trkpt lat="42.667783" lon="0.581926"><ele>1543.3</ele></trkpt>
-<trkpt lat="42.667772" lon="0.582067"><ele>1543.1</ele></trkpt>
+<trkpt lat="42.667637" lon="0.581644"><ele>1544</ele></trkpt>
+<trkpt lat="42.667656" lon="0.581878"><ele>1542.3</ele></trkpt>
+<trkpt lat="42.667644" lon="0.582004"><ele>1541.4</ele></trkpt>
+<trkpt lat="42.66762" lon="0.582107"><ele>1540.7</ele></trkpt>
+<trkpt lat="42.667606" lon="0.582204"><ele>1540.4</ele></trkpt>
+<trkpt lat="42.667558" lon="0.582321"><ele>1539.2</ele></trkpt>
+<trkpt lat="42.667524" lon="0.582391"><ele>1538.6</ele></trkpt>
+<trkpt lat="42.66751" lon="0.582526"><ele>1538</ele></trkpt>
+<trkpt lat="42.667521" lon="0.582626"><ele>1537.3</ele></trkpt>
+<trkpt lat="42.667507" lon="0.582823"><ele>1536.5</ele></trkpt>
+<trkpt lat="42.667476" lon="0.583012"><ele>1537.3</ele></trkpt>
+<trkpt lat="42.667304" lon="0.583137"><ele>1536.9</ele></trkpt>
+<trkpt lat="42.667204" lon="0.583175"><ele>1536.5</ele></trkpt>
+<trkpt lat="42.6671" lon="0.583219"><ele>1535.4</ele></trkpt>
+<trkpt lat="42.666993" lon="0.583248"><ele>1534.7</ele></trkpt>
+<trkpt lat="42.666915" lon="0.583251"><ele>1534.2</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

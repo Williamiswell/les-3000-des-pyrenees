@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Les 3000 des Pyrénées" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><desc>© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn - ODbL - https://www.openstreetmap.org/copyright - parcours à vérifier</desc></metadata>
-<trk><name>Depuis un parking à 1473 m d&apos;altitude</name>
+<trk><name>Depuis un parking à 1464 m d&apos;altitude</name>
 <trkseg>
+<trkpt lat="42.883716" lon="-0.270618"><ele>1464.3</ele></trkpt>
+<trkpt lat="42.883537" lon="-0.270632"><ele>1465.7</ele></trkpt>
+<trkpt lat="42.883358" lon="-0.270646"><ele>1467.3</ele></trkpt>
+<trkpt lat="42.883178" lon="-0.27066"><ele>1469</ele></trkpt>
+<trkpt lat="42.883067" lon="-0.27069"><ele>1470.2</ele></trkpt>
+<trkpt lat="42.883009" lon="-0.270706"><ele>1470.7</ele></trkpt>
 <trkpt lat="42.882809" lon="-0.270734"><ele>1472.6</ele></trkpt>
 <trkpt lat="42.882791" lon="-0.270717"><ele>1472.7</ele></trkpt>
 <trkpt lat="42.88276" lon="-0.270702"><ele>1472.9</ele></trkpt>
@@ -1196,6 +1202,12 @@
 <trkpt lat="42.88276" lon="-0.270702"><ele>1472.9</ele></trkpt>
 <trkpt lat="42.882791" lon="-0.270717"><ele>1472.7</ele></trkpt>
 <trkpt lat="42.882809" lon="-0.270734"><ele>1472.6</ele></trkpt>
+<trkpt lat="42.883009" lon="-0.270706"><ele>1470.7</ele></trkpt>
+<trkpt lat="42.883067" lon="-0.27069"><ele>1470.2</ele></trkpt>
+<trkpt lat="42.883178" lon="-0.27066"><ele>1469</ele></trkpt>
+<trkpt lat="42.883358" lon="-0.270646"><ele>1467.3</ele></trkpt>
+<trkpt lat="42.883537" lon="-0.270632"><ele>1465.7</ele></trkpt>
+<trkpt lat="42.883716" lon="-0.270618"><ele>1464.3</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

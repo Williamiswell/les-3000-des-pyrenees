@@ -59,21 +59,46 @@ Altitude affichée = celle de la liste UIAA (Buyse 1993). La fiche indique aussi
 
 <!-- parcours:début (généré par scripts/chercher-parcours.mjs) -->
 ## Parcours
-165 sommets ont au moins un parcours, tous « à vérifier ». 43 sommets : « Parcours à venir ». 13 : « Pas de parcours à la journée trouvé ».
+152 sommets ont au moins un parcours, tous « à vérifier ». 43 sommets : « Parcours à venir ». 26 : « Pas de parcours à la journée trouvé ».
 
 Les durées sont estimées (4 km/h plus 300 m de D+ par heure), sans les pauses. Les altitudes viennent du relief Mapterhorn. Trail et ski de rando : à venir quand aucune source libre n'existe.
 
 **Sans parcours : aucun chemin OpenStreetMap à moins de 50 m du sommet** (41)
 Tour de Costérillou, Aiguille d'Ussel, Frondella sud-ouest, Pic de Montferrat, Pointe supérieure du Tapou, Pointe inférieure du Tapou, Piton Carré, Pointe Chausenque, Épaule de Chausenque, Pic Baudrimont nord-ouest, Pic Heid, Pic de Troumouse, Pic Ramougn, Tuca del Forao de la Neu, Diente Royo, Pic occidental de Clarabide, Pic Saint-Saud, Pic Camboué, Pic du Port d'Oô (Jean Arlaud), Pic Audoubert, Dent d'Alba, Muela de Alba, Pointe Delmás, Pic Mir, Pic du Col de la Rimaya, Pic Abadías, Gendarme Schmidt-Endell, Pic Maudit, Aiguille Haurillon, Aiguille de Cregüeña, Pointe d'Astorg, Pointe Oliveras-Arenas, Aiguille Franqueville, Pointe de la Brèche des Tempêtes, Forca Estasen, Tour de Salenques, Premier ressaut de Salenques, Second ressaut de Salenques, Pic Margalide, Pointe orientale du Russell, Pointe Célestin Passet
 
-**Sans parcours : les chemins trouvés dépassent 40 km ou 13 h** (13)
-Aiguille inférieure du Clot de la Hount, Aiguille supérieure du Clot de la Hount, Pic du Clot de la Hount, Pic de Cerbillona, Aiguille sud-ouest de Cerbillona, Pic Central (Vignemale), Vignemale (Pique Longue), Épaule d'Esparets, Cap du Seil de la Baque occidental, Cap du Seil de la Baque oriental, Pic du Seil de la Baque, Petit Pic du Portillon d'Oô, Pic du Portillon d'Oô
+**Sans parcours : les chemins trouvés dépassent 40 km ou 13 h** (26)
+Pic de Cerbillona, Aiguille sud-ouest de Cerbillona, Pic Central (Vignemale), Aiguille inférieure du Clot de la Hount, Aiguille supérieure du Clot de la Hount, Pic du Clot de la Hount, Vignemale (Pique Longue), Épaule d'Esparets, Pointe du Sabre, Posets, Tuqueta Roya, Tuca de Llardaneta, Pic d'Espadas, Pic inférieur de la Paúl, Pic de la Paúl, Pic de Bardamina, Pic d'Eriste nord (Beraldi), Pic des Vétérans, Pic des Jumeaux Ravier, Cap du Seil de la Baque occidental, Cap du Seil de la Baque oriental, Pic du Seil de la Baque, Petit Pic du Portillon d'Oô, Pic du Portillon d'Oô, Pic des Tempêtes, Pointe de la Brèche Russell
 
-**Sans parcours : chemin présent au sommet, mais non relié à un parking public dans le rayon de 20 km** (2)
+**Sans parcours : chemin présent au sommet, mais non relié à un parking accessible en voiture ordinaire dans le rayon de 20 km** (2)
 Pale Crabounouse, Pic de Bugarret
 
 **Difficulté non renseignée ou incomplète**
-Bugarach, Pic du Midi de Bigorre, Pic d'Anie, Pic de la Munia, Aiguille de Pondiellos, Petite Munia, Pic Maou, Pic d'Arnales, Antécime nord d'Algas, Pic d'Algas, Pic d'Argualas, Pic Badet, Garmo Negro, Pic d'Enfer central, Tour du Marboré, Pic de Serre Mourène, Aiguille Badet, Pic d'Enfer occidental, Pointe Reboul-Vidal, Turon de Néouvielle, Carlit, Pic Long, Pic d'Eriste nord (Beraldi), Hito oriental du Perdiguère, Aiguille sud-ouest du Russell, Pic Perdiguère, Dent d'Estibère Male, Épaule du Marboré, Hito occidental du Perdiguère, Pic occidental de la Cascade, Pic du Port de la Pez, Tuca de Lliterola, Pic Marcos Feliu, Pic Brulle (Cascade centrale), Pic Royo, Pic oriental de la Cascade, Pic de l'Abeillé, Punta de las Olas, Pic du Marboré, Pic d'Enfer oriental, Robiñera, Aiguille centrale nord-ouest de Lézat, Casque du Marboré, Aiguille supérieure de Lézat, Aiguille centrale sud-est de Lézat, Piton sud-ouest du Cylindre, Aiguille inférieure de Lézat, Pic Baudrimont sud-est, Petit Vignemale, Canigou, Pic Lézat, Doigt du Mont Perdu, Cylindre du Marboré, Pic oriental de Clarabide, Pointe Lourde Rocheblave, Pic de Clarabide, Tour Armengaud, Punta de las Escaleras, Mont Perdu, Pic des Tempêtes, Pic des Gourgs Blancs, Pic de Gias, Pic Gourdon, Soum de Ramond (Pic d'Añisclo)
+Pic du Midi de Bigorre, Pic d'Anie, Aiguille de Pondiellos, Pic d'Arnales, Bugarach, Antécime nord d'Algas, Pic d'Algas, Pic d'Argualas, Garmo Negro, Pic d'Enfer central, Tour du Marboré, Pic d'Enfer occidental, Puigmal, Pic d'Estaragne, Hito oriental du Perdiguère, Pic de Serre Mourène, Pic Perdiguère, Épaule du Marboré, Hito occidental du Perdiguère, Pic occidental de la Cascade, Pic du Port de la Pez, Pic de la Pez, Tuca de Lliterola, Pic Brulle (Cascade centrale), Pic Royo, Pic de Campbieil, Pic oriental de la Cascade, Pic de l'Abeillé, Punta de las Olas, Pic du Marboré, Pic d'Enfer oriental, Pic Marcos Feliu, Robiñera, Aiguille centrale nord-ouest de Lézat, Aiguille supérieure de Lézat, Pic de la Munia, Pic Maou, Petit Batchimale, Aiguille centrale sud-est de Lézat, Piton sud-ouest du Cylindre, Petite Munia, Aiguille inférieure de Lézat, Pic Baudrimont sud-est, Pic Badet, Pic Lézat, Doigt du Mont Perdu, Punta del Ibón, Cylindre du Marboré, Pic oriental de Clarabide, Pointe Ledormeur, Aiguille Badet, Pointe Lourde Rocheblave, Pic de Clarabide, Tour Armengaud, Mont Perdu, Petit Vignemale, Pic de Pavots, Grand Batchimale (Pic Schrader), Pic des Gourgs Blancs, Pic de Gias, Pic Gourdon, Pic Long, Soum de Ramond (Pic d'Añisclo), Pointe Reboul-Vidal, Turon de Néouvielle, Dent d'Estibère Male, Canigou, Punta de las Escaleras
+
+### Accès aux parkings
+Chaque parcours part d'un parking public atteint par une route revêtue. Contrôle fait avec OpenStreetMap et les règles de scripts/sources/acces-parkings.json.
+
+**Accès à vérifier**
+- Parking sans nom (route D 929), 2078 m (42.81556, 0.1465) : Route de montagne : dates d'ouverture non trouvées. Sommets : Pic d'Estaragne, Pic de Campbieil, Dent d'Estibère Male.
+- Parking sans nom (route D 929), 2171 m (42.81957, 0.1413) : Route de montagne : dates d'ouverture non trouvées. À ski, la route peut être fermée jusqu’ici : contrôler son ouverture. Sommets : Pic Maubic, Pic de Néouvielle, Pic de Campbieil, Pic d'Estaragne, Aiguille Tourrat, Pic Maou, Pic Badet, Aiguille Badet, Pic Long, Dent d'Estibère Male.
+- Parking sans nom, 1474 m (42.56272, 0.84339) : Parking proche de l'établissement thermal : ouverture à tous à contrôler. Sommets : Besiberri sud.
+- Parking sans nom, 1504 m (42.89453, 0.07893) : Barrière signalée sur la route : ouverture non connue. Sommets : Pic des Trois Conseillers, Turon de Néouvielle, Pointe Reboul-Vidal.
+- Parking du Puntas, 1459 m (42.85223, -0.13498) : Parking payant avec barrière ; tarif et horaires à contrôler. Sommets : Grande Fache, Petit Vignemale.
+- Parking sans nom, 1435 m (42.79728, -0.33255) : Route étroite et abîmée selon des usagers ; aucune règle officielle trouvée. Sommets : Grande Fache, Frondella centrale, Pic de la Frondella, Aiguille Cadier, Frondella nord.
+- Parking sans nom (route D 176), 1666 m (42.75162, 0.05192) : Barrière signalée sur la route : ouverture non connue. Sommets : Grand Astazou, Petit Astazou.
+- Parking du Pla de la Lau, 940 m (42.83248, 1.03098) : Revêtement de la route inconnu sur 6,6 km. Sommets : Mont Valier.
+- Parking sans nom, 883 m (42.83954, 1.02607) : Revêtement de la route inconnu sur 5,6 km. Sommets : Mont Valier.
+- Parking sans nom, 1837 m (42.72986, -0.03062) : Revêtement de la route inconnu sur 0,4 km. Sommets : Gabiétou oriental, Épaule du Marboré.
+- Parking sans nom, 1435 m (42.79174, -0.3265) : Route étroite et abîmée selon des usagers ; aucune règle officielle trouvée. Sommets : Pic de la Frondella, Frondella nord.
+- Parking sans nom, 1091 m (42.65719, -0.1043) : Un guide local annonce environ 6 km de piste forestière dans la vallée ; OpenStreetMap indique une route revêtue jusqu'ici. Sommets : Gabiétou occidental.
+- Parking sans nom (route D 177), 2160 m (42.84039, 0.14449) : De juin à septembre, montée interdite aux voitures de 9 h 30 à 18 h : navette depuis Orédon. Parking payant. À ski, la route peut être fermée jusqu’ici : contrôler son ouverture. Sommets : Pointe Reboul-Vidal, Turon de Néouvielle.
+- Parking sans nom (route D 13d), 1035 m (42.53078, 2.51923) : Les pistes du massif sont réglementées par arrêté et fermées en hiver (document de 2022) : ne pas continuer en voiture au-delà du parking. Sommets : Canigou.
+
+**Route réglementée : dates à recontrôler chaque année**
+- Parking sans nom (route D 177), 2160 m (42.84039, 0.14449) : De juin à septembre, montée interdite aux voitures de 9 h 30 à 18 h : navette depuis Orédon. Parking payant. Sommets : Pic de Néouvielle, Pic Maubic, Aiguille Tourrat.
+- Parking sans nom (route D 60), 2001 m (42.55929, 2.00176) : Route interdite aux voitures les jours de navette, de 7 h à 19 h : en 2026, week-ends de juin (13-14, 20-21, 27-28), été, puis week-ends des 5, 11 et 19 septembre. Navette depuis le Pla de Barrès. Voitures autorisées en dehors. Sommets : Carlit.
+- Parking sans nom, 1897 m (42.67815, 0.65034) : Route interdite aux voitures en été : du 30 juin au 10 septembre selon le Gobierno de Aragón, du 20 juin au 13 septembre 2026 selon un guide local. Bus depuis Benasque ou le Vado del Hospital. Sommets : Pic Le Bondidier, Pic Sayó, Pic Cordier, Aneto, Épaule de l'Aneto, Tuca du Col de Coronas, Aiguille Daviu, Pic de Coronas, Aiguille Escudier, Pic du Milieu.
+- Parking sans nom (route A-135), 1313 m (42.64933, -0.05956) : Voitures interdites pendant les périodes de bus (Semaine sainte, ponts, été, automne) : navette depuis Torla. Le reste de l'année, accès fermé quand le parking est plein. Sommets : Punta de las Escaleras.
 <!-- parcours:fin -->
 
 <!-- photos:début -->

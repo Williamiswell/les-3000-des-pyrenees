@@ -46,6 +46,14 @@ Sans GPX : « Parcours à venir ».
 - Maximum 40 km et 13 h de marche, aller-retour ou boucle ; les deux limites s'appliquent. Alerte dès 12 h.
 - Claude Code cherche les parcours dans des sources réutilisables (OpenStreetMap, traces sous licence libre),
   en citant la source. Pas de tracé inventé ni de ligne droite entre deux points.
+- **Départ en voiture** : chaque parcours proposé part d'un parking public accessible en voiture ordinaire par une
+  route ouverte et revêtue. Jamais d'un refuge, d'un hôtel, d'un camping ou d'une piste. La trace, la distance, le D+, la durée
+  et les limites de 40 km et 13 h sont calculés depuis ce parking.
+- Contrôler chaque départ : fermeture saisonnière, horaires, péage, parking payant, navette. Route réglementée :
+  reculer le départ au dernier parking libre d'accès ou, à défaut, le signaler avec la règle et sa source. Accès
+  inconnu : « Accès à vérifier », jamais supposé ouvert. À difficulté égale, l'accès libre passe en premier.
+- Afficher sur la fiche le nom du parking (« Parking sans nom » si OpenStreetMap n'en donne pas), son altitude, l'état
+  de l'accès et un lien itinéraire. Rappeler l'accès à vérifier ou réglementé avant le téléchargement.
 - Si aucun parcours ne respecte ces limites : « Pas de parcours à la journée trouvé ». Le sommet reste à faire.
 - Un parcours trouvé est « à vérifier » tant que je ne l'ai pas validé.
 - S'il existe plusieurs parcours à la journée pour un sommet, proposer en premier celui sans rappel et avec

@@ -2,6 +2,11 @@ import * as ml from '../vendor/maplibre/maplibre-gl.mjs';
 import { etat } from './donnees.js';
 import { $, $$, h, poser, icone, message } from './ui.js';
 
+// Avis propre à la carte : posé dans la carte, à l'écart des boutons, bref, effacé dès qu'on change d'écran.
+let fin; const cacherAvis = () => { clearTimeout(fin); $('#avis-carte').hidden = true; };
+function avis(t) { const e = $('#avis-carte'); e.textContent = t; e.hidden = false; const vu = e.offsetParent !== null; if (!vu) cacherAvis(); else { clearTimeout(fin); fin = setTimeout(cacherAvis, 5000); } return vu; }
+addEventListener('hashchange', cacherAvis);
+
 const FORET = '#0B2E24', ALPAGE = '#5E7F66', ORANGE = '#F07F2F';
 const wmts = (base, couche, style, jeu, f) => `${base}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${couche}&STYLE=${style}&TILEMATRIXSET=${jeu}&FORMAT=${f}&TILEMATRIX={z}&TILECOL={x}&TILEROW={y}`;
 const GP = 'https://data.geopf.fr/wmts', ES = 'https://www.ign.es/wmts';
@@ -33,8 +38,10 @@ const etoile = (g, r, coul) => { g.beginPath(); for (let i = 0; i < 10; i++) { c
 
 export let map; let pret, choisir = () => {}, fond = 'topo', relief = false, traceCourante = null, marqueurs = [], curseur, moi;
 const points = filtre => ({ type: 'FeatureCollection', features: etat.sommets.filter(s => !filtre || s.departements.includes(filtre)).map(s => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [s.longitude, s.latitude] }, properties: { id: s.id, valide: etat.valides.has(s.id) ? 1 : 0 } })) });
-export const PYRENEES = [[-0.85, 42.33], [2.55, 42.98]];
 const mobile = () => matchMedia('(max-width: 899px)').matches;
+// Vue d'ensemble : tous les sommets, avec la place des pastilles, du titre et des boutons.
+const limites = () => { const x = etat.sommets.map(s => s.longitude), y = etat.sommets.map(s => s.latitude); return [[Math.min(...x), Math.min(...y)], [Math.max(...x), Math.max(...y)]]; };
+const margeGenerale = () => mobile() ? { top: 130, bottom: 60, left: 34, right: 88 } : { top: 60, bottom: 60, left: 50, right: 110 };
 
 function ajouterCouches() {
   for (const [nom, f, b, e] of [['a-faire', '#fff', FORET, FORET], ['valide', ORANGE, '#fff', '#fff']]) {
@@ -65,7 +72,7 @@ const attributionFond = k => ({ type: 'raster', tiles: FONDS[k].tuiles, tileSize
 
 export function creerCarte(surChoix) {
   choisir = surChoix;
-  map = new ml.Map({ container: 'carte', bounds: PYRENEES, fitBoundsOptions: { padding: 10 }, minZoom: 5.5, maxZoom: 17.5, maxPitch: 78, maxBounds: [[-4, 40.4], [5.5, 45]], attributionControl: false, dragRotate: true,
+  map = new ml.Map({ container: 'carte', bounds: limites(), fitBoundsOptions: { padding: margeGenerale() }, minZoom: 4.5, maxZoom: 17.5, maxPitch: 78, maxBounds: [[-12, 32], [14, 52]], attributionControl: false, dragRotate: true,
     locale: { 'NavigationControl.ZoomIn': 'Zoomer', 'NavigationControl.ZoomOut': 'Dézoomer', 'AttributionControl.ToggleAttribution': 'Afficher les sources de la carte', 'Map.Title': 'Carte' },
     style: { version: 8, sources: { fond: attributionFond('topo') }, layers: [{ id: 'arriere', type: 'background', paint: { 'background-color': '#DDE3D3' } }, { id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }] } });
   map.addControl(new ml.AttributionControl({ compact: true, customAttribution: 'Sommets © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }), 'bottom-right');
@@ -75,7 +82,7 @@ export function creerCarte(surChoix) {
     map.addImage(id, rond(r, g => { disque(g, r, FORET, '#fff', 3); if (+m[2]) { g.beginPath(); g.arc(0, 0, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * m[2] / n); g.strokeStyle = ORANGE; g.lineWidth = 4; g.stroke(); } g.fillStyle = '#fff'; g.font = `700 ${r * .85}px Barlow, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(n, 0, 1); }), { pixelRatio: DPR });
   });
   pret = new Promise(r => map.once('style.load', async () => { await document.fonts.load('700 18px Barlow').catch(() => {}); ajouterCouches(); poserSud(); r(); }));
-  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); message('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (!creerCarte.averti) { creerCarte.averti = 1; message('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.', true); } } else console.warn(e.error); });
+  map.on('error', e => { if (e.error?.name === 'AbortError') return; if (e.sourceId === 'fond' || /relief/.test(e.sourceId ?? '')) { if (fond === 'topo') { if (++creerCarte.echecs > 6) { changerFond('plan'); avis('OpenTopoMap ne répond pas : passage au Plan IGN.'); } } else if (++creerCarte.echecs > 3 && !creerCarte.averti) creerCarte.averti = avis('Fond de carte difficile à charger. Vérifie la connexion ou change de fond.'); } else console.warn(e.error); });
   // ferme l'encart des sources sur petit écran pour libérer la carte
   map.once('load', () => $('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'));
   boutons(); return pret;
@@ -91,7 +98,7 @@ function menuFonds(ouvrir = $('#menu-fonds').hidden) {
   poser(m, Object.entries(FONDS).map(([k, f]) => h`<button data-f="${k}" aria-pressed="${k === fond}"><b>${f.nom}</b><small>${f.detail}</small></button>`));
   m.onclick = e => { const k = e.target.closest('button')?.dataset.f; if (k) { changerFond(k); menuFonds(false); } };
 }
-export function changerFond(k) { if (k === fond) return; fond = k; map.removeLayer('fond'); map.removeSource('fond'); map.addSource('fond', attributionFond(k)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); }
+export function changerFond(k) { if (k === fond) return; fond = k; creerCarte.echecs = 0; creerCarte.averti = false; cacherAvis(); map.removeLayer('fond'); map.removeSource('fond'); map.addSource('fond', attributionFond(k)); map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 150 } }, 'trace-bord'); poserSud(); }
 
 creerCarte.echecs = 0;
 let fondAvant = 'topo';
@@ -113,7 +120,7 @@ let choisi = null;
 export async function selectionner(s) { await pret; choisi = s; map.getSource('choisi').setData({ type: 'FeatureCollection', features: s ? [{ type: 'Feature', geometry: { type: 'Point', coordinates: [s.longitude, s.latitude] }, properties: { valide: etat.valides.has(s.id) ? 1 : 0 } }] : [] }); }
 export function recentrer() {
   if (relief) return cadrerRelief(); const marge = document.body.classList.contains('vue-fiche') && mobile() ? { top: 125, bottom: 40, left: 35, right: 75 } : { top: 60, bottom: 60, left: 60, right: 90 };
-  if (traceCourante) map.fitBounds(traceCourante.bornes, { padding: marge, maxZoom: 15, duration: 700 }); else if (choisi) map.easeTo({ center: [choisi.longitude, choisi.latitude], zoom: 13.6, duration: 700 }); else map.fitBounds(PYRENEES, { padding: 10, duration: 700 });
+  if (traceCourante) map.fitBounds(traceCourante.bornes, { padding: marge, maxZoom: 15, duration: 700 }); else if (choisi) map.easeTo({ center: [choisi.longitude, choisi.latitude], zoom: 13.6, duration: 700 }); else map.fitBounds(limites(), { padding: margeGenerale(), duration: 700 });
 }
 export async function afficherTrace(t, photos = [], surPhoto, zones = null) {
   await pret; for (const m of marqueurs) m.remove(); marqueurs = []; curseur?.remove(); curseur = null; traceCourante = null;
