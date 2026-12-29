@@ -1,16 +1,19 @@
 // Conversion des fichiers déposés : GPX, FIT, photos (JPEG, HEIC, PNG...).
 import sharp from 'sharp'; import exifr from 'exifr'; import convertir from 'heic-convert'; import { lireGPX } from '../site/js/gpx.js';
+import { fcValide } from '../site/js/cardio-calcul.js';
+// Limites de zones enregistrées par la montre : [bas Z1, haut Z1, haut Z2, haut Z3, haut Z4, FC max]. Toute autre forme est ignorée.
+export const zonesMontre = d => { for (const m of d.time_in_zone ?? []) { const b = m.hr_zone_high_boundary; if (Array.isArray(b) && b.length === 6 && b.every((v, i) => fcValide(v) && (!i || v > b[i - 1]))) return b.slice(1, 5).map(v => v); } return null; };
 const TYPES = [[/trail/i, 'trail'], [/mountain_bik|vtt|mtb/i, 'vtt'], [/cycl|bik|velo/i, 'velo'], [/ski|snow/i, 'ski'], [/run|course/i, 'course'], [/hik|walk|mountaineer|randonn/i, 'rando']];
 export const activiteDepuis = t => TYPES.find(([r]) => r.test(t ?? ''))?.[1] ?? 'rando';
 export async function lireTrace(buf) {
   if (buf.length > 12 && buf.toString('latin1', 8, 12) === '.FIT') {
     const { default: P } = await import('fit-file-parser'); const F = P.default ?? P;
     const d = await new Promise((ok, non) => new F({ force: true, mode: 'list', elapsedRecordField: false }).parse(buf, (e, r) => e ? non(new Error('Fichier FIT illisible.')) : ok(r)));
-    const pts = (d.records ?? []).filter(r => Number.isFinite(r.position_lat) && Number.isFinite(r.position_long)).map(r => ({ lat: r.position_lat, lon: r.position_long, ele: r.enhanced_altitude ?? r.altitude ?? null, t: r.timestamp ? +new Date(r.timestamp) : null }));
+    const pts = (d.records ?? []).filter(r => Number.isFinite(r.position_lat) && Number.isFinite(r.position_long)).map(r => ({ lat: r.position_lat, lon: r.position_long, ele: r.enhanced_altitude ?? r.altitude ?? null, t: r.timestamp ? +new Date(r.timestamp) : null, ...(fcValide(r.heart_rate) ? { fc: fcValide(r.heart_rate) } : {}) }));
     if (pts.length < 2) throw new Error('Ce fichier FIT ne contient pas de trace.'); const km = d.sessions?.[0]; 
     // selon la version, l'altitude FIT est donnée en kilomètres : on la ramène en mètres
     const enKm = pts.every(p => p.ele == null || Math.abs(p.ele) < 9) && pts.some(p => p.ele); if (enKm) for (const p of pts) if (p.ele != null) p.ele *= 1000;
-    return { nom: null, type: `${km?.sport ?? ''} ${km?.sub_sport ?? ''}`, segments: [pts], points: pts };
+    return { nom: null, type: `${km?.sport ?? ''} ${km?.sub_sport ?? ''}`, segments: [pts], points: pts, zonesMontre: zonesMontre(d) };
   }
   return lireGPX(buf.toString('utf8').replace(/^\uFEFF/, ''));
 }

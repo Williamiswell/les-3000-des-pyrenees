@@ -44,7 +44,7 @@ function ajouterCouches() {
   map.addSource('sommets', { type: 'geojson', data: points(), cluster: true, clusterRadius: 38, clusterMaxZoom: 12, clusterProperties: { faits: ['+', ['get', 'valide']] } });
   map.addSource('trace', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
   map.addLayer({ id: 'trace-bord', type: 'line', source: 'trace', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fff', 'line-width': 7, 'line-opacity': .9 } });
-  map.addLayer({ id: 'trace', type: 'line', source: 'trace', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': ORANGE, 'line-width': 4 } });
+  map.addLayer({ id: 'trace', type: 'line', source: 'trace', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': ['coalesce', ['get', 'couleur'], ORANGE], 'line-width': 4 } });
   map.addLayer({ id: 'grappes', type: 'symbol', source: 'sommets', filter: ['has', 'point_count'], layout: { 'icon-image': ['concat', 'grappe-', ['get', 'point_count'], '-', ['get', 'faits']], 'icon-allow-overlap': true } });
   map.addLayer({ id: 'sommets', type: 'symbol', source: 'sommets', filter: ['!', ['has', 'point_count']], layout: { 'icon-image': ['case', ['==', ['get', 'valide'], 1], 'valide', 'a-faire'], 'icon-allow-overlap': true } });
   map.addSource('choisi', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
@@ -115,12 +115,12 @@ export function recentrer() {
   if (relief) return cadrerRelief(); const marge = document.body.classList.contains('vue-fiche') && mobile() ? { top: 125, bottom: 40, left: 35, right: 75 } : { top: 60, bottom: 60, left: 60, right: 90 };
   if (traceCourante) map.fitBounds(traceCourante.bornes, { padding: marge, maxZoom: 15, duration: 700 }); else if (choisi) map.easeTo({ center: [choisi.longitude, choisi.latitude], zoom: 13.6, duration: 700 }); else map.fitBounds(PYRENEES, { padding: 10, duration: 700 });
 }
-export async function afficherTrace(t, photos = [], surPhoto) {
+export async function afficherTrace(t, photos = [], surPhoto, zones = null) {
   await pret; for (const m of marqueurs) m.remove(); marqueurs = []; curseur?.remove(); curseur = null; traceCourante = null;
   map.getSource('trace').setData({ type: 'FeatureCollection', features: [] }); if (!t) return;
   const seg = []; let a = 0; for (const c of [...(t.coupures ?? []), t.points.length]) { if (c - a > 1) seg.push(t.points.slice(a, c).map(p => [p[0], p[1]])); a = c; }
   const b = new ml.LngLatBounds(); for (const p of t.points) b.extend([p[0], p[1]]); const haut = t.points.reduce((m, p) => (p[2] ?? 0) > (m[2] ?? 0) ? p : m);
-  traceCourante = { bornes: b, points: t.points, haut }; map.getSource('trace').setData({ type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: seg } });
+  traceCourante = { bornes: b, points: t.points, haut }; map.getSource('trace').setData(zones ? { type: 'FeatureCollection', features: zones.map(z => ({ type: 'Feature', properties: { couleur: z.couleur }, geometry: { type: 'LineString', coordinates: z.points } })) } : { type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: seg } });
   const dep = document.createElement('div'); dep.className = 'depart'; dep.title = 'Départ'; marqueurs.push(new ml.Marker({ element: dep }).setLngLat(t.points[0].slice(0, 2)).addTo(map));
   photos.forEach((p, i) => { if (p.lat == null) return; const e = document.createElement('button'); e.className = 'photo-carte'; e.setAttribute('aria-label', `Voir la photo ${i + 1}`); e.style.backgroundImage = `url("${p.petite}")`; e.onclick = ev => { ev.stopPropagation(); surPhoto?.(i); }; marqueurs.push(new ml.Marker({ element: e, anchor: 'bottom' }).setLngLat([p.lon, p.lat]).addTo(map)); });
 }

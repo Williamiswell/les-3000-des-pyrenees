@@ -9,6 +9,7 @@ export async function charger() {
 }
 const traces = new Map();
 export const chargerTrace = id => { if (!traces.has(id)) traces.set(id, lire(`traces/${id}.json`).catch(e => { traces.delete(id); throw e; })); return traces.get(id); };
+export const chargerCardio = id => lire(`cardio/${id}.json`, null);
 export const oublierTraces = () => traces.clear();
 export const sortiesDe = id => etat.sorties.filter(s => s.sommets.includes(id));
 export const parcoursDe = id => etat.parcours.filter(p => p.sommet === id);

@@ -22,7 +22,8 @@ export function lireGPX(xml) {
       const lat = parseFloat(m[1].match(/\blat\s*=\s*["']([^"']+)/)?.[1]), lon = parseFloat(m[1].match(/\blon\s*=\s*["']([^"']+)/)?.[1]);
       if (!(Math.abs(lat) <= 90 && Math.abs(lon) <= 180)) continue;
       const ele = m[2] ? parseFloat(balise(m[2], 'ele')) : NaN, t = m[2] ? Date.parse(balise(m[2], 'time') ?? '') : NaN;
-      pts.push({ lat, lon, ele: Number.isFinite(ele) ? ele : null, t: Number.isFinite(t) ? t : null });
+      const fc = m[2]?.includes('hr>') ? parseFloat(balise(m[2], 'hr')) : NaN;
+      pts.push({ lat, lon, ele: Number.isFinite(ele) ? ele : null, t: Number.isFinite(t) ? t : null, ...(fc >= 25 && fc <= 250 ? { fc: Math.round(fc) } : {}) });
     }
     return pts;
   };
@@ -62,16 +63,17 @@ export function calculer(trace) {
     const dt = (pts[j].t - pts[i].t) / 1000; if (dt >= 30) vMax = Math.max(vMax, (cumul[j] - cumul[i]) / dt * 3.6);
   }
   const alt = altitudesLissees(pts, cumul);
-  let dp = 0, dm = 0, ref = null, hautes = null, basses = null;
+  let dp = 0, dm = 0, ref = null, iRef = 0, hautes = null, basses = null;
+  const mc = new Array(pts.length).fill(0), active = new Uint8Array(pts.length); // D+ cumulé et points de montée
   for (let i = 0; i < pts.length; i++) {
     const e = pts[i].ele; if (e != null) { if (hautes == null || e > hautes) hautes = e; if (basses == null || e < basses) basses = e; }
-    const a = alt[i]; if (a == null) continue; if (ref == null) { ref = a; continue; }
-    if (a - ref >= SEUIL_DENIVELE) { dp += a - ref; ref = a; } else if (ref - a >= SEUIL_DENIVELE) { dm += ref - a; ref = a; }
+    mc[i] = dp; const a = alt[i]; if (a == null) continue; if (ref == null) { ref = a; iRef = i; continue; }
+    if (a - ref >= SEUIL_DENIVELE) { for (let k = iRef + 1; k <= i; k++) { active[k] = 1; mc[k] = dp + (a - ref) * (k - iRef) / (i - iRef); } dp += a - ref; ref = a; iRef = i; } else if (ref - a >= SEUIL_DENIVELE) { dm += ref - a; ref = a; iRef = i; }
   }
   const ts = pts.filter(p => p.t != null), avecTemps = ts.length > pts.length * .9;
   const sansAlt = pts.filter(p => p.ele == null).length / pts.length;
   return {
-    cumul, stats: {
+    cumul, alt, montee: hautes == null ? null : { cumul: mc, active }, stats: {
       distance: Math.round(cumul.at(-1)), dplus: hautes == null ? null : Math.round(dp), dmoins: hautes == null ? null : Math.round(dm),
       altMax: hautes == null ? null : Math.round(hautes), altMin: basses == null ? null : Math.round(basses),
       dureeTotale: avecTemps ? Math.round((ts.at(-1).t - ts[0].t) / 1000) : null, dureeMouvement: avecTemps ? Math.round(mouv) : null,

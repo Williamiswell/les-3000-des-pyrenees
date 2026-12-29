@@ -1,6 +1,6 @@
 // Outil d'ajout, accessible seulement depuis ce PC (127.0.0.1).
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { spawn } from 'node:child_process';
-import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs';
+import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs'; import * as C from './cardio.mjs';
 const PORT = +(process.env.LES3000_PORT ?? 3300), MAX = 150 * 1048576;
 const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', webmanifest: 'application/manifest+json', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8', gpx: 'application/gpx+xml' };
 const attente = new Map(); // fichiers déposés mais pas encore enregistrés
@@ -33,7 +33,7 @@ const API = {
     const genre = q.get('genre') === 'parcours' ? 'parcours' : 'sortie', activite = ACT.includes(q.get('activite')) ? q.get('activite') : activiteDepuis(trace.type), id = q.get('ancien');
     const ancien = id ? (genre === 'parcours' ? S.lireJson('parcours.json', { parcours: [] }).parcours : S.lireJson('sorties.json', [])).find(x => x.id === id) : null;
     const { r } = S.analyser(trace, { genre, activite, sommet: q.get('sommet'), ancien }); if (r.refus.length) return r;
-    return { ...r, jeton: garder({ genre: 'trace', trace, original: b, nom: texte(q.get('nom')) }), nom: trace.nom, activite };
+    return { ...r, jeton: garder({ genre: 'trace', trace, original: b, nom: texte(q.get('nom')) }), nom: trace.nom, activite, cardio: genre === 'sortie' && trace.points.some(p => p.fc != null) };
   },
   async photo(q, b) { let p; try { p = await lirePhoto(b); } catch { throw new Refus('Photo illisible ou format non pris en charge.'); } const j = garder({ genre: 'photo', ...p, original: b, nom: texte(q.get('nom')) }); return { jeton: j, heure: p.heure, decalage: p.decalage, position: p.lat != null }; },
   async placer(q, b) { const c = JSON.parse(b), t = traceDe(c.trace, c.sortie), cumul = t ? calculer(t).cumul : null; return c.photos.map(j => placer(prendre(j, 'photo'), t, cumul, +c.decalage || 0)); },
@@ -42,8 +42,8 @@ const API = {
     const trace = traceDe(c.trace, ancien?.id); exiger(trace, 'Dépose un fichier GPX ou FIT.');
     const { r } = S.analyser(trace, { genre: 'sortie', activite: c.activite, ancien }); if (c.trace) exiger(!(r.alertes.length || r.perdus?.length) || c.confirme, 'Les alertes doivent être confirmées.');
     const id = ancien?.id ?? `${(r.stats.debut ?? new Date().toISOString()).slice(0, 10)}-${S.slug(c.nom)}-${S.nouvelId().slice(0, 4)}`;
-    const refusees = new Set(c.sommetsRetires ?? []), s = { id, nom: texte(c.nom), activite: c.activite, date: r.stats.debut ?? jour(c.date), sommets: r.atteints.map(a => a.id).filter(i => !refusees.has(i)), recit: texte(c.recit, 8000), stats: r.stats, photos: enregistrerPhotos(c.photos, ancien?.photos ?? [], trace, +c.decalage || 0) };
-    if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) S.jeter(...S.fichiersTrace(id)); S.ecrireTrace(id, trace, s.nom); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
+    const refusees = new Set(c.sommetsRetires ?? []), s = { id, nom: texte(c.nom), activite: c.activite, date: r.stats.debut ?? jour(c.date), sommets: r.atteints.map(a => a.id).filter(i => !refusees.has(i)), recit: texte(c.recit, 8000), stats: r.stats, photos: enregistrerPhotos(c.photos, ancien?.photos ?? [], trace, +c.decalage || 0), ...(ancien?.cardioPublic && !c.trace ? { cardioPublic: true } : {}) };
+    if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) { S.jeter(...S.fichiersTrace(id)); C.oublier(id); } S.ecrireTrace(id, trace, s.nom); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
     S.ecrireJson('sorties.json', ancien ? l.map(x => x.id === id ? s : x) : [...l, s]); purger([c.trace, ...(c.photos ?? []).map(p => p.jeton)]); return s;
   },
   async validation(q, b) {
@@ -64,8 +64,14 @@ const API = {
   },
   async supprimer(q, b) {
     const c = JSON.parse(b); exiger(S.idValide(c.id), 'Identifiant invalide.');
-    if (c.genre === 'sortie') { const l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); S.ecrireJson('sorties.json', l.filter(x => x !== s)); S.jeter(...S.fichiersTrace(s.id), ...s.photos.flatMap(p => S.fichiersPhoto(p.id))); }
+    if (c.genre === 'sortie') { const l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); S.ecrireJson('sorties.json', l.filter(x => x !== s)); S.jeter(...S.fichiersTrace(s.id), ...s.photos.flatMap(p => S.fichiersPhoto(p.id))); C.oublier(s.id); }
     else { const d = S.lireJson('parcours.json', { parcours: [] }); exiger(d.parcours.some(x => x.id === c.id), 'Parcours introuvable.'); d.parcours = d.parcours.filter(x => x.id !== c.id); S.ecrireJson('parcours.json', d); S.jeter(...S.fichiersTrace(c.id)); } return {};
+  },
+  async cardio(q, b) { const { id } = JSON.parse(b); exiger(S.lireJson('sorties.json', []).some(s => s.id === id), 'Sortie introuvable.'); return { cardio: await C.lire(id), fcMax: C.fcMax() }; },
+  async fcmax(q, b) { const v = JSON.parse(b).fcMax; exiger(v === null || (Number.isInteger(v) && v >= 100 && v <= 240), 'Indique une FC max entre 100 et 240.'); C.reglerFcMax(v); return { fcMax: v }; },
+  async cardiopublic(q, b) {
+    const c = JSON.parse(b), l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); exiger(c.publier !== true || (c.confirme === true && await C.lire(s.id)), 'Confirme la publication du cardio.');
+    if (c.publier === true) s.cardioPublic = true; else delete s.cardioPublic; S.ecrireJson('sorties.json', l); return { publier: !!s.cardioPublic };
   },
   async preparer() { return P.preparer(); }, async configurer(q, b) { try { return P.configurer(JSON.parse(b).depot); } catch (e) { throw new Refus(e.message); } }, async publier() { try { return await P.publier(); } catch (e) { throw new Refus(e.message); } },
 };

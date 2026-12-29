@@ -4,6 +4,7 @@
 1. Double-clique sur **Ouvrir les 3000.cmd**. La page s'ouvre ; garde la fenêtre noire ouverte.
 2. **Récap > Ajouter une sortie** : dépose le GPX ou le FIT exporté de Garmin Connect, puis les photos. Vérifie l'aperçu et enregistre.
 3. Sommet sans trace : ouvre sa fiche, puis **J'ai gravi ce sommet**.
+   Le cardio s'affiche sur la page de la sortie, sur ce PC seulement. **Régler ma FC max** fait apparaître les zones. **Publier le cardio** est désactivé par défaut.
 4. **Profil > Publier** envoie la mise à jour en ligne. Le site change en quelques minutes.
 
 ## Première mise en ligne (une seule fois)

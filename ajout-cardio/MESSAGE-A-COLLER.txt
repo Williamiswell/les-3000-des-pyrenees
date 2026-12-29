@@ -1,0 +1,2 @@
+Lis AJOUT-CARDIO.md et maquette/sortie-cardio.png, puis ajoute cette fonction à la page d'une sortie.
+Visible sur mon PC par défaut, avec l'option « Publier le cardio » désactivée. Mets à jour le cahier des charges.

@@ -1,10 +1,11 @@
-import { etat, charger, chargerTrace, sortiesDe, parcoursDe, photosDe, favoris } from './donnees.js';
+import { dessinerCardio, animerCardio, morceaux } from './cardio.js';
+import { etat, charger, chargerTrace, chargerCardio, sortiesDe, parcoursDe, photosDe, favoris } from './donnees.js';
 import { creerCarte, selectionner, afficherTrace, pointer, recentrer, filtrer, basculerRelief, enRelief } from './carte.js';
 import { h, $, $$, poser, icone, montagne, balisage, nb, km, metres, duree, date, simplifier, urlSure, message, dialogue, demander, ACTIVITES, GROUPES } from './ui.js';
 import { dessinerProfil, animerProfil } from './profil-alti.js';
 
 // L'outil PC ajoute ses boutons grâce à ces points d'accroche. Sur le site publié, ils restent vides.
-export const crochets = { fiche: null, recap: null, sortie: null, profil: null, accueil: null };
+export const crochets = { fiche: null, recap: null, sortie: null, profil: null, accueil: null, cardio: null, cardioPied: null };
 const panneau = $('#panneau'); let rendu = 0;
 const CRETE = h`<svg class="crete" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24V13l26-5 22 6 30-10 24 9 28-7 22 8 34-13 26 10 30-6 24 9 32-12 28 11 26-7 26 8 22-5v13Z"/></svg>`;
 const total = () => etat.sommets.length, nbValides = f => [...etat.valides].filter(i => !f || f(etat.parId.get(i))).length;
@@ -106,14 +107,16 @@ async function vueSommet(id, onglet = 'profil', encore) {
 async function vueSortie(id, encore) {
   const s = etat.sorties.find(x => x.id === id); if (!s) { message('Sortie introuvable.', true); return aller('recap'); }
   const photos = s.photos.map(p => ({ ...p, grande: `data/photos/${p.id}.webp`, petite: `data/photos/${p.id}-m.webp` })), st = s.stats, sans = photos.filter(p => p.lat == null).length;
+  // sur le PC, l'outil fournit le cardio privé ; sur le site publié, il n'existe que si l'option a été activée
+  const prive = crochets.cardio && st ? await crochets.cardio(s).catch(e => { console.warn(e); return null; }) : null, c = prive ? prive.cardio : s.cardioPublic ? await chargerCardio(id).catch(() => null) : null; if (!encore()) return;
   enTeteFiche({ titre: s.nom, sous: `${ACTIVITES[s.activite][0]} · ${date(s.date)}`, retour: precedente === 'carte' ? 'recap' : precedente });
-  poser(panneau, h`${CRETE}<section class="fiche"><div id="accroche"></div><div class="corps">${s.sommets.length ? h`<h2>${balisage}Sommets atteints</h2><div class="liste">${s.sommets.map(i => ligneSommet(etat.parId.get(i)))}</div>` : ''}
-    ${st ? h`<div id="profil"><p class="vide">Chargement du profil…</p></div>${chiffres([[duree(st.dureeTotale), 'Temps total'], [duree(st.dureeMouvement), 'En mouvement'], [km(st.distance), 'Distance'], [st.dplus == null ? '–' : '+' + metres(st.dplus), 'Montée'], [st.dmoins == null ? '–' : '−' + metres(st.dmoins), 'Descente'], [metres(st.altMax), 'Altitude max']])}<button class="btn" id="dl">${icone('telecharger')} Télécharger le GPX</button>` : h`<p class="vide">Trace à venir.</p>`}
+  poser(panneau, h`${CRETE}<section class="fiche"><div id="accroche"></div><div class="corps">${c ? dessinerCardio(c) : prive ? h`<p class="vide sans-fc">Fréquence cardiaque non enregistrée</p>` : ''}<div id="accroche-cardio"></div>${s.sommets.length ? h`<h2>${balisage}Sommets atteints</h2><div class="liste">${s.sommets.map(i => ligneSommet(etat.parId.get(i)))}</div>` : ''}
+    ${st ? h`${c ? '' : h`<div id="profil"><p class="vide">Chargement du profil…</p></div>`}${chiffres([[duree(st.dureeTotale), 'Temps total'], [duree(st.dureeMouvement), 'En mouvement'], ...(c ? [] : [[km(st.distance), 'Distance'], [st.dplus == null ? '–' : '+' + metres(st.dplus), 'Montée']]), [st.dmoins == null ? '–' : '−' + metres(st.dmoins), 'Descente'], [metres(st.altMax), 'Altitude max']])}<button class="btn" id="dl">${icone('telecharger')} Télécharger le GPX</button>` : h`<p class="vide">Trace à venir.</p>`}
     ${s.recit ? h`<h2>${balisage}Récit</h2><p class="recit">${s.recit}</p>` : ''}<h2>${balisage}Photos</h2>${galerie(photos)}${sans && photos.length ? h`<p class="sources">${sans} photo${sans > 1 ? 's' : ''} sans position connue.</p>` : ''}</div></section>`);
   $('#dl') && ($('#dl').onclick = () => telecharger(s, `${s.nom} ${s.date?.slice(0, 10) ?? ''}`)); $$('[data-photo]').forEach(b => { b.onclick = () => ouvrirPhoto(photos, +b.dataset.photo); });
-  crochets.sortie?.($('#accroche'), s, { router }); document.body.dataset.trace = '';
+  crochets.sortie?.($('#accroche'), s, { router }); if (prive) crochets.cardioPied?.($('#accroche-cardio'), s, prive); document.body.dataset.trace = '';
   await selectionner(s.sommets.length ? etat.parId.get(s.sommets[0]) : null); if (!encore() || !st) return;
-  try { const t = await chargerTrace(id); if (!encore()) return; await afficherTrace(t, photos, i => ouvrirPhoto(photos, i)); recentrer(); poser($('#profil'), dessinerProfil(t)); animerProfil($('.profil'), t, pointer); } catch (e) { console.warn(e); if (encore()) poser($('#profil'), h`<p class="vide">Trace impossible à charger. Vérifie la connexion.</p>`); }
+  try { const t = await chargerTrace(id); if (!encore()) return; await afficherTrace(t, photos, i => ouvrirPhoto(photos, i), c ? morceaux(c) : null); recentrer(); if (c) animerCardio($('.cardio'), c, pointer); else { poser($('#profil'), dessinerProfil(t)); animerProfil($('.profil'), t, pointer); } } catch (e) { console.warn(e); if (encore()) poser($('#profil') ?? $('#courbes'), h`<p class="vide">Trace impossible à charger. Vérifie la connexion.</p>`); }
 }
 
 /* ---------- Récap, favoris, profil ---------- */

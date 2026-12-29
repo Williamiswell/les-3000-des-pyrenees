@@ -1,6 +1,6 @@
 // Prépare la copie publique, la contrôle, puis l'envoie sur GitHub. Seul le contenu de .publication part en ligne.
 import { RACINE, DATA, lireJson } from './stockage.mjs';
-import fs from 'node:fs'; import path from 'node:path'; import { execFile } from 'node:child_process';
+import * as C from './cardio.mjs'; import fs from 'node:fs'; import path from 'node:path'; import { execFile } from 'node:child_process';
 const SORTIE = process.env.LES3000_PUBLICATION ? path.resolve(process.env.LES3000_PUBLICATION) : path.join(RACINE, '.publication'), CONF = process.env.LES3000_CONF ?? path.join(RACINE, 'outil', 'config.json'), MARQUE = 'publication-les-3000.json';
 export const config = () => fs.existsSync(CONF) ? JSON.parse(fs.readFileSync(CONF, 'utf8')) : {};
 const git = (args, opts = {}) => new Promise((ok, non) => execFile('git', args, { cwd: SORTIE, windowsHide: true, maxBuffer: 5e7, timeout: 600000, ...opts }, (e, so, se) => e ? non(new Error((se || e.message).trim().split('\n').slice(-4).join(' '))) : ok(so.trim())));
@@ -22,17 +22,21 @@ export async function preparer() {
   for (const f of ['sommets.json', 'parcours.json', 'sorties.json', 'validations.json', 'photos-sommets.json']) if (fs.existsSync(path.join(DATA, f))) copier(f);
   fs.writeFileSync(path.join(D, 'reglages.json'), JSON.stringify({ ...lireJson('reglages.json', {}), lienFamille: config().adresse ?? '' }));
   for (const x of [...sorties, ...parcours.parcours]) if (x.stats) { copier(`gpx/${x.id}.gpx`); copier(`traces/${x.id}.json`); }
+  // cardio : seulement les sorties où l'option « Publier le cardio » a été activée
+  for (const s of sorties) if (s.cardioPublic === true) { const c = await C.lire(s.id); if (c) { fs.mkdirSync(path.join(D, 'cardio'), { recursive: true }); fs.writeFileSync(path.join(D, 'cardio', `${s.id}.json`), JSON.stringify(c)); } }
   for (const p of [...sorties.flatMap(s => s.photos), ...Object.values(validations).flatMap(v => v.photos ?? [])]) { copier(`photos/${p.id}.webp`); copier(`photos/${p.id}-m.webp`); }
   for (const id of Object.keys(libres)) { copier(`photos-libres/${id}.webp`); copier(`photos-libres/${id}-m.webp`); }
   fs.writeFileSync(path.join(SORTIE, MARQUE), '{"site":"Les 3000 des Pyrénées"}\n');
   return verifier();
 }
 export async function verifier() {
-  const fichiers = lister(SORTIE), pb = []; let taille = 0;
+  const fichiers = lister(SORTIE), pb = [], fs_ = path.join(SORTIE, 'data', 'sorties.json'), permis = new Set((fs.existsSync(fs_) ? JSON.parse(fs.readFileSync(fs_, 'utf8')) : []).filter(s => s.cardioPublic === true).map(s => `data/cardio/${s.id}.json`)); let taille = 0;
   for (const f of fichiers) {
     const r = path.relative(SORTIE, f).replace(/\\/g, '/'), t = fs.statSync(f).size; taille += t;
     if (!AUTORISES.test(r)) pb.push(`${r} : type de fichier non autorisé`); if (t > 95 * 1048576) pb.push(`${r} : dépasse 95 Mio`);
     if (r.endsWith('.gpx') && /<(?:\w+:)?(hr|cad|extensions|creator|author|link|power)\b|garmin/i.test(fs.readFileSync(f, 'utf8'))) pb.push(`${r} : données personnelles ou d'appareil`);
+    if (r.startsWith('data/cardio/')) { if (!permis.has(r)) pb.push(`${r} : cardio non autorisé`); }
+    else if (r.startsWith('data/') && r.endsWith('.json') && /"(fc\w*|hr|heart\w*|bpm|moyenne|zones\w*|tranches)"\s*:/i.test(fs.readFileSync(f, 'utf8'))) pb.push(`${r} : fréquence cardiaque`);
     if (/^data\/photos.*\.webp$|accueil/.test(r)) { const b = fs.readFileSync(f); if (b.includes('EXIF') || b.includes('XMP ')) pb.push(`${r} : métadonnées dans la photo`); }
     if (/\.(js|json|html)$/.test(r) && !r.startsWith('vendor/')) { const c = fs.readFileSync(f, 'utf8'); if (/(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_|-----BEGIN|AKIA[0-9A-Z]{16})/.test(c) || /[A-Za-z]:\\\\?Users/i.test(c)) pb.push(`${r} : secret ou chemin du PC`); }
   }

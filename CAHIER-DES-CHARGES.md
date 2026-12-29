@@ -21,7 +21,7 @@ profil altimétrique, distance, D+, durée, bouton « Télécharger le GPX », f
 Toutes les valeurs viennent du GPX réel. Sans trace : « Trace à venir ».
 **Récap** : distance et D+ cumulés, sommets validés / 221, liste de toutes les sorties
 (trail et course, randonnée et ski de rando, VTT et vélo). Entraînements compris.
-**Sortie** : tracé, chiffres, profil, photos placées à l'endroit de la prise de vue.
+**Sortie** : tracé, chiffres, profil, photos placées à l'endroit de la prise de vue, cardio (voir 4 ter).
 **Favoris** et **Profil** (copier le lien famille). Ajout et modification n'apparaissent que sur le PC.
 **PC** : même style, carte en grand avec panneau latéral (pas une version iPhone étirée).
 
@@ -71,13 +71,30 @@ Sans GPX : « Parcours à venir ».
 **Durée** : pour une sortie, temps total et temps en mouvement du fichier. Pour un parcours sans horodatage,
 estimation marquée « estimée » (base modifiable : 4 km/h et 300 m de D+ par heure). Je peux la corriger.
 
+## 4 ter. Fréquence cardiaque d'une sortie
+Visuel : ajout-cardio/maquette/sortie-cardio.png (chiffres inventés). Sur la page d'une sortie, de haut en bas :
+1. FC moyenne, FC max, D+, distance.
+2. Trace colorée par zone, avec légende. Zones de la montre si le fichier les donne, sinon % de la FC max :
+   <60, 60-70, 70-80, 80-90, >90. FC max réglable par moi, jamais devinée ; sans elle, une seule couleur.
+   Couleurs : #E99C65, #DD7534, #C25612, #8F3A0C, #5A2205.
+3. Bascule « Selon la distance » / « Selon le D+ » : altitude au-dessus, FC en dessous, même axe horizontal,
+   jamais deux échelles sur un graphique. D+ cumulé et lissé ; la descente reste dans la vue distance.
+4. Curseur commun (km, D+, altitude, FC) avec le point sur la trace.
+5. Tableau par tranche de 250 m de D+ : FC moyenne et FC max, mesures en montée seulement.
+Source : FIT d'origine de préférence, ou GPX contenant la FC. Sans FC : « Fréquence cardiaque non enregistrée »,
+rien d'estimé. Trous du capteur : courbe interrompue.
+**Confidentialité** : par défaut, visible uniquement dans l'outil sur mon PC ; rien sur la FC n'est publié ni envoyé
+dans le dépôt. Option « Publier le cardio » par sortie, désactivée par défaut, avec l'avertissement que le site est
+public. Une fois activée, il apparaît aussi sur iPhone et pour toute personne qui consulte le site.
+Si je remplace la trace d'une sortie, l'option revient à désactivée.
+
 ## 5. Publication et vie privée (GitHub Pages)
 - J'ajoute, valide, modifie et supprime uniquement sur mon PC, puis je clique sur « Publier ».
 - iPhone et famille : consultation seule par le lien. Aucun compte ni connexion sur le site.
 - Le site et le dépôt sont PUBLICS : tout ce qui est publié peut être vu par n'importe qui. Me le rappeler
   avant la première mise en ligne. Pages non indexées par les moteurs de recherche (ce n'est pas une protection).
 - Ne publier que des copies : photos réduites et sans métadonnées, GPX sans fréquence cardiaque ni données
-  de l'appareil. Les fichiers d'origine restent sur mon PC, hors du dépôt.
+  de l'appareil. Le cardio n'est publié que pour les sorties où j'ai activé l'option (4 ter) ; le GPX reste sans FC. Les fichiers d'origine restent sur mon PC, hors du dépôt.
 - Traces affichées et téléchargées en entier (pas de masquage).
 
 ## 6. Style outdoor
