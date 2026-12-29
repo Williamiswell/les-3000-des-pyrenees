@@ -47,7 +47,7 @@ export async function publier() {
   // garde-fou : ne jamais écraser un dépôt qui contient autre chose que ce site
   const distant = await git(['ls-remote', 'origin', 'refs/heads/main']); let bail = 'refs/heads/main:';
   if (distant) { const sha = distant.split(/\s/)[0]; await git(['fetch', '-q', '--depth', '1', 'origin', 'main']); const l = await git(['ls-tree', '--name-only', 'FETCH_HEAD']); if (!l.split('\n').includes(MARQUE)) throw new Error('Ce dépôt contient déjà autre chose. Choisis un dépôt vide pour ne rien écraser.'); bail += sha; }
-  await git(['add', '-A']); await git(['-c', 'user.name=Les 3000 des Pyrénées', '-c', 'user.email=les3000@users.noreply.github.com', 'commit', '-q', '-m', `Publication du ${new Date().toLocaleDateString('fr-FR')}`]);
+  await git(['add', '-A']); await git(['-c', 'user.name=Les 3000 des Pyrénées', '-c', 'user.email=publication@localhost', 'commit', '-q', '-m', `Publication du ${new Date().toLocaleDateString('fr-FR')}`]);
   await git(['push', `--force-with-lease=${bail}`, 'origin', 'main']);
   c.dernierePublication = new Date().toISOString(); fs.writeFileSync(CONF, JSON.stringify(c, null, 1)); return { ...v, adresse: c.adresse };
 }

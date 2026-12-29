@@ -1,1 +1,322 @@
-{}
+{
+ "balaitous": {
+  "fichier": "Balaitous est.jpg",
+  "auteur": "auteur non précisé",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Balaitous_est.jpg",
+  "description": ""
+ },
+ "frondella-nord": {
+  "fichier": "Balaitús amb Gran Diagonal i estany Arriel Alto.png",
+  "auteur": "Jordi Guilleumes",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Balait%C3%BAs_amb_Gran_Diagonal_i_estany_Arriel_Alto.png",
+  "description": "Balaitús (Pirineu aragonès) 3.144m des del Coll d'Arremoulit (2.448m)"
+ },
+ "frondella-sud-ouest": {
+  "fichier": "Balaitús amb Gran Diagonal i estany Arriel Alto.png",
+  "auteur": "Jordi Guilleumes",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Balait%C3%BAs_amb_Gran_Diagonal_i_estany_Arriel_Alto.png",
+  "description": "Balaitús (Pirineu aragonès) 3.144m des del Coll d'Arremoulit (2.448m)"
+ },
+ "grande-fache": {
+  "fichier": "P9190512.jpg",
+  "auteur": "No machine-readable author provided. Ignacio Ros assumed (based on copyright claims).",
+  "licence": "Public domain",
+  "licenceUrl": "https://commons.wikimedia.org/wiki/File:P9190512.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P9190512.jpg",
+  "description": "Circo de Piedrafita, Ibon de Campoplano, Gran facha a la izquierda y Llena Cantal a la derecha"
+ },
+ "aiguille-de-pondiellos": {
+  "fichier": "Garmo-argualas.jpg",
+  "auteur": "Jvelillagil",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Garmo-argualas.jpg",
+  "description": "Macizo de Garmone Negro y Argualas, Panticosa (Huesca)"
+ },
+ "vignemale-pique-longue": {
+  "fichier": "Vignemale Sommer.jpg",
+  "auteur": "User Sea-empress on de.wikipedia",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Vignemale_Sommer.jpg",
+  "description": "Beschreibung: Vignemale von dem Refuge des Oulettes de Gaube Quelle: Aufgenommen Ende Juli 2001 Fotograf: Sea-empress Lizenzstatus:"
+ },
+ "aiguille-superieure-du-clot-de-la-hount": {
+  "fichier": "Clot de la hount.jpg",
+  "auteur": "wolverine33",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clot_de_la_hount.jpg",
+  "description": "Pique Longue et Clot de la Hount"
+ },
+ "pic-de-cerbillona": {
+  "fichier": "Ibon de los Batans.jpg",
+  "auteur": "Babylas",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibon_de_los_Batans.jpg",
+  "description": "El Vignemale y el Ibón de los Batans desde el Collado del Letrero"
+ },
+ "aiguille-sud-ouest-de-cerbillona": {
+  "fichier": "Vignemale Face Ouest.JPG",
+  "auteur": "Babylas",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vignemale_Face_Ouest.JPG",
+  "description": "The West face of the Vignemale from the lake \"Ibón de los Batans\""
+ },
+ "pic-central-vignemale": {
+  "fichier": "Pic Central.jpg",
+  "auteur": "Bill kilgore",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_Central.jpg",
+  "description": "Vue du pic Central(à gauche) et du pic de Cerbillona (à droite)"
+ },
+ "piton-carre": {
+  "fichier": "Piton Carré.jpg",
+  "auteur": "Anoste40",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piton_Carr%C3%A9.jpg",
+  "description": "Sommet du Piton Carré depuis le glacier du Vignemale."
+ },
+ "pointe-chausenque": {
+  "fichier": "Pointe de Chausenque.jpg",
+  "auteur": "Anoste40",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pointe_de_Chausenque.jpg",
+  "description": "Pointe de Chausenque, Piton Carré, couloir de Gaube et Pique Longue du Vignemale (au dessus du glacier des Oulettes de Gaube)."
+ },
+ "epaule-de-chausenque": {
+  "fichier": "Vignemale-2005.jpg",
+  "auteur": "Seb_cazu",
+  "licence": "CC BY-SA 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Vignemale-2005.jpg",
+  "description": "Vignemale du Refuge des Oulettes de Gaube (en Juillet 2005)"
+ },
+ "petit-vignemale": {
+  "fichier": "Bayssellance Vignemale.JPG",
+  "auteur": "Acer11",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bayssellance_Vignemale.JPG",
+  "description": "Refuge Bayssellance (2 651 m) et petit Vignemale (3032 m), col de Hourquette à droite (2 734 m), vue partielle du glacier d'accès au Vignemale (3 298 m). La photo est prise du col de Labas (entre le pic de Labas et le pic de la Sède)"
+ },
+ "pic-du-taillon": {
+  "fichier": "Pic du Taillon Sheep Pyrenees France 20060820a.jpg",
+  "auteur": "Tigerente",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_du_Taillon_Sheep_Pyrenees_France_20060820a.jpg",
+  "description": "Pic du Taillon,Pyrenees, France"
+ },
+ "casque-du-marbore": {
+  "fichier": "Refuge serradets.jpg",
+  "auteur": "Joan Simon",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Refuge_serradets.jpg",
+  "description": "Refuge des Sarradets et Casque du Marboré en fond, photo prise depuis le Col des sarradets ."
+ },
+ "tour-du-marbore": {
+  "fichier": "Tour du Marboré sud.jpg",
+  "auteur": "ladoud32",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tour_du_Marbor%C3%A9_sud.jpg",
+  "description": "Tour du Marboré face sud prise le 19/07/2008"
+ },
+ "pic-occidental-de-la-cascade": {
+  "fichier": "Vue sur Petit Astazou, Marboré et l'Épaule Gavarnie.JPG",
+  "auteur": "Père Igor",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_Petit_Astazou,_Marbor%C3%A9_et_l%27%C3%89paule_Gavarnie.JPG",
+  "description": "La partie orientale du cirque de Gavarnie vue depuis le belvédère situé au nord du cirque. De gauche à droite : le Petit Astazou, le pic du Marboré et l'Épaule ; Hautes-Pyrénées, France."
+ },
+ "pic-brulle-cascade-centrale": {
+  "fichier": "Vue sur Petit Astazou, Marboré et l'Épaule Gavarnie.JPG",
+  "auteur": "Père Igor",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_Petit_Astazou,_Marbor%C3%A9_et_l%27%C3%89paule_Gavarnie.JPG",
+  "description": "La partie orientale du cirque de Gavarnie vue depuis le belvédère situé au nord du cirque. De gauche à droite : le Petit Astazou, le pic du Marboré et l'Épaule ; Hautes-Pyrénées, France."
+ },
+ "pic-oriental-de-la-cascade": {
+  "fichier": "Vue sur Petit Astazou, Marboré et l'Épaule Gavarnie.JPG",
+  "auteur": "Père Igor",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_Petit_Astazou,_Marbor%C3%A9_et_l%27%C3%89paule_Gavarnie.JPG",
+  "description": "La partie orientale du cirque de Gavarnie vue depuis le belvédère situé au nord du cirque. De gauche à droite : le Petit Astazou, le pic du Marboré et l'Épaule ; Hautes-Pyrénées, France."
+ },
+ "pic-du-marbore": {
+  "fichier": "Pic de Marboré Pyrenees 20080821.jpg",
+  "auteur": "Tigerente",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_de_Marbor%C3%A9_Pyrenees_20080821.jpg",
+  "description": "West side of Pic de Marboré, Gavarnie, France"
+ },
+ "petit-astazou": {
+  "fichier": "Grand and Petit Astazou Pyreenees France 20080818a.jpg",
+  "auteur": "Tigerente",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_and_Petit_Astazou_Pyreenees_France_20080818a.jpg",
+  "description": "Grand (left) and Petit Astazou (right) Pyreenees France"
+ },
+ "grand-astazou": {
+  "fichier": "Cirque gavarnie hiver+.jpg",
+  "auteur": "Domib34",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirque_gavarnie_hiver%2B.jpg",
+  "description": "Est du Cirque de gavarnie . De gauche (est) à droite (ouest) : grand Astazou , couloir Swan , et petit Astazou."
+ },
+ "mont-perdu": {
+  "fichier": "Cirque de Soaso et massif du Mont-Perdu.jpg",
+  "auteur": "Patrick Rouzet",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirque_de_Soaso_et_massif_du_Mont-Perdu.jpg",
+  "description": "Cirque de Soaso et massif du Mont-Perdu, dans la vallée d'Ordesa (Espagne)"
+ },
+ "punta-de-las-olas": {
+  "fichier": "Lapiaz mondoto.jpg",
+  "auteur": "Jvelillagil",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lapiaz_mondoto.jpg",
+  "description": "Lapiza en una ladera del Pico Mondoto, Añisclo (Huesca)"
+ },
+ "pic-heid": {
+  "fichier": "Le Cirque de Troumouse se dévoile, vers 2050m - panoramio.jpg",
+  "auteur": "Gilles Guillamot",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Le_Cirque_de_Troumouse_se_d%C3%A9voile,_vers_2050m_-_panoramio.jpg",
+  "description": "Le Cirque de Troumouse se dévoile, vers 2050m"
+ },
+ "pic-de-troumouse": {
+  "fichier": "Cirque-de-Barrosa-falaise-nord-Pyrenees.JPG",
+  "auteur": "Pierraille",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirque-de-Barrosa-falaise-nord-Pyrenees.JPG",
+  "description": "Falaise nord du cirque de Barrosa sous les pics de La Munia et de Troumouse, avec ses différentes couches géologiques, de haut en bas : schistes et calcaire dévoniens, ampélite à la base de laquelle court le chemin des mines au niveau du plan de chev"
+ },
+ "pic-de-serre-mourene": {
+  "fichier": "Pic de serre Mourène.jpg",
+  "auteur": "Bill kilgore",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_de_serre_Mour%C3%A8ne.jpg",
+  "description": "Pic de serre Mourène vu depuis le pic de la Munia"
+ },
+ "robinera": {
+  "fichier": "Circo de Barrosa.jpg",
+  "auteur": "Filou",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Circo_de_Barrosa.jpg",
+  "description": "Circo de Barrosa en Aragon - A gauche le pic de la Robiñera - A droite La Munia"
+ },
+ "pic-de-neouvielle": {
+  "fichier": "Pic du Néouvielle.JPG",
+  "auteur": "Ppo~frwiki",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_du_N%C3%A9ouvielle.JPG",
+  "description": "Réserve naturelle nationale du Néouvielle. Pic du Néouvielle"
+ },
+ "pic-ramougn": {
+  "fichier": "Pic Ramougn.jpg",
+  "auteur": "Ericoides",
+  "licence": "Public domain",
+  "licenceUrl": "https://commons.wikimedia.org/wiki/File:Pic_Ramougn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_Ramougn.jpg",
+  "description": "North side of Pic Ramougn from Hourquette d'Aubert"
+ },
+ "pic-des-trois-conseillers": {
+  "fichier": "Pic des trois conseillers.jpeg",
+  "auteur": "Bill kilgore",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pic_des_trois_conseillers.jpeg",
+  "description": "Vue du pic des Trois Conseillers (au premier plan)."
+ },
+ "turon-de-neouvielle": {
+  "fichier": "Barrage de Cap de Long.JPG",
+  "auteur": "Jeanmilu",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barrage_de_Cap_de_Long.JPG",
+  "description": "Le barrage de Cap de Long en basses eaux."
+ },
+ "pointe-reboul-vidal": {
+  "fichier": "Barrage de Cap de Long.JPG",
+  "auteur": "Jeanmilu",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barrage_de_Cap_de_Long.JPG",
+  "description": "Le barrage de Cap de Long en basses eaux."
+ },
+ "pale-crabounouse": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ },
+ "pic-maubic": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ },
+ "pic-long": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ },
+ "aiguille-badet": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ },
+ "pic-badet": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ },
+ "pic-maou": {
+  "fichier": "PicLong.jpg",
+  "auteur": "Boudi",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PicLong.jpg",
+  "description": "Pic Long's North face overlooks Tourrat lake (view from Turon de Néouvielle)"
+ }
+}

@@ -1,0 +1,17 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import sharp from 'sharp'; import exifr from 'exifr';
+import { lireTrace, lirePhoto, instant, activiteDepuis } from '../outil/fichiers.mjs';
+// petit fichier FIT fabriqué selon le format officiel (message « record »)
+function fit(pts) {
+  const crc = b => { const T = [0, 0xCC01, 0xD801, 0x1400, 0xF001, 0x3C00, 0x2800, 0xE401, 0xA001, 0x6C00, 0x7800, 0xB401, 0x5000, 0x9C01, 0x8801, 0x4400]; let c = 0; for (const x of b) { let t = T[c & 15]; c = (c >> 4) & 0xFFF; c = c ^ t ^ T[x & 15]; t = T[c & 15]; c = (c >> 4) & 0xFFF; c = c ^ t ^ T[(x >> 4) & 15]; } return c; };
+  const def = Buffer.from([0x40, 0, 0, 20, 0, 4, 253, 4, 0x86, 0, 4, 0x85, 1, 4, 0x85, 2, 2, 0x84]); const l = [def];
+  for (const [la, lo, e, t] of pts) { const b = Buffer.alloc(15); b.writeUInt32LE(t / 1000 - 631065600, 1); b.writeInt32LE(Math.round(la * 2 ** 31 / 180), 5); b.writeInt32LE(Math.round(lo * 2 ** 31 / 180), 9); b.writeUInt16LE((e + 500) * 5, 13); l.push(b); }
+  const d = Buffer.concat(l), h = Buffer.alloc(14); h[0] = 14; h[1] = 0x10; h.writeUInt16LE(2100, 2); h.writeUInt32LE(d.length, 4); h.write('.FIT', 8, 'latin1'); h.writeUInt16LE(crc(h.subarray(0, 12)), 12); const c = Buffer.alloc(2); c.writeUInt16LE(crc(Buffer.concat([h, d]))); return Buffer.concat([h, d, c]);
+}
+test('fichier FIT', async () => { const T = Date.UTC(2026, 6, 1, 6), t = await lireTrace(fit([[42.5, 2.4, 1200, T], [42.501, 2.401, 1260, T + 60000], [42.502, 2.402, 1300, T + 120000]])); assert.equal(t.points.length, 3); assert.ok(Math.abs(t.points[1].lat - 42.501) < 1e-5 && Math.abs(t.points[1].ele - 1260) < 1, JSON.stringify(t.points[1])); assert.equal(t.points[2].t, T + 120000); });
+test('photo : copie sans métadonnées, orientation et position lues', async () => {
+  const src = await sharp({ create: { width: 300, height: 200, channels: 3, background: '#48c' } }).jpeg().withExif({ IFD0: { Make: 'Apple', Orientation: '6' }, IFD2: { DateTimeOriginal: '2026:07:14 10:00:00' }, IFD3: { GPSLatitudeRef: 'N', GPSLatitude: '42/1 30/1 0/1', GPSLongitudeRef: 'W', GPSLongitude: '0/1 30/1 0/1' } }).withMetadata({ orientation: 6 }).toBuffer();
+  const p = await lirePhoto(src); assert.equal(p.heure, '2026-07-14T10:00:00'); assert.ok(Math.abs(p.lat - 42.5) < 1e-6 && Math.abs(p.lon + .5) < 1e-6, `${p.lat} ${p.lon}`); const m = await sharp(p.grande).metadata(); assert.deepEqual([m.width, m.height, m.exif, m.xmp], [200, 300, undefined, undefined]); assert.ok(!(await exifr.parse(p.grande).catch(() => null)));
+});
+test('photo HEIC', { skip: !fs.existsSync('.tests/exemple.heic') }, async () => { const p = await lirePhoto(fs.readFileSync('.tests/exemple.heic')); const m = await sharp(p.grande).metadata(); assert.equal(m.format, 'webp'); assert.ok(m.width > 400); });
+test('fuseaux horaires', () => { assert.equal(new Date(instant('2026-07-14T10:00:00', null)).toISOString(), '2026-07-14T08:00:00.000Z'); assert.equal(new Date(instant('2026-12-14T10:00:00', null)).toISOString(), '2026-12-14T09:00:00.000Z'); assert.equal(new Date(instant('2026-07-14T10:00:00', '+01:00')).toISOString(), '2026-07-14T09:00:00.000Z'); });
+test('activités Garmin', () => assert.deepEqual(['hiking', 'trail_running', 'running', 'mountain_biking', 'road_biking', 'backcountry_skiing'].map(activiteDepuis), ['rando', 'trail', 'course', 'vtt', 'velo', 'ski']));

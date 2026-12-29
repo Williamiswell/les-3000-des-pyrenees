@@ -107,12 +107,12 @@ function cadrerRelief() {
   const c = choisi ? [choisi.longitude, choisi.latitude] : map.getCenter();
   if (traceCourante) { const b = map.cameraForBounds(traceCourante.bornes, { padding: 30 }); // regarde le sommet depuis le départ
     const [x0, y0] = traceCourante.points[0], [x1, y1] = choisi ? c : traceCourante.haut; const cap = Math.atan2((x1 - x0) * Math.cos(y0 * Math.PI / 180), y1 - y0) * 180 / Math.PI;
-    map.easeTo({ center: b.center, zoom: b.zoom + .1, pitch: 60, bearing: cap, duration: 1500 }); } else map.easeTo({ center: c, zoom: Math.max(map.getZoom(), choisi ? 13.3 : 11), pitch: 65, duration: 1500 });
+    map.easeTo({ center: b.center, zoom: b.zoom - (mobile() ? .7 : .1), pitch: 60, bearing: cap, duration: 1500 }); } else map.easeTo({ center: c, zoom: Math.max(map.getZoom(), choisi ? 13.3 : 11), pitch: 65, duration: 1500 });
 }
 let choisi = null;
 export async function selectionner(s) { await pret; choisi = s; map.getSource('choisi').setData({ type: 'FeatureCollection', features: s ? [{ type: 'Feature', geometry: { type: 'Point', coordinates: [s.longitude, s.latitude] }, properties: { valide: etat.valides.has(s.id) ? 1 : 0 } }] : [] }); }
 export function recentrer() {
-  if (relief) return cadrerRelief(); const marge = document.body.classList.contains('vue-fiche') && mobile() ? { top: 90, bottom: 40, left: 30, right: 70 } : { top: 60, bottom: 60, left: 60, right: 90 };
+  if (relief) return cadrerRelief(); const marge = document.body.classList.contains('vue-fiche') && mobile() ? { top: 125, bottom: 40, left: 35, right: 75 } : { top: 60, bottom: 60, left: 60, right: 90 };
   if (traceCourante) map.fitBounds(traceCourante.bornes, { padding: marge, maxZoom: 15, duration: 700 }); else if (choisi) map.easeTo({ center: [choisi.longitude, choisi.latitude], zoom: 13.6, duration: 700 }); else map.fitBounds(PYRENEES, { padding: 10, duration: 700 });
 }
 export async function afficherTrace(t, photos = [], surPhoto) {
