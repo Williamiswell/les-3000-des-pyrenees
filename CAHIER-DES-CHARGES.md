@@ -83,6 +83,16 @@ estimation marquée « estimée » (base modifiable : 4 km/h et 300 m de D+ par 
 (GR blanc et rouge, GR de Pays jaune et rouge, PR jaune, balisages espagnols), dans l'ordre et par kilomètres.
 Le reste est marqué « hors sentier balisé ou non renseigné ». Pas de drapeau décoratif à côté des titres.
 
+**Origine et passages**, sur chaque parcours :
+- **Origine du tracé** : camptocamp, calculé à partir d'OpenStreetMap, ma sortie Garmin ou fichier ajouté à la main, avec
+  le lien vers la page d'origine et la licence.
+- **Date de création du tracé** : celle donnée par la source (camptocamp : mise en ligne du tracé actuel). Tracé calculé par
+  l'outil : « calculé le ». Inconnue : « non renseignée », jamais déduite.
+- **Dernier passage signalé** : la plus récente entre ma dernière sortie sur ce parcours et la dernière sortie camptocamp
+  liée à l'itinéraire, avec date, lien et provenance. Sinon « aucun passage connu ». Une modification d'OpenStreetMap n'est
+  pas un passage. Ma sortie compte si elle valide le sommet et suit au moins 90 % du tracé à moins de 60 m.
+- Date de mise à jour affichée. Si camptocamp ne répond pas, garder l'ancienne information et son ancienne date.
+
 ## 4 ter. Fréquence cardiaque d'une sortie
 Visuel : ajout-cardio/maquette/sortie-cardio.png (chiffres inventés). Sur la page d'une sortie, de haut en bas :
 1. FC moyenne, FC max, D+, distance.

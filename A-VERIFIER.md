@@ -118,3 +118,7 @@ Balaïtous, Tour de Costérillou, Aiguille d'Ussel, Aiguille Cadier, Frondella n
 - Sentinel-2 : vérifié avec le vrai service le 30/12/2026. Quota mensuel épuisé : jamais rencontré, message testé en simulation seulement.
 - Neige vue du ciel : lien vérifié au 30/12/2026 ; Copernicus peut changer ses adresses.
 - Heatmap Strava : sans connexion, Strava renvoie vers sa carte générale. À vérifier avec ton compte.
+
+## Origine et passages des parcours (30/12/2026)
+- 274 parcours calculés sur 283 : « aucun passage connu ». À compléter avec mes sorties.
+- Camptocamp, Pic Maubic et Carlit : itinéraires de ski dont la dernière sortie liée est une randonnée. Elle ne prouve pas un passage à ski.

@@ -1,0 +1,9 @@
+// node tests/infos.e2e.mjs <adresse> <captures>   Origine et passages, sur iPhone et PC.
+import { chromium, webkit, devices } from 'playwright'; import assert from 'node:assert/strict'; const [,, url, cap] = process.argv; let ko = 0;
+await Promise.all([['pc', () => chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] }), { viewport: { width: 1440, height: 900 } }], ['iphone', () => webkit.launch(), devices['iPhone 14']]].map(async ([n, f, o]) => {
+  const b = await f(), p = await (await b.newContext(o)).newPage(); p.setDefaultTimeout(12000);
+  try { for (const [id, re, liens] of [['pic-du-taillon', /Camptocamp[\s\S]*CC BY-SA 3\.0[\s\S]*mis en ligne le 24 mai 2016[\s\S]*14 juillet 2026[\s\S]*sortie publiée sur Camptocamp[\s\S]*mises à jour le/, ['routes/54516', 'outings/1926990', 'by-sa/3.0']], ['canigou', /Calculé à partir d’OpenStreetMap[\s\S]*ODbL[\s\S]*calculé le 29 décembre 2026[\s\S]*aucun passage connu[\s\S]*mises à jour le/, ['copyright', 'odbl']]]) {
+    const l = (await (await fetch(`${url}data/parcours.json`)).json()).parcours.filter(x => x.sommet === id), v = l.find(x => id !== 'pic-du-taillon' || x.source.type === 'camptocamp'); await p.goto(`${url}#/sommet/${id}`); await p.waitForTimeout(3000); await p.selectOption('#choix-trace', v.id); await p.waitForTimeout(1200);
+    const s = p.locator('.origine'); assert.match(await s.textContent(), re); for (const x of liens) assert.equal(await s.locator(`a[href*="${x}"]`).count() > 0, true, x); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); await s.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); await p.screenshot({ path: `${cap}/inf-${n}-${id}.png` }); console.log(`✔ ${n} ${id}`); }
+  } catch (e) { ko++; console.log(`✖ ${n} ${e.message.slice(0, 700)}`); } await b.close(); }));
+process.exit(ko ? 1 : 0);

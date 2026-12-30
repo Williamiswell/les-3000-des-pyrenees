@@ -36,3 +36,16 @@ export function blocBalisage(p) {
   const l = p.balisage; if (!l?.length) return h`<section class="balisage-reel"><h2>Balisage</h2><p>Balisage à venir.</p></section>`;
   return h`<section class="balisage-reel"><h2>Balisage</h2><ol>${l.map(x => h`<li><b class="kms">km ${nb(x.de, 1)} à ${nb(x.a, 1)}</b><div>${x.balises.length ? x.balises.map(b => h`<p>${marque(b.couleurs)}<span><b>${b.nom}</b> ${b.type === 'GR' ? '' : `${b.type}, `}${b.couleurs.length > 1 ? `${b.couleurs.slice(0, -1).join(', ')} et ${b.couleurs.at(-1)}` : b.couleurs[0]}</span></p>`) : h`<p class="sans">Hors sentier balisé ou non renseigné</p>`}</div></li>`)}</ol><p class="sources">${p.type === 'aller-retour' ? 'Balisage de l’aller ; le retour suit le même chemin. ' : ''}Source : itinéraires balisés © contributeurs <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. Les marques sur le terrain peuvent différer.</p></section>`;
 }
+
+/* ---- Origine, date et dernier passage d'un parcours ---- */
+const jourFr = d => new Date(d.length > 10 ? d : `${d}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const sur = u => /^https?:\/\//i.test(u ?? '') ? u : null, vers = (u, t) => sur(u) ? h`<a href="${u}" target="_blank" rel="noopener">${t}</a>` : t;
+const ORIGINES = { camptocamp: 'Camptocamp', osm: 'Calculé à partir d’OpenStreetMap', garmin: 'Ma sortie Garmin', fichier: 'Fichier ajouté à la main' };
+export function blocOrigine(p) {
+  const s = p.source ?? {}, i = p.infos ?? {}, t = i.trace, nom = ORIGINES[s.type] ?? s.nom ?? 'Non renseignée', auto = s.type === 'osm' || s.type === 'camptocamp';
+  const l = [i.sortie && { date: i.sortie.date, lien: h`<a href="#/sortie/${i.sortie.id}">ma sortie</a>` }, i.camptocamp && { date: i.camptocamp.date, lien: h`${vers(`https://www.camptocamp.org/outings/${i.camptocamp.id}`, 'sortie publiée sur Camptocamp')}${i.camptocamp.activite ? ` (${i.camptocamp.activite})` : ''}` }].filter(Boolean).sort((a, b) => b.date.slice(0, 10).localeCompare(a.date.slice(0, 10)))[0];
+  return h`<section class="origine"><h2>Origine et passages</h2><dl class="infos"><div><dt>Origine du tracé</dt><dd>${auto ? vers(s.url, nom) : nom}${!auto && (sur(s.url) || (s.nom && s.nom !== nom && s.nom !== 'Mon fichier')) ? h`<small>${vers(s.url, s.nom)}</small>` : ''}<small>Licence : ${s.licence ? vers(s.licenceUrl, s.licence) : 'non renseignée'}</small></dd></div>
+    <div><dt>Date de création du tracé</dt><dd>${t?.date ? `${t.type === 'calcul' ? 'calculé le ' : s.type === 'camptocamp' ? 'mis en ligne le ' : ''}${jourFr(t.date)}` : 'non renseignée'}</dd></div>
+    <div><dt>Dernier passage signalé</dt><dd>${l ? h`${jourFr(l.date)}<small>${l.lien}</small>` : 'aucun passage connu'}</dd></div></dl>
+    <p class="sources">${s.type === 'osm' ? '© contributeurs OpenStreetMap ; altitudes Mapterhorn. ' : s.type === 'camptocamp' ? 'Tracé des contributeurs de Camptocamp ; altitudes recalculées avec Mapterhorn. ' : ''}${i.maj ? `Informations mises à jour le ${jourFr(i.maj)}.` : 'Date de mise à jour non renseignée.'}</p></section>`;
+}

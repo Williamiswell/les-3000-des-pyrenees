@@ -26,7 +26,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -61,7 +63,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-cagire-rando-osm1",
@@ -89,7 +100,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -111,7 +124,16 @@
      "a": 4.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-cagire-rando-osm2",
@@ -139,7 +161,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -161,7 +185,16 @@
      "a": 6.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-milieu-tapou-rando-osm1",
@@ -196,7 +229,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -237,7 +272,16 @@
      "a": 12.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-pic-de-tapou-rando-osm1",
@@ -272,7 +316,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -313,7 +359,16 @@
      "a": 12.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-milieu-tapou-rando-osm2",
@@ -348,7 +403,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -370,7 +427,16 @@
      "a": 13.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-pic-de-tapou-rando-osm2",
@@ -405,7 +471,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -427,7 +495,16 @@
      "a": 13.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-estaragne-rando-osm1",
@@ -462,7 +539,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -484,7 +563,16 @@
      "a": 3.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-campbieil-rando-osm1",
@@ -519,7 +607,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -541,7 +631,16 @@
      "a": 4.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-carlit-rando-osm1",
@@ -574,7 +673,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -630,7 +731,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-carlit-rando-osm2",
@@ -663,7 +773,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -719,7 +831,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-montcalm-rando-osm1",
@@ -752,7 +873,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -838,7 +961,16 @@
      "a": 8.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-sud-rando-osm1",
@@ -871,7 +1003,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -893,7 +1027,16 @@
      "a": 9.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-robinera-rando-osm1",
@@ -930,7 +1073,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -971,7 +1116,16 @@
      "a": 9.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-montcalm-rando-osm2",
@@ -1004,7 +1158,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1090,7 +1246,16 @@
      "a": 9.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-puigmal-rando-osm1",
@@ -1123,7 +1288,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1164,7 +1331,16 @@
      "a": 10.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-des-trois-conseillers-rando-osm1",
@@ -1197,7 +1373,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1238,7 +1416,16 @@
      "a": 11.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-turon-de-neouvielle-rando-osm1",
@@ -1271,7 +1458,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1312,7 +1501,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-reboul-vidal-rando-osm1",
@@ -1345,7 +1543,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1386,7 +1586,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-oriental-de-clarabide-rando-osm1",
@@ -1419,7 +1628,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1501,7 +1712,16 @@
      "a": 11.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-clarabide-rando-osm1",
@@ -1534,7 +1754,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1616,7 +1838,16 @@
      "a": 12.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-maubic-ski-c2c49587",
@@ -1652,7 +1883,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/49587",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1674,7 +1907,20 @@
      "a": 5.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2012-08-19"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1659961,
+     "date": "2024-07-02",
+     "activite": "randonnée, neige et glace"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-neouvielle-rando-osm1",
@@ -1709,7 +1955,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1731,7 +1979,16 @@
      "a": 5.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-sud-rando-osm2",
@@ -1766,7 +2023,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1788,7 +2047,16 @@
      "a": 7.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-des-trois-conseillers-rando-osm2",
@@ -1823,7 +2091,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1845,7 +2115,16 @@
      "a": 9.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-turon-de-neouvielle-rando-osm2",
@@ -1880,7 +2159,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1902,7 +2183,16 @@
      "a": 9.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-reboul-vidal-rando-osm2",
@@ -1937,7 +2227,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -1959,7 +2251,16 @@
      "a": 9.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grande-fache-rando-osm1",
@@ -1996,7 +2297,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2018,7 +2321,16 @@
      "a": 13.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grande-fache-rando-osm2",
@@ -2060,7 +2372,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2120,7 +2434,16 @@
      "a": 12.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-neouvielle-rando-osm2",
@@ -2157,7 +2480,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2179,7 +2504,16 @@
      "a": 3.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-carlit-ski-c2c51803",
@@ -2216,7 +2550,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/51803",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2296,7 +2632,20 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2021-08-28"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1929983,
+     "date": "2026-07-21",
+     "activite": "randonnée, alpinisme"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-taillon-rando-osm1",
@@ -2343,7 +2692,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2365,7 +2716,16 @@
      "a": 7.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuc-de-molieres-mulleres-rando-osm1",
@@ -2403,7 +2763,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2425,7 +2787,16 @@
      "a": 6.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tusse-de-remune-rando-osm1",
@@ -2467,7 +2838,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2489,7 +2862,16 @@
      "a": 7.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-lustou-rando-osm1",
@@ -2527,7 +2909,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2574,7 +2958,16 @@
      "a": 6.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-rabada-rando-osm1",
@@ -2616,7 +3009,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2638,7 +3033,16 @@
      "a": 7.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tusse-de-remune-rando-osm2",
@@ -2676,7 +3080,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2698,7 +3104,16 @@
      "a": 7.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gabietou-oriental-rando-osm1",
@@ -2745,7 +3160,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2767,7 +3184,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-rabada-rando-osm2",
@@ -2805,7 +3231,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2827,7 +3255,16 @@
      "a": 7.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-de-literole-rando-osm1",
@@ -2865,7 +3302,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2887,7 +3326,16 @@
      "a": 7.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuc-de-molieres-mulleres-rando-osm2",
@@ -2925,7 +3373,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -2947,7 +3397,16 @@
      "a": 8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-de-literole-rando-osm1",
@@ -2985,7 +3444,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3007,7 +3468,16 @@
      "a": 7.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-hito-oriental-du-perdiguere-rando-osm1",
@@ -3049,7 +3519,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3071,7 +3543,16 @@
      "a": 8.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-de-literole-rando-osm2",
@@ -3109,7 +3590,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3131,7 +3614,16 @@
      "a": 8.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-perdiguere-rando-osm1",
@@ -3173,7 +3665,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3195,7 +3689,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-araguells-rando-osm1",
@@ -3233,7 +3736,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3282,7 +3787,16 @@
      "a": 8.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-de-literole-rando-osm2",
@@ -3320,7 +3834,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3342,7 +3858,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-hito-occidental-du-perdiguere-rando-osm1",
@@ -3384,7 +3909,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3406,7 +3933,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-alta-de-comalesbienes-rando-osm1",
@@ -3444,7 +3980,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3466,7 +4004,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-araguells-rando-osm2",
@@ -3504,7 +4051,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3553,7 +4102,16 @@
      "a": 9.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-sotllo-port-de-sullo-rando-osm1",
@@ -3591,7 +4149,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3690,7 +4250,16 @@
      "a": 8.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-de-lliterola-rando-osm1",
@@ -3732,7 +4301,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3754,7 +4325,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petit-astazou-rando-osm1",
@@ -3796,7 +4376,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3818,7 +4400,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-batoua-culfreda-rando-osm1",
@@ -3856,7 +4447,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -3981,7 +4574,16 @@
      "a": 10.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-astazou-rando-osm1",
@@ -4023,7 +4625,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4045,7 +4649,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-culfreda-central-rando-osm1",
@@ -4083,7 +4696,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4208,7 +4823,16 @@
      "a": 10.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-sotllo-port-de-sullo-rando-osm2",
@@ -4246,7 +4870,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4345,7 +4971,16 @@
      "a": 9.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-culfreda-nord-est-rando-osm1",
@@ -4383,7 +5018,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4508,7 +5145,16 @@
      "a": 10.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-vallibierna-rando-osm1",
@@ -4546,7 +5192,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4637,7 +5285,16 @@
      "a": 10.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-montcalm-rando-c2c240995",
@@ -4665,7 +5322,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/240995",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4775,7 +5434,20 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2014-08-09"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1798314,
+     "date": "2025-07-27",
+     "activite": "randonnée"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-de-las-culebras-rando-osm1",
@@ -4813,7 +5485,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4835,7 +5509,16 @@
      "a": 11.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-alta-de-comalesbienes-rando-osm2",
@@ -4873,7 +5556,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4895,7 +5580,16 @@
      "a": 11.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-des-spijeoles-rando-osm1",
@@ -4933,7 +5627,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -4974,7 +5670,16 @@
      "a": 10.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-vallibierna-rando-osm2",
@@ -5012,7 +5717,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5108,7 +5815,16 @@
      "a": 11.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-antecime-sud-est-du-russell-rando-osm1",
@@ -5146,7 +5862,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5237,7 +5955,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-forqueta-rando-osm1",
@@ -5275,7 +6002,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5368,7 +6097,16 @@
      "a": 11.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-russell-rando-osm1",
@@ -5406,7 +6144,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5497,7 +6237,16 @@
      "a": 11.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-taillon-rando-osm2",
@@ -5542,7 +6291,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5602,7 +6353,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-sud-est-de-la-forqueta-rando-osm1",
@@ -5640,7 +6400,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5733,7 +6495,16 @@
      "a": 11.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-lourde-rocheblave-rando-osm1",
@@ -5771,7 +6542,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5853,7 +6626,16 @@
      "a": 12.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-des-spijeoles-rando-osm2",
@@ -5891,7 +6673,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -5932,7 +6716,16 @@
      "a": 11.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-antecime-sud-est-du-russell-rando-osm2",
@@ -5970,7 +6763,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6066,7 +6861,16 @@
      "a": 12.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-gourdon-rando-osm1",
@@ -6104,7 +6908,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6145,7 +6951,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tour-armengaud-rando-osm1",
@@ -6183,7 +6998,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6265,7 +7082,16 @@
      "a": 12.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-maubic-rando-osm1",
@@ -6305,7 +7131,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6327,7 +7155,16 @@
      "a": 6.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-campbieil-rando-c2c787206",
@@ -6357,7 +7194,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/787206",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6379,7 +7218,20 @@
      "a": 12.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2016-08-11"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1870672,
+     "date": "2024-09-15",
+     "activite": "randonnée"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-estaragne-rando-c2c787206",
@@ -6409,7 +7261,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/787206",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6431,7 +7285,20 @@
      "a": 12.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2016-08-11"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1870672,
+     "date": "2024-09-15",
+     "activite": "randonnée"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-astazou-rando-osm2",
@@ -6476,7 +7343,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6498,7 +7367,16 @@
      "a": 10.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petit-astazou-rando-osm2",
@@ -6543,7 +7421,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6565,7 +7445,16 @@
      "a": 10.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-mont-valier-rando-osm1",
@@ -6601,7 +7490,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6680,7 +7571,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-mont-valier-rando-osm2",
@@ -6716,7 +7616,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6776,7 +7678,16 @@
      "a": 9.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gabietou-oriental-rando-osm2",
@@ -6821,7 +7732,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6843,7 +7756,16 @@
      "a": 13.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-maubic-rando-osm2",
@@ -6885,7 +7807,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6907,7 +7831,16 @@
      "a": 9.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-boum-rando-osm1",
@@ -6954,7 +7887,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -6976,7 +7911,16 @@
      "a": 5.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-casque-du-marbore-rando-osm1",
@@ -7028,7 +7972,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7050,7 +7996,16 @@
      "a": 7.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-alba-rando-osm1",
@@ -7097,7 +8052,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7146,7 +8103,16 @@
      "a": 5.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-le-bondidier-rando-osm1",
@@ -7193,7 +8159,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7242,7 +8210,16 @@
      "a": 6.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-sayo-rando-osm1",
@@ -7289,7 +8266,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7338,7 +8317,16 @@
      "a": 6.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-alba-rando-osm2",
@@ -7381,7 +8369,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7457,7 +8447,16 @@
      "a": 6.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-boum-rando-osm2",
@@ -7500,7 +8499,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7522,7 +8523,16 @@
      "a": 6.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-jean-garnier-rando-osm1",
@@ -7569,7 +8579,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7591,7 +8603,16 @@
      "a": 8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-cordier-rando-osm1",
@@ -7638,7 +8659,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7687,7 +8710,16 @@
      "a": 6.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-jean-garnier-rando-osm2",
@@ -7730,7 +8762,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7752,7 +8786,16 @@
      "a": 7.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-oriental-des-crabioules-rando-osm1",
@@ -7799,7 +8842,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7821,7 +8866,16 @@
      "a": 8.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-oriental-des-crabioules-rando-osm2",
@@ -7864,7 +8918,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7886,7 +8942,16 @@
      "a": 7.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-occidental-des-crabioules-rando-osm1",
@@ -7933,7 +8998,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -7955,7 +9022,16 @@
      "a": 8.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-royo-rando-osm1",
@@ -8002,7 +9078,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8024,7 +9102,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-occidental-des-crabioules-rando-osm2",
@@ -8067,7 +9154,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8089,7 +9178,16 @@
      "a": 7.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-maladeta-rando-osm1",
@@ -8141,7 +9239,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8209,7 +9309,16 @@
      "a": 9.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-juncadella-rando-osm1",
@@ -8252,7 +9361,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8301,7 +9412,16 @@
      "a": 8.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-juncadella-rando-osm2",
@@ -8344,7 +9464,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8393,7 +9515,16 @@
      "a": 9.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-quayrat-rando-osm1",
@@ -8436,7 +9567,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8477,7 +9610,16 @@
      "a": 9.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-tchihatcheff-rando-osm1",
@@ -8520,7 +9662,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8583,7 +9727,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-argarot-rando-osm1",
@@ -8626,7 +9779,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8689,7 +9844,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aneto-rando-osm1",
@@ -8741,7 +9905,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8809,7 +9975,16 @@
      "a": 11.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-maladeta-rando-osm2",
@@ -8857,7 +10032,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -8925,7 +10102,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-eriste-sud-rando-osm1",
@@ -8968,7 +10154,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9028,7 +10216,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-pic-d-eriste-rando-osm1",
@@ -9071,7 +10268,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9131,7 +10330,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-verdaguer-rando-osm1",
@@ -9174,7 +10382,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9210,7 +10420,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-quayrat-rando-osm2",
@@ -9253,7 +10472,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9294,7 +10515,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-eriste-sud-rando-osm2",
@@ -9337,7 +10567,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9373,7 +10605,16 @@
      "a": 10.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-pic-d-eriste-rando-osm2",
@@ -9416,7 +10657,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9452,7 +10695,16 @@
      "a": 10.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pique-d-estats-rando-osm1",
@@ -9495,7 +10747,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9531,7 +10785,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-epaule-de-l-aneto-rando-osm1",
@@ -9583,7 +10846,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9651,7 +10916,16 @@
      "a": 11.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-casque-du-marbore-rando-osm2",
@@ -9701,7 +10975,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9761,7 +11037,16 @@
      "a": 10.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-frondella-centrale-rando-osm1",
@@ -9809,7 +11094,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9869,7 +11156,16 @@
      "a": 12.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-tchihatcheff-rando-osm2",
@@ -9912,7 +11208,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -9961,7 +11259,16 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-argarot-rando-osm2",
@@ -10004,7 +11311,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10053,7 +11362,16 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gabietou-occidental-rando-osm1",
@@ -10096,7 +11414,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10164,7 +11484,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-tourrat-rando-osm1",
@@ -10209,7 +11538,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10231,7 +11562,16 @@
      "a": 6.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-frondella-centrale-rando-osm2",
@@ -10283,7 +11623,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10324,7 +11666,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-frondella-rando-osm1",
@@ -10376,7 +11727,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10417,7 +11770,16 @@
      "a": 9.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-frondella-rando-osm2",
@@ -10469,7 +11831,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10524,7 +11888,16 @@
      "a": 10.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gabietou-occidental-rando-osm2",
@@ -10571,7 +11944,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10612,7 +11987,16 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-le-bondidier-rando-osm2",
@@ -10660,7 +12044,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10696,7 +12082,16 @@
      "a": 5.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-sayo-rando-osm2",
@@ -10744,7 +12139,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10780,7 +12177,16 @@
      "a": 6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-cordier-rando-osm2",
@@ -10828,7 +12234,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10864,7 +12272,16 @@
      "a": 6.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aneto-rando-osm2",
@@ -10917,7 +12334,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -10953,7 +12372,16 @@
      "a": 6.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-epaule-de-l-aneto-rando-osm2",
@@ -11006,7 +12434,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11042,7 +12472,16 @@
      "a": 7.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-tourrat-rando-osm2",
@@ -11089,7 +12528,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11111,7 +12552,16 @@
      "a": 9.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gendarme-d-alba-rando-osm1",
@@ -11158,7 +12608,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11207,7 +12659,16 @@
      "a": 5.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-midi-d-ossau-rando-osm1",
@@ -11246,7 +12707,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11287,7 +12750,16 @@
      "a": 7.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-gendarme-d-alba-rando-osm2",
@@ -11330,7 +12802,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11406,7 +12880,16 @@
      "a": 6.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-midi-d-ossau-rando-osm2",
@@ -11445,7 +12928,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11486,7 +12971,16 @@
      "a": 8.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-navarro-rando-osm1",
@@ -11533,7 +13027,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11555,7 +13051,16 @@
      "a": 8.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-navarro-rando-osm2",
@@ -11598,7 +13103,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11620,7 +13127,16 @@
      "a": 7.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pico-de-comaloforno-rando-osm1",
@@ -11663,7 +13179,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11719,7 +13237,16 @@
      "a": 7.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-mamy-rando-osm1",
@@ -11762,7 +13289,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11784,7 +13313,16 @@
      "a": 7.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-balaitous-rando-osm1",
@@ -11832,7 +13370,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11854,7 +13394,16 @@
      "a": 7.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-lacq-rando-osm1",
@@ -11897,7 +13446,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11919,7 +13470,16 @@
      "a": 7.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-mamy-rando-osm2",
@@ -11966,7 +13526,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -11988,7 +13550,16 @@
      "a": 8.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-maupas-rando-osm1",
@@ -12031,7 +13602,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12053,7 +13626,16 @@
      "a": 8.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-lacq-rando-osm2",
@@ -12100,7 +13682,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12122,7 +13706,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pico-de-comaloforno-rando-osm2",
@@ -12165,7 +13758,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12221,7 +13816,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-del-mig-sud-jolis-rando-osm1",
@@ -12264,7 +13868,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12320,7 +13926,16 @@
      "a": 8.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-del-mig-nord-simo-rando-osm1",
@@ -12363,7 +13978,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12419,7 +14036,16 @@
      "a": 8.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-balaitous-rando-osm2",
@@ -12467,7 +14093,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12489,7 +14117,16 @@
      "a": 8.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-maupas-rando-osm2",
@@ -12536,7 +14173,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12558,7 +14197,16 @@
      "a": 8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-del-mig-sud-jolis-rando-osm2",
@@ -12601,7 +14249,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12657,7 +14307,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-del-mig-nord-simo-rando-osm2",
@@ -12700,7 +14359,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12756,7 +14417,16 @@
      "a": 9.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-verdaguer-rando-osm2",
@@ -12799,7 +14469,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -12898,7 +14570,16 @@
      "a": 8.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pique-d-estats-rando-osm2",
@@ -12941,7 +14622,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13040,7 +14723,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-nord-rando-osm1",
@@ -13083,7 +14775,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13139,7 +14833,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-besiberri-nord-rando-osm2",
@@ -13182,7 +14885,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13204,7 +14909,16 @@
      "a": 11.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-gabarro-rando-osm1",
@@ -13247,7 +14961,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13346,7 +15062,16 @@
      "a": 8.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-du-col-de-coronas-rando-osm1",
@@ -13398,7 +15123,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13466,7 +15193,16 @@
      "a": 11.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-daviu-rando-osm1",
@@ -13518,7 +15254,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13586,7 +15324,16 @@
      "a": 11.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-coronas-rando-osm1",
@@ -13638,7 +15385,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13706,7 +15455,16 @@
      "a": 11.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-escudier-rando-osm1",
@@ -13758,7 +15516,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13826,7 +15586,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-de-las-culebras-rando-osm2",
@@ -13869,7 +15638,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -13960,7 +15731,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-rodo-de-canalbona-rando-osm1",
@@ -14003,7 +15783,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14121,7 +15903,16 @@
      "a": 9.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-sud-ouest-du-russell-rando-osm1",
@@ -14164,7 +15955,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14227,7 +16020,16 @@
      "a": 13,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-gabarro-rando-osm2",
@@ -14270,7 +16072,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14311,7 +16115,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-milieu-rando-osm1",
@@ -14363,7 +16176,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14431,7 +16246,16 @@
      "a": 12,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-sud-du-russell-rando-osm1",
@@ -14474,7 +16298,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14565,7 +16391,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-dent-de-llardana-rando-osm1",
@@ -14608,7 +16443,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14701,7 +16538,16 @@
      "a": 11.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-cadier-rando-osm1",
@@ -14754,7 +16600,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14814,7 +16662,16 @@
      "a": 12.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-rodo-de-canalbona-rando-osm2",
@@ -14857,7 +16714,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14898,7 +16757,16 @@
      "a": 9.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-belloc-sud-rando-osm1",
@@ -14941,7 +16809,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -14982,7 +16852,16 @@
      "a": 11.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-belloc-centrale-rando-osm1",
@@ -15025,7 +16904,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15066,7 +16947,16 @@
      "a": 11.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-sud-du-russell-rando-osm2",
@@ -15109,7 +16999,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15205,7 +17097,16 @@
      "a": 12.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-belloc-rando-osm1",
@@ -15248,7 +17149,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15289,7 +17192,16 @@
      "a": 11.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-cadier-rando-osm2",
@@ -15346,7 +17258,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15387,7 +17301,16 @@
      "a": 9.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-frondella-nord-rando-osm1",
@@ -15439,7 +17362,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15480,7 +17405,16 @@
      "a": 9.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-frondella-nord-rando-osm2",
@@ -15532,7 +17466,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15587,7 +17523,16 @@
      "a": 10.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-du-col-de-coronas-rando-osm2",
@@ -15640,7 +17585,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15676,7 +17623,16 @@
      "a": 7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-daviu-rando-osm2",
@@ -15729,7 +17685,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15765,7 +17723,16 @@
      "a": 7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-coronas-rando-osm2",
@@ -15818,7 +17785,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15854,7 +17823,16 @@
      "a": 7.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-escudier-rando-osm2",
@@ -15907,7 +17885,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -15943,7 +17923,16 @@
      "a": 7.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-milieu-rando-osm2",
@@ -15996,7 +17985,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16032,7 +18023,16 @@
      "a": 7.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-taillon-rando-c2c54516",
@@ -16078,7 +18078,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/54516",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16100,7 +18102,20 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2016-05-24"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1926990,
+     "date": "2026-07-14",
+     "activite": "alpinisme"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-midi-de-bigorre-rando-osm1",
@@ -16128,7 +18143,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16150,7 +18167,16 @@
      "a": 6.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-anie-rando-osm2",
@@ -16184,7 +18210,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16242,7 +18270,16 @@
      "a": 6.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-midi-de-bigorre-rando-osm2",
@@ -16270,7 +18307,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16292,7 +18331,16 @@
      "a": 6.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-de-pondiellos-rando-osm1",
@@ -16325,7 +18373,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16347,7 +18397,16 @@
      "a": 4.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-arnales-rando-osm1",
@@ -16380,7 +18439,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16402,7 +18463,16 @@
      "a": 4.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-bugarach-rando-osm2",
@@ -16430,7 +18500,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16503,7 +18575,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-antecime-nord-d-algas-rando-osm1",
@@ -16536,7 +18617,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16558,7 +18641,16 @@
      "a": 4.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-algas-rando-osm1",
@@ -16591,7 +18683,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16613,7 +18707,16 @@
      "a": 4.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-argualas-rando-osm1",
@@ -16646,7 +18749,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16668,7 +18773,16 @@
      "a": 4.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-garmo-negro-rando-osm1",
@@ -16701,7 +18815,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16723,7 +18839,16 @@
      "a": 4.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-anie-ski-c2c439201",
@@ -16756,7 +18881,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/439201",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16778,7 +18905,20 @@
      "a": 7.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2013-06-23"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1394540,
+     "date": "2022-02-18",
+     "activite": "ski de rando"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-central-rando-osm1",
@@ -16811,7 +18951,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16833,7 +18975,16 @@
      "a": 4.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tour-du-marbore-rando-osm1",
@@ -16885,7 +19036,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16907,7 +19060,16 @@
      "a": 7.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-occidental-rando-osm1",
@@ -16940,7 +19102,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -16962,7 +19126,16 @@
      "a": 5.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-puigmal-rando-osm2",
@@ -16995,7 +19168,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17031,7 +19206,16 @@
      "a": 8.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-estaragne-rando-osm2",
@@ -17066,7 +19250,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17088,7 +19274,16 @@
      "a": 7.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-anie-rando-osm1",
@@ -17116,7 +19311,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17138,7 +19335,16 @@
      "a": 8.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-hito-oriental-du-perdiguere-rando-osm2",
@@ -17176,7 +19382,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17198,7 +19406,16 @@
      "a": 6.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-serre-mourene-rando-osm2",
@@ -17245,7 +19462,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17267,7 +19486,16 @@
      "a": 7.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-perdiguere-rando-osm2",
@@ -17305,7 +19533,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17327,7 +19557,16 @@
      "a": 6.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-epaule-du-marbore-rando-osm1",
@@ -17379,7 +19618,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17401,7 +19642,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-hito-occidental-du-perdiguere-rando-osm2",
@@ -17439,7 +19689,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17461,7 +19713,16 @@
      "a": 7.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-occidental-de-la-cascade-rando-osm1",
@@ -17513,7 +19774,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17535,7 +19798,16 @@
      "a": 9.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-port-de-la-pez-rando-osm1",
@@ -17578,7 +19850,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17600,7 +19874,16 @@
      "a": 7.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-pez-rando-osm1",
@@ -17643,7 +19926,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17665,7 +19950,16 @@
      "a": 7.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tuca-de-lliterola-rando-osm2",
@@ -17703,7 +19997,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17725,7 +20021,16 @@
      "a": 7.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-brulle-cascade-centrale-rando-osm1",
@@ -17772,7 +20077,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17794,7 +20101,16 @@
      "a": 10.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-royo-rando-osm2",
@@ -17832,7 +20148,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17854,7 +20172,16 @@
      "a": 7.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-campbieil-rando-osm2",
@@ -17889,7 +20216,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17911,7 +20240,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-de-pondiellos-rando-osm2",
@@ -17944,7 +20282,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -17966,7 +20306,16 @@
      "a": 8.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-oriental-de-la-cascade-rando-osm1",
@@ -18018,7 +20367,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18040,7 +20391,16 @@
      "a": 10.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-occidental-rando-osm2",
@@ -18073,7 +20433,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18095,7 +20457,16 @@
      "a": 8.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-l-abeille-rando-osm1",
@@ -18133,7 +20504,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18155,7 +20528,16 @@
      "a": 8.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-arnales-rando-osm2",
@@ -18188,7 +20570,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18210,7 +20594,16 @@
      "a": 9.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-de-las-olas-rando-osm1",
@@ -18252,7 +20645,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18351,7 +20746,16 @@
      "a": 8.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-central-rando-osm2",
@@ -18384,7 +20788,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18406,7 +20812,16 @@
      "a": 8.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-garmo-negro-rando-osm2",
@@ -18439,7 +20854,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18461,7 +20878,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-marbore-rando-osm1",
@@ -18513,7 +20939,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18535,7 +20963,16 @@
      "a": 10.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-oriental-rando-osm1",
@@ -18568,7 +21005,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18590,7 +21029,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-marcos-feliu-rando-osm1",
@@ -18633,7 +21081,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18655,7 +21105,16 @@
      "a": 8.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-robinera-rando-osm2",
@@ -18688,7 +21147,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18710,7 +21171,16 @@
      "a": 9.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-antecime-nord-d-algas-rando-osm2",
@@ -18743,7 +21213,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18765,7 +21237,16 @@
      "a": 10.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-algas-rando-osm2",
@@ -18798,7 +21279,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18820,7 +21303,16 @@
      "a": 10.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-enfer-oriental-rando-osm2",
@@ -18853,7 +21345,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18902,7 +21396,16 @@
      "a": 9.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-d-argualas-rando-osm2",
@@ -18935,7 +21438,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -18957,7 +21462,16 @@
      "a": 10.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-centrale-nord-ouest-de-lezat-rando-osm1",
@@ -19000,7 +21514,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19022,7 +21538,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-superieure-de-lezat-rando-osm1",
@@ -19065,7 +21590,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19087,7 +21614,16 @@
      "a": 8.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-munia-rando-osm1",
@@ -19129,7 +21665,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19170,7 +21708,16 @@
      "a": 10,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-maou-rando-osm1",
@@ -19220,7 +21767,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19242,7 +21791,16 @@
      "a": 11.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petit-batchimale-rando-osm1",
@@ -19285,7 +21843,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19307,7 +21867,16 @@
      "a": 9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tour-du-marbore-rando-osm2",
@@ -19357,7 +21926,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19379,7 +21950,16 @@
      "a": 9.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-centrale-sud-est-de-lezat-rando-osm1",
@@ -19422,7 +22002,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19444,7 +22026,16 @@
      "a": 9.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-centrale-nord-ouest-de-lezat-rando-osm2",
@@ -19491,7 +22082,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19513,7 +22106,16 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-piton-sud-ouest-du-cylindre-rando-osm1",
@@ -19565,7 +22167,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19587,7 +22191,16 @@
      "a": 11.7,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-superieure-de-lezat-rando-osm2",
@@ -19634,7 +22247,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19656,7 +22271,16 @@
      "a": 10.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petite-munia-rando-osm1",
@@ -19698,7 +22322,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19739,7 +22365,16 @@
      "a": 10.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-inferieure-de-lezat-rando-osm1",
@@ -19782,7 +22417,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19804,7 +22441,16 @@
      "a": 9.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-baudrimont-sud-est-rando-osm1",
@@ -19851,7 +22497,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -19950,7 +22598,16 @@
      "a": 9.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-badet-rando-osm1",
@@ -20000,7 +22657,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20022,7 +22681,16 @@
      "a": 11.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-lezat-rando-osm1",
@@ -20060,7 +22728,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20082,7 +22752,16 @@
      "a": 9.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-doigt-du-mont-perdu-rando-osm1",
@@ -20134,7 +22813,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20156,7 +22837,16 @@
      "a": 12.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-lezat-rando-osm2",
@@ -20198,7 +22888,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20220,7 +22912,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-del-ibon-rando-osm1",
@@ -20263,7 +22964,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20285,7 +22988,16 @@
      "a": 9.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-centrale-sud-est-de-lezat-rando-osm2",
@@ -20332,7 +23044,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20354,7 +23068,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-inferieure-de-lezat-rando-osm2",
@@ -20401,7 +23124,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20423,7 +23148,16 @@
      "a": 10.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-cylindre-du-marbore-rando-osm1",
@@ -20475,7 +23209,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20497,7 +23233,16 @@
      "a": 12.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-oriental-de-clarabide-rando-osm2",
@@ -20535,7 +23280,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20557,7 +23304,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-du-port-de-la-pez-rando-osm2",
@@ -20600,7 +23356,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20635,7 +23393,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-ledormeur-rando-osm1",
@@ -20678,7 +23445,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20700,7 +23469,16 @@
      "a": 9.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-badet-rando-osm1",
@@ -20750,7 +23528,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20772,7 +23552,16 @@
      "a": 12.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-lourde-rocheblave-rando-osm2",
@@ -20810,7 +23599,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20832,7 +23623,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-pez-rando-osm2",
@@ -20875,7 +23675,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20910,7 +23712,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-clarabide-rando-osm2",
@@ -20948,7 +23759,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -20970,7 +23783,16 @@
      "a": 11.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-serre-mourene-rando-osm1",
@@ -21012,7 +23834,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21053,7 +23877,16 @@
      "a": 10.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-tour-armengaud-rando-osm2",
@@ -21091,7 +23924,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21113,7 +23948,16 @@
      "a": 11.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-mont-perdu-rando-osm1",
@@ -21165,7 +24009,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21187,7 +24033,16 @@
      "a": 12.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-la-munia-rando-osm2",
@@ -21225,7 +24080,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21247,7 +24104,16 @@
      "a": 11.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petit-vignemale-rando-osm2",
@@ -21294,7 +24160,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21335,7 +24203,16 @@
      "a": 12,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-pavots-rando-osm1",
@@ -21378,7 +24255,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21490,7 +24369,16 @@
      "a": 11.3,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-grand-batchimale-pic-schrader-rando-osm1",
@@ -21533,7 +24421,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21555,7 +24445,16 @@
      "a": 10.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petite-munia-rando-osm2",
@@ -21593,7 +24492,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21615,7 +24516,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-des-gourgs-blancs-rando-osm1",
@@ -21653,7 +24563,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21675,7 +24587,16 @@
      "a": 11.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-de-gias-rando-osm1",
@@ -21713,7 +24634,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21735,7 +24658,16 @@
      "a": 11.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-gourdon-rando-osm2",
@@ -21773,7 +24705,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21795,7 +24729,16 @@
      "a": 11.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-long-rando-osm1",
@@ -21845,7 +24788,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -21867,7 +24812,16 @@
      "a": 12.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-soum-de-ramond-pic-d-anisclo-rando-osm1",
@@ -21914,7 +24868,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22013,7 +24969,16 @@
      "a": 10.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-piton-sud-ouest-du-cylindre-rando-osm2",
@@ -22065,7 +25030,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22087,7 +25054,16 @@
      "a": 10.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-de-las-olas-rando-osm2",
@@ -22125,7 +25101,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22216,7 +25194,16 @@
      "a": 11.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-doigt-du-mont-perdu-rando-osm2",
@@ -22268,7 +25255,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22290,7 +25279,16 @@
      "a": 11,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-maou-rando-osm2",
@@ -22340,7 +25338,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22362,7 +25362,16 @@
      "a": 6.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-badet-rando-osm2",
@@ -22412,7 +25421,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22434,7 +25445,16 @@
      "a": 6.2,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-aiguille-badet-rando-osm2",
@@ -22484,7 +25504,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22506,7 +25528,16 @@
      "a": 6.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pointe-reboul-vidal-ski-c2c277821",
@@ -22544,7 +25575,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/277821",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22566,7 +25599,20 @@
      "a": 6.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2011-05-22"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1775325,
+     "date": "2025-05-29",
+     "activite": "ski de rando"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-turon-de-neouvielle-ski-c2c277821",
@@ -22604,7 +25650,9 @@
    "source": {
     "nom": "Camptocamp.org",
     "url": "https://www.camptocamp.org/routes/277821",
-    "licence": "CC BY-SA 3.0"
+    "licence": "CC BY-SA 3.0",
+    "type": "camptocamp",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.fr"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22626,7 +25674,20 @@
      "a": 6.4,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "source",
+     "date": "2011-05-22"
+    },
+    "sortie": null,
+    "camptocamp": {
+     "id": 1775325,
+     "date": "2025-05-29",
+     "activite": "ski de rando"
+    },
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-pic-long-rando-osm2",
@@ -22676,7 +25737,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22698,7 +25761,16 @@
      "a": 6.9,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-dent-d-estibere-male-rando-osm1",
@@ -22748,7 +25820,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22770,7 +25844,16 @@
      "a": 7.5,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-dent-d-estibere-male-rando-osm2",
@@ -22820,7 +25903,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22842,7 +25927,16 @@
      "a": 8.6,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-petit-vignemale-rando-osm1",
@@ -22879,7 +25973,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -22939,7 +26035,16 @@
      "a": 12.8,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-canigou-rando-osm1",
@@ -22971,7 +26076,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -23069,7 +26176,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-canigou-rando-osm2",
@@ -23101,7 +26217,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -23185,7 +26303,16 @@
       }
      ]
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-epaule-du-marbore-rando-osm2",
@@ -23235,7 +26362,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -23257,7 +26386,16 @@
      "a": 14.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   },
   {
    "id": "p-punta-de-las-escaleras-rando-osm1",
@@ -23305,7 +26443,9 @@
    "source": {
     "nom": "© contributeurs OpenStreetMap, itinéraire calculé sur les sentiers cartographiés, altitudes Mapterhorn",
     "url": "https://www.openstreetmap.org/copyright",
-    "licence": "ODbL"
+    "licence": "ODbL",
+    "type": "osm",
+    "licenceUrl": "https://opendatacommons.org/licenses/odbl/"
    },
    "statut": "à vérifier",
    "stats": {
@@ -23384,7 +26524,16 @@
      "a": 13.1,
      "balises": []
     }
-   ]
+   ],
+   "infos": {
+    "trace": {
+     "type": "calcul",
+     "date": "2026-12-29"
+    },
+    "sortie": null,
+    "camptocamp": null,
+    "maj": "2026-12-30"
+   }
   }
  ],
  "recherches": {

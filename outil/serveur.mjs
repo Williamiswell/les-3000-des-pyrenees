@@ -1,6 +1,6 @@
 // Outil d'ajout, accessible seulement depuis ce PC (127.0.0.1).
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { spawn } from 'node:child_process';
-import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs'; import * as C from './cardio.mjs'; import { relever } from './meteo.mjs'; import { baliser } from './balisage.mjs';
+import * as S from './stockage.mjs'; import { lireTrace, lirePhoto, instant, activiteDepuis } from './fichiers.mjs'; import { calculer, positionALHeure } from '../site/js/gpx.js'; import * as P from './publier.mjs'; import * as C from './cardio.mjs'; import { relever } from './meteo.mjs'; import * as I from './infos.mjs'; import { baliser } from './balisage.mjs';
 const PORT = +(process.env.LES3000_PORT ?? 3300), MAX = 150 * 1048576;
 const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', webmanifest: 'application/manifest+json', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8', gpx: 'application/gpx+xml' };
 const attente = new Map(); // fichiers déposés mais pas encore enregistrés
@@ -25,6 +25,8 @@ function enregistrerPhotos(liste, anciennes, trace, decalage) {
   }
   for (const a of anciennes) if (!r.some(x => x.id === a.id)) S.jeter(...S.fichiersPhoto(a.id)); return r;
 }
+// après un changement de mes sorties : revoir les passages des parcours de ces sommets
+const passages = (...l) => { const ids = new Set(l.flat()), d = S.lireJson('parcours.json', { parcours: [], recherches: {} }), c = d.parcours.filter(p => ids.has(p.sommet)); if (!c.length) return; I.majSorties(c, S.lireJson('sorties.json', [])); S.ecrireJson('parcours.json', d); };
 const purger = liste => { for (const x of liste) attente.delete(x); };
 const API = {
   async etat() { const c = P.config(); return { depot: c.depot ?? null, adresse: c.adresse ?? null, dernierePublication: c.dernierePublication ?? null }; },
@@ -33,7 +35,7 @@ const API = {
     const genre = q.get('genre') === 'parcours' ? 'parcours' : 'sortie', activite = ACT.includes(q.get('activite')) ? q.get('activite') : activiteDepuis(trace.type), id = q.get('ancien');
     const ancien = id ? (genre === 'parcours' ? S.lireJson('parcours.json', { parcours: [] }).parcours : S.lireJson('sorties.json', [])).find(x => x.id === id) : null;
     const { r } = S.analyser(trace, { genre, activite, sommet: q.get('sommet'), ancien }); if (r.refus.length) return r;
-    return { ...r, jeton: garder({ genre: 'trace', trace, original: b, nom: texte(q.get('nom')) }), nom: trace.nom, activite, cardio: genre === 'sortie' && trace.points.some(p => p.fc != null) };
+    return { ...r, jeton: garder({ genre: 'trace', trace, original: b, nom: texte(q.get('nom')) }), nom: trace.nom, activite, garmin: I.lireOrigine(b).garmin, cardio: genre === 'sortie' && trace.points.some(p => p.fc != null) };
   },
   async photo(q, b) { let p; try { p = await lirePhoto(b); } catch { throw new Refus('Photo illisible ou format non pris en charge.'); } const j = garder({ genre: 'photo', ...p, original: b, nom: texte(q.get('nom')) }); return { jeton: j, heure: p.heure, decalage: p.decalage, position: p.lat != null }; },
   async placer(q, b) { const c = JSON.parse(b), t = traceDe(c.trace, c.sortie), cumul = t ? calculer(t).cumul : null; return c.photos.map(j => placer(prendre(j, 'photo'), t, cumul, +c.decalage || 0)); },
@@ -45,13 +47,14 @@ const API = {
     const refusees = new Set(c.sommetsRetires ?? []), s = { id, nom: texte(c.nom), activite: c.activite, date: r.stats.debut ?? jour(c.date), sommets: r.atteints.map(a => a.id).filter(i => !refusees.has(i)), recit: texte(c.recit, 8000), stats: r.stats, photos: enregistrerPhotos(c.photos, ancien?.photos ?? [], trace, +c.decalage || 0), ...(ancien?.cardioPublic && !c.trace ? { cardioPublic: true } : {}) };
     const meteo = c.trace || !ancien?.meteo ? await relever(trace).catch(e => { console.log('Météo non récupérée :', e.message); return null; }) : ancien.meteo; if (meteo) s.meteo = meteo;
     if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) { S.jeter(...S.fichiersTrace(id)); C.oublier(id); } S.ecrireTrace(id, trace, s.nom); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
-    S.ecrireJson('sorties.json', ancien ? l.map(x => x.id === id ? s : x) : [...l, s]); purger([c.trace, ...(c.photos ?? []).map(p => p.jeton)]); return s;
+    S.ecrireJson('sorties.json', ancien ? l.map(x => x.id === id ? s : x) : [...l, s]); passages(s.sommets, ancien?.sommets); purger([c.trace, ...(c.photos ?? []).map(p => p.jeton)]); return s;
   },
   async validation(q, b) {
     const c = JSON.parse(b), v = S.lireJson('validations.json', {}); exiger(S.sommets().some(s => s.id === c.id), 'Sommet inconnu.');
     if (c.valide) v[c.id] = { date: jour(c.date), photos: enregistrerPhotos(c.photos, v[c.id]?.photos ?? [], null, 0) }; else { for (const p of v[c.id]?.photos ?? []) S.jeter(...S.fichiersPhoto(p.id)); delete v[c.id]; }
     S.ecrireJson('validations.json', v); return v[c.id] ?? {};
   },
+  async infos() { const d = S.lireJson('parcours.json', { parcours: [], recherches: {} }), pannes = await I.actualiser(d.parcours, S.lireJson('sorties.json', [])); S.ecrireJson('parcours.json', d); return { pannes }; },
   async parcours(q, b) {
     const c = JSON.parse(b), d = S.lireJson('parcours.json', { parcours: [], recherches: {} }), ancien = c.id ? d.parcours.find(x => x.id === c.id) : null; exiger(!c.id || ancien, 'Parcours introuvable.'); const sommet = ancien?.sommet ?? c.sommet, activite = ancien?.activite ?? c.activite;
     exiger(S.sommets().some(s => s.id === sommet), 'Sommet inconnu.'); exiger(['rando', 'trail', 'ski'].includes(activite), 'Choisis randonnée, trail ou ski de rando.');
@@ -62,14 +65,17 @@ const API = {
     const va = c.trace ? null : ancien?.acces, pt = trace.points[0], note = texte(c.accesNote, 600), memeNote = va && note === (va.notes ?? []).join(' '), choixAcces = ['libre', 'verifier', 'reglemente'].includes(c.acces) ? c.acces : null;
     const acces = { parking: texte(c.depart) || va?.parking || null, route: va?.route ?? null, lat: va?.lat ?? +pt.lat.toFixed(5), lon: va?.lon ?? +pt.lon.toFixed(5), altitude: va?.altitude ?? (pt.ele == null ? null : Math.round(pt.ele)), statut: choixAcces ?? va?.statut ?? 'verifier', notes: memeNote ? va.notes : note ? [note] : [], sources: memeNote ? va.sources ?? [] : [], ...(choixAcces === 'libre' || (va?.moi && !choixAcces) ? { moi: true } : {}) };
     const type = r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', balisage = c.trace || !ancien?.balisage ? baliser(trace.points, calculer(trace).cumul, type, 25) : ancien.balisage;
-    const p = { ...(ancien ?? {}), acces, balisage, id, sommet, activite, nom: texte(c.nom) || 'Parcours', depart: texte(c.depart) || null, type: r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', difficulte: { ...(ancien?.difficulte ?? {}), texte: texte(c.difficulte) || null }, alertes, source: c.trace ? { nom: texte(c.source) || 'Mon fichier' } : ancien.source, statut: c.valide ? 'validé' : 'à vérifier', stats: r.stats };
-    if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) S.jeter(...S.fichiersTrace(id)); S.ecrireTrace(id, trace, p.nom, `Source : ${p.source.nom}`); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
+    const moi = c.trace || ['garmin', 'fichier'].includes(ancien.source?.type), page = texte(c.sourceUrl, 500), of = c.trace ? I.lireOrigine(prendre(c.trace, 'trace').original) : null; exiger(!moi || !page || /^https?:\/\/[^\s]+$/.test(page), 'Le lien de la page d’origine doit commencer par https://.');
+    const tOrig = c.origine === 'garmin' ? 'garmin' : 'fichier', origine = moi ? { type: tOrig, nom: texte(c.source) || (tOrig === 'garmin' ? 'Ma sortie Garmin' : 'Mon fichier'), ...(page ? { url: page } : {}), ...(texte(c.licence, 120) ? { licence: texte(c.licence, 120) } : {}) } : ancien.source;
+    const t0 = trace.points[0].t, infos = c.trace ? { trace: { type: 'source', date: of.date ?? (of.garmin && t0 ? new Date(t0).toISOString().slice(0, 10) : null) }, sortie: null, camptocamp: null, maj: I.aujourdhui() } : ancien.infos;
+    const p = { ...(ancien ?? {}), acces, balisage, id, sommet, activite, nom: texte(c.nom) || 'Parcours', depart: texte(c.depart) || null, type: r.stats.boucle ? (ancien?.type === 'boucle' || c.type === 'boucle' ? 'boucle' : 'aller-retour') : 'traversée', difficulte: { ...(ancien?.difficulte ?? {}), texte: texte(c.difficulte) || null }, alertes, source: origine, infos, statut: c.valide ? 'validé' : 'à vérifier', stats: r.stats };
+    if (c.trace) { const a = prendre(c.trace, 'trace'); if (ancien) S.jeter(...S.fichiersTrace(id)); S.ecrireTrace(id, trace, p.nom, `Source : ${p.source.nom.replace(/garmin( connect)?/gi, 'montre GPS')}`); fs.writeFileSync(path.join(S.ORIGINAUX, 'traces', `${id}-${Date.now()}${extension(a.nom) || '.gpx'}`), a.original); }
     // un parcours ajouté par moi passe en référence pour cette activité
-    d.parcours = ancien ? d.parcours.map(x => x.id === id ? p : x) : [p, ...d.parcours]; S.ecrireJson('parcours.json', d); purger([c.trace]); return p;
+    d.parcours = ancien ? d.parcours.map(x => x.id === id ? p : x) : [p, ...d.parcours]; I.majSorties([p], S.lireJson('sorties.json', [])); S.ecrireJson('parcours.json', d); purger([c.trace]); return p;
   },
   async supprimer(q, b) {
     const c = JSON.parse(b); exiger(S.idValide(c.id), 'Identifiant invalide.');
-    if (c.genre === 'sortie') { const l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); S.ecrireJson('sorties.json', l.filter(x => x !== s)); S.jeter(...S.fichiersTrace(s.id), ...s.photos.flatMap(p => S.fichiersPhoto(p.id))); C.oublier(s.id); }
+    if (c.genre === 'sortie') { const l = S.lireJson('sorties.json', []), s = l.find(x => x.id === c.id); exiger(s, 'Sortie introuvable.'); S.ecrireJson('sorties.json', l.filter(x => x !== s)); S.jeter(...S.fichiersTrace(s.id), ...s.photos.flatMap(p => S.fichiersPhoto(p.id))); C.oublier(s.id); passages(s.sommets); }
     else { const d = S.lireJson('parcours.json', { parcours: [] }); exiger(d.parcours.some(x => x.id === c.id), 'Parcours introuvable.'); d.parcours = d.parcours.filter(x => x.id !== c.id); S.ecrireJson('parcours.json', d); S.jeter(...S.fichiersTrace(c.id)); } return {};
   },
   async cardio(q, b) { const { id } = JSON.parse(b); exiger(S.lireJson('sorties.json', []).some(s => s.id === id), 'Sortie introuvable.'); return { cardio: await C.lire(id), fcMax: C.fcMax() }; },

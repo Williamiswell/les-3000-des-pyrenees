@@ -1,0 +1,5 @@
+// node scripts/actualiser-infos.mjs   Origine, dates et derniers passages de tous les parcours. À relancer après chercher-parcours.mjs.
+import { lireJson, ecrireJson } from '../outil/stockage.mjs'; import { actualiser } from '../outil/infos.mjs';
+const d = lireJson('parcours.json', { parcours: [], recherches: {} }), pannes = await actualiser(d.parcours, lireJson('sorties.json', [])); ecrireJson('parcours.json', d);
+const n = f => d.parcours.filter(f).length, t = {}; for (const p of d.parcours) t[p.source.type] = (t[p.source.type] ?? 0) + 1;
+console.log(d.parcours.length, 'parcours', t, '| lien', n(p => p.source.url), '| licence', n(p => p.source.licence), '| calculé le', n(p => p.infos.trace?.type === 'calcul' && p.infos.trace.date), '| date de la source', n(p => p.infos.trace?.type === 'source' && p.infos.trace.date), '| date non renseignée', n(p => !p.infos.trace?.date), '| ma sortie', n(p => p.infos.sortie), '| passage Camptocamp', n(p => p.infos.camptocamp), '| aucun passage', n(p => !p.infos.sortie && !p.infos.camptocamp), '| pannes', pannes);

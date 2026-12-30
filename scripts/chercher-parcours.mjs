@@ -1,6 +1,6 @@
 // Cherche des parcours à la journée le long des chemins OpenStreetMap et dans les itinéraires Camptocamp.
 // node scripts/chercher-parcours.mjs <cache chemins> <c2croutes.json>   Aucun tracé inventé : seuls des chemins ou traces existants sont suivis.
-import fs from 'node:fs'; import { altitude } from './lib/relief.mjs'; import { controlerAcces, jugerParking } from './lib/acces.mjs'; import { baliser } from '../outil/balisage.mjs'; import * as g from '../site/js/gpx.js'; import { ecrireTrace, ecrireJson, lireJson, reglages, jeter, fichiersTrace } from '../outil/stockage.mjs';
+import fs from 'node:fs'; import { altitude } from './lib/relief.mjs'; import { controlerAcces, jugerParking } from './lib/acces.mjs'; import { baliser } from '../outil/balisage.mjs'; import { aujourdhui } from '../outil/infos.mjs'; import * as g from '../site/js/gpx.js'; import { ecrireTrace, ecrireJson, lireJson, reglages, jeter, fichiersTrace } from '../outil/stockage.mjs';
 const [,, cache, fc2c] = process.argv, S = lireJson('sommets.json', []), R = reglages(), t0 = Date.now(), H = 3600;
 const D = (a, b) => { const y = (a.lat - b.lat) * 111195, x = (a.lon - b.lon) * 111195 * Math.cos((a.lat + b.lat) * Math.PI / 360); return Math.hypot(x, y); };
 /* ---- Graphe des chemins ---- */
@@ -85,6 +85,7 @@ await lot(S, parOsm, 6); console.log('OSM', nOsm, Math.round((Date.now() - t0) /
 const aRappel = p => p.alertes.some(a => a.type === 'rappel') ? 1 : 0; for (const n of nouveaux) n.p.stats = { ...n.m.c.stats, dureeTotale: null, dureeMouvement: null, debut: null, duree: n.m.duree, dureeEstimee: true };
 nouveaux.sort((a, b) => aRappel(a.p) - aRappel(b.p) || (a.p.difficulte.rang ?? 99) - (b.p.difficulte.rang ?? 99) || RANG[a.p.acces.statut] - RANG[b.p.acces.statut] || a.p.stats.duree - b.p.stats.duree);
 for (const n of nouveaux) { const e = await alt(n.p.acces); n.p.acces = { ...n.p.acces, altitude: e == null ? null : Math.round(e) }; delete n.p.acces.hiver; n.p.balisage = baliser(n.m.trace.points, n.m.c.cumul, n.p.type, /c2c/.test(n.p.id) ? 25 : 15); }
+for (const n of nouveaux) n.p.infos = { trace: /c2c/.test(n.p.id) ? { type: 'source', date: null } : { type: 'calcul', date: aujourdhui() }, sortie: null, camptocamp: null, maj: null }; // compléter ensuite avec actualiser-infos.mjs
 const doc = lireJson('parcours.json', { parcours: [] }), miens = doc.parcours.filter(p => !/-(osm\d|c2c\d+)$/.test(p.id) || p.statut === 'validé'), pris = new Set(miens.map(p => p.id)), auto = nouveaux.filter(n => !pris.has(n.p.id));
 for (const p of doc.parcours) if (!pris.has(p.id) && !auto.some(n => n.p.id === p.id)) jeter(...fichiersTrace(p.id));
 for (const n of auto) ecrireTrace(n.p.id, n.m.trace, n.p.nom, `${n.p.source.nom} - ${n.p.source.licence} - ${n.p.source.url} - parcours à vérifier`);

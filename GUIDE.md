@@ -5,7 +5,8 @@
 2. **Récap > Ajouter une sortie** : dépose le GPX ou le FIT exporté de Garmin Connect, puis les photos. Vérifie l'aperçu et enregistre.
 3. Sommet sans trace : ouvre sa fiche, puis **J'ai gravi ce sommet**.
    Le cardio s'affiche sur la page de la sortie, sur ce PC seulement. **Régler ma FC max** fait apparaître les zones. **Publier le cardio** est désactivé par défaut.
-4. **Profil > Publier** envoie la mise à jour en ligne. Le site change en quelques minutes.
+4. De temps en temps : **Profil > Actualiser les parcours** relit les dernières sorties publiées sur Camptocamp.
+5. **Profil > Publier** envoie la mise à jour en ligne. Le site change en quelques minutes.
 
 ## Première mise en ligne (une seule fois)
 **Le site et le dépôt sont publics : traces complètes, photos, dates et récits seront visibles par n'importe qui.**
