@@ -1,0 +1,6217 @@
+[
+ {
+  "id": "balaitous",
+  "nom": "Balaïtous",
+  "altitude": 3144,
+  "latitude": 42.8389387,
+  "longitude": -0.290257,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 001",
+  "altitudeCarte": 3146,
+  "autresNoms": [
+   "Pico de Balaïtous",
+   "Baletous",
+   "Marmuré",
+   "Gran Marmuré",
+   "Pico de los Morros",
+   "Casterrille",
+   "Balétous",
+   "Bat-Laetouse",
+   "Batlaytouse",
+   "Pic des Baïletous",
+   "Badescure",
+   "Grand Pic",
+   "Pic Qui Marmure",
+   "Pic Qui Murmure",
+   "Murmuré",
+   "Mur-Muré",
+   "Montagne de La Bassa",
+   "Maumuret",
+   "Costerilhon",
+   "Som de Seuba",
+   "Pic du Balaïtous",
+   "Pico Moros",
+   "Balaitús",
+   "Pico Balaitús",
+   "Balaitus",
+   "Pic de Vath Laitós"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/494395635"
+  },
+  "wikidata": "Q2298456"
+ },
+ {
+  "id": "tour-de-costerillou",
+  "nom": "Tour de Costérillou",
+  "altitude": 3049,
+  "latitude": 42.8376788,
+  "longitude": -0.2859567,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 001",
+  "altitudeCarte": 3049,
+  "autresNoms": [
+   "Torre de Costerillou",
+   "Torre George Cadier",
+   "O Casterillet",
+   "Torre de Cadier",
+   "Torre Costerillou"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3253918830"
+  },
+  "wikidata": "Q11952238"
+ },
+ {
+  "id": "aiguille-d-ussel",
+  "nom": "Aiguille d'Ussel",
+  "altitude": 3022,
+  "latitude": 42.8376244,
+  "longitude": -0.2841643,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 002",
+  "altitudeCarte": 3022,
+  "autresNoms": [
+   "Aguja d'Ussel",
+   "Agulla d'Ussel",
+   "Aguja D'Ussel"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132405"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-cadier",
+  "nom": "Aiguille Cadier",
+  "altitude": 3022,
+  "latitude": 42.83432,
+  "longitude": -0.2898718,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 003",
+  "altitudeCarte": 3022,
+  "autresNoms": [
+   "Aguja Cadier",
+   "Punda dera Breca",
+   "Agulla Cadier",
+   "Cadier Orratza"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132356"
+  },
+  "wikidata": "Q11904357"
+ },
+ {
+  "id": "frondella-nord",
+  "nom": "Frondella nord",
+  "altitude": 3062,
+  "latitude": 42.8334727,
+  "longitude": -0.2901468,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 004",
+  "altitudeCarte": 3062,
+  "autresNoms": [
+   "Frondella N"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003033726"
+  },
+  "wikidata": "Q17584192"
+ },
+ {
+  "id": "pic-de-la-frondella",
+  "nom": "Pic de la Frondella",
+  "altitude": 3071,
+  "latitude": 42.8330662,
+  "longitude": -0.2903135,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 002",
+  "altitudeCarte": 3071,
+  "autresNoms": [
+   "Pico de la Frondella",
+   "Punda Alta deras Frondiellas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132539"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "frondella-centrale",
+  "nom": "Frondella centrale",
+  "altitude": 3055,
+  "latitude": 42.8321527,
+  "longitude": -0.2928759,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 005",
+  "altitudeCarte": 3055,
+  "autresNoms": [
+   "Frondella Central",
+   "Frondella"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132478"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "frondella-sud-ouest",
+  "nom": "Frondella sud-ouest",
+  "altitude": 3001,
+  "latitude": 42.8285479,
+  "longitude": -0.2975106,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 003",
+  "altitudeCarte": 2992,
+  "autresNoms": [
+   "Frondella SW"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132477"
+  },
+  "wikidata": "Q17584193"
+ },
+ {
+  "id": "grande-fache",
+  "nom": "Grande Fache",
+  "altitude": 3005,
+  "latitude": 42.8081942,
+  "longitude": -0.237874,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 004",
+  "altitudeCarte": 3005,
+  "autresNoms": [
+   "Cúspide de Bachimaña",
+   "Punda dera Faxa",
+   "Pico de la Gran Facha"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/575896583"
+  },
+  "wikidata": "Q3114948"
+ },
+ {
+  "id": "pic-d-enfer-occidental",
+  "nom": "Pic d'Enfer occidental",
+  "altitude": 3073,
+  "latitude": 42.7831253,
+  "longitude": -0.2632365,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 005",
+  "altitudeCarte": 3075,
+  "autresNoms": [
+   "Pico Occidental de Infierno",
+   "Infierno Occidental",
+   "Pic Occidental d'Enfer"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132493"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-enfer-central",
+  "nom": "Pic d'Enfer central",
+  "altitude": 3082,
+  "latitude": 42.7814949,
+  "longitude": -0.2605587,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 006",
+  "altitudeCarte": 3080,
+  "autresNoms": [
+   "Pico Central de Infierno",
+   "Infierno Central",
+   "Pic Central d'Enfer"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132494"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-enfer-oriental",
+  "nom": "Pic d'Enfer oriental",
+  "altitude": 3076,
+  "latitude": 42.781345,
+  "longitude": -0.2590393,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 007",
+  "altitudeCarte": 3076,
+  "autresNoms": [
+   "Pico Oriental de Infierno",
+   "Infierno Oriental",
+   "Pic Oriental d'Enfer"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2917938909"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-arnales",
+  "nom": "Pic d'Arnales",
+  "altitude": 3006,
+  "latitude": 42.7801254,
+  "longitude": -0.2560053,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 008",
+  "altitudeCarte": 3001,
+  "autresNoms": [
+   "Pico de Arnales",
+   "Pico Arnales"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132544"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-de-pondiellos",
+  "nom": "Aiguille de Pondiellos",
+  "altitude": 3011,
+  "latitude": 42.7718304,
+  "longitude": -0.2621429,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 006",
+  "altitudeCarte": 3011,
+  "autresNoms": [
+   "Aguja de Pondiellos"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132406"
+  },
+  "wikidata": "Q11904362"
+ },
+ {
+  "id": "garmo-negro",
+  "nom": "Garmo Negro",
+  "altitude": 3051,
+  "latitude": 42.7716445,
+  "longitude": -0.2641782,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 009",
+  "altitudeCarte": 3064,
+  "autresNoms": [
+   "Punda dero Garmo Negro"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/590706409"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "antecime-nord-d-algas",
+  "nom": "Antécime nord d'Algas",
+  "altitude": 3032,
+  "latitude": 42.7695806,
+  "longitude": -0.2709506,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "secondaire",
+  "reference": "secondaire 007",
+  "altitudeCarte": 3032,
+  "autresNoms": [
+   "Antecima N de Algas",
+   "Algas N"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132403"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-algas",
+  "nom": "Pic d'Algas",
+  "altitude": 3036,
+  "latitude": 42.7683164,
+  "longitude": -0.2706457,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 010",
+  "altitudeCarte": 3036,
+  "autresNoms": [
+   "Pico de Algas",
+   "Pico Algas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250020602"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-argualas",
+  "nom": "Pic d'Argualas",
+  "altitude": 3046,
+  "latitude": 42.7664853,
+  "longitude": -0.2668997,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Balaïtous - Enfer - Argualas",
+  "categorie": "principal",
+  "reference": "principal 011",
+  "altitudeCarte": 3044,
+  "autresNoms": [
+   "Pico de Argualas",
+   "Pico Argualas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/652132454"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "vignemale-pique-longue",
+  "nom": "Vignemale (Pique Longue)",
+  "altitude": 3298,
+  "latitude": 42.773943,
+  "longitude": -0.1473437,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 012",
+  "altitudeCarte": 3298,
+  "autresNoms": [
+   "Pique Longue",
+   "Grand Vignemale",
+   "Vignemale",
+   "Punta de Camachibosa",
+   "Viñamala"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/626639517"
+  },
+  "wikidata": "Q1348903"
+ },
+ {
+  "id": "aiguille-inferieure-du-clot-de-la-hount",
+  "nom": "Aiguille inférieure du Clot de la Hount",
+  "altitude": 3043,
+  "latitude": 42.7743026,
+  "longitude": -0.1532268,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 008",
+  "altitudeCarte": 3043,
+  "autresNoms": [
+   "Aguja Inferior del Clot de la Hount",
+   "Aguja Inferior Clot de la Hount"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057683"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-superieure-du-clot-de-la-hount",
+  "nom": "Aiguille supérieure du Clot de la Hount",
+  "altitude": 3115,
+  "latitude": 42.7737521,
+  "longitude": -0.1527435,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 009",
+  "altitudeCarte": 3119,
+  "autresNoms": [
+   "Aguja Superior del Clot de la Hount"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057684"
+  },
+  "wikidata": "Q17584222"
+ },
+ {
+  "id": "pic-du-clot-de-la-hount",
+  "nom": "Pic du Clot de la Hount",
+  "altitude": 3289,
+  "latitude": 42.7731887,
+  "longitude": -0.1497252,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 013",
+  "altitudeCarte": 3289,
+  "autresNoms": [
+   "Pic Clot de la Hount",
+   "Punda dero Clot dera Fuen"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4947558532"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-cerbillona",
+  "nom": "Pic de Cerbillona",
+  "altitude": 3247,
+  "latitude": 42.7691997,
+  "longitude": -0.1498045,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 014",
+  "altitudeCarte": 3247,
+  "autresNoms": [
+   "Pico de Cerbillona"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/494177500"
+  },
+  "wikidata": "Q3382360"
+ },
+ {
+  "id": "aiguille-sud-ouest-de-cerbillona",
+  "nom": "Aiguille sud-ouest de Cerbillona",
+  "altitude": 3051,
+  "latitude": 42.7676018,
+  "longitude": -0.1524952,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 010",
+  "altitudeCarte": 3051,
+  "autresNoms": [
+   "Aguja SW de Cerbillona",
+   "Garmo deros Musarez"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057685"
+  },
+  "wikidata": "Q11904364"
+ },
+ {
+  "id": "pic-central-vignemale",
+  "nom": "Pic Central (Vignemale)",
+  "altitude": 3235,
+  "latitude": 42.7683635,
+  "longitude": -0.1465632,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 015",
+  "altitudeCarte": 3235,
+  "autresNoms": [
+   "Pico Central",
+   "Pic Central",
+   "Punda dera Blanquera"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4947558533"
+  },
+  "wikidata": "Q3382295"
+ },
+ {
+  "id": "pic-de-montferrat",
+  "nom": "Pic de Montferrat",
+  "altitude": 3219,
+  "latitude": 42.7666277,
+  "longitude": -0.1382876,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 016",
+  "altitudeCarte": 3219,
+  "autresNoms": [
+   "Monferrat",
+   "Pico de Montferrato",
+   "Pico de Montferrat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/566485955"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-superieure-du-tapou",
+  "nom": "Pointe supérieure du Tapou",
+  "altitude": 3132,
+  "latitude": 42.7640917,
+  "longitude": -0.1365252,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 011",
+  "altitudeCarte": 3132,
+  "autresNoms": [
+   "Punta Superior del Tapou"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057682"
+  },
+  "wikidata": "Q17584223"
+ },
+ {
+  "id": "pointe-inferieure-du-tapou",
+  "nom": "Pointe inférieure du Tapou",
+  "altitude": 3124,
+  "latitude": 42.7635186,
+  "longitude": -0.1358584,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 012",
+  "altitudeCarte": 3124,
+  "autresNoms": [
+   "Punta Inferior del Tapou",
+   "Tetons dera Labaza"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057681"
+  },
+  "wikidata": "Q17584201"
+ },
+ {
+  "id": "grand-pic-de-tapou",
+  "nom": "Grand Pic de Tapou",
+  "altitude": 3150,
+  "latitude": 42.7627842,
+  "longitude": -0.1358368,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 017",
+  "altitudeCarte": 3150,
+  "autresNoms": [
+   "Grand Tapou",
+   "Punda de Tapón Gran"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4947558534"
+  },
+  "wikidata": "Q3113703"
+ },
+ {
+  "id": "pic-du-milieu-tapou",
+  "nom": "Pic du Milieu (Tapou)",
+  "altitude": 3130,
+  "latitude": 42.7615778,
+  "longitude": -0.1364073,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 018",
+  "altitudeCarte": 3128,
+  "autresNoms": [
+   "Pic du Milieu",
+   "Cabieto dera Labaza",
+   "Pico del Medio"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4947558535"
+  },
+  "wikidata": "Q2399579"
+ },
+ {
+  "id": "piton-carre",
+  "nom": "Piton Carré",
+  "altitude": 3197,
+  "latitude": 42.7734295,
+  "longitude": -0.1449871,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 019",
+  "altitudeCarte": 3197,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1140536098"
+  },
+  "wikidata": "Q3389365"
+ },
+ {
+  "id": "pointe-chausenque",
+  "nom": "Pointe Chausenque",
+  "altitude": 3204,
+  "latitude": 42.7734628,
+  "longitude": -0.1422823,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 020",
+  "altitudeCarte": 3204,
+  "autresNoms": [
+   "Punta Chausenque"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1140536164"
+  },
+  "wikidata": "Q2478255"
+ },
+ {
+  "id": "epaule-de-chausenque",
+  "nom": "Épaule de Chausenque",
+  "altitude": 3154,
+  "latitude": 42.7732923,
+  "longitude": -0.1400177,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "secondaire",
+  "reference": "secondaire 013",
+  "altitudeCarte": 3154,
+  "autresNoms": [
+   "Espalda de Chausenque",
+   "Espalda Chausenque"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003057686"
+  },
+  "wikidata": "Q11920626"
+ },
+ {
+  "id": "petit-vignemale",
+  "nom": "Petit Vignemale",
+  "altitude": 3032,
+  "latitude": 42.774699,
+  "longitude": -0.135048,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Vignemale",
+  "categorie": "principal",
+  "reference": "principal 021",
+  "altitudeCarte": 3032,
+  "autresNoms": [
+   "Pequeño Vignemale"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/566485952"
+  },
+  "wikidata": "Q2053712"
+ },
+ {
+  "id": "gabietou-occidental",
+  "nom": "Gabiétou occidental",
+  "altitude": 3034,
+  "latitude": 42.6928707,
+  "longitude": -0.0652245,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 022",
+  "altitudeCarte": 3035,
+  "autresNoms": [
+   "Pico Occidental de los Gabietou",
+   "Punda dero Cabieto",
+   "Gabieto Sur"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250040387"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "gabietou-oriental",
+  "nom": "Gabiétou oriental",
+  "altitude": 3031,
+  "latitude": 42.6945736,
+  "longitude": -0.0620987,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 023",
+  "altitudeCarte": 3031,
+  "autresNoms": [
+   "Pico Oriental de los Gabietou",
+   "Gabieto Norte",
+   "Cabieto dera Buega"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2356214063"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-du-taillon",
+  "nom": "Pic du Taillon",
+  "altitude": 3144,
+  "latitude": 42.6936421,
+  "longitude": -0.0512874,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 024",
+  "altitudeCarte": 3144,
+  "autresNoms": [
+   "Pico del Taillón",
+   "Punda Negra",
+   "Tallón",
+   "Taillon"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2192182868"
+  },
+  "wikidata": "Q3141527"
+ },
+ {
+  "id": "casque-du-marbore",
+  "nom": "Casque du Marboré",
+  "altitude": 3006,
+  "latitude": 42.6877707,
+  "longitude": -0.0267577,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 025",
+  "altitudeCarte": 3011,
+  "autresNoms": [
+   "Casco del Marboré",
+   "El Casco",
+   "Le Casque",
+   "Punda dero Corral Ziego",
+   "Le Casque du Marboré"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1092110096"
+  },
+  "wikidata": "Q2941185"
+ },
+ {
+  "id": "tour-du-marbore",
+  "nom": "Tour du Marboré",
+  "altitude": 3009,
+  "latitude": 42.685787,
+  "longitude": -0.0170776,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 026",
+  "altitudeCarte": 3012,
+  "autresNoms": [
+   "Torre del Marboré",
+   "Punda dero Faixón",
+   "Torre de Marboré",
+   "La Torre de Marboré"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2192183388"
+  },
+  "wikidata": "Q3091125"
+ },
+ {
+  "id": "epaule-du-marbore",
+  "nom": "Épaule du Marboré",
+  "altitude": 3073,
+  "latitude": 42.6853412,
+  "longitude": 0.0002861,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 027",
+  "altitudeCarte": 3073,
+  "autresNoms": [
+   "Espalda del Marboré",
+   "Pico del Hombro",
+   "Punda dero Espaldador",
+   "Espalda de Marboré"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250015177"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-occidental-de-la-cascade",
+  "nom": "Pic occidental de la Cascade",
+  "altitude": 3095,
+  "latitude": 42.6866993,
+  "longitude": 0.0024152,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 028",
+  "altitudeCarte": 3098,
+  "autresNoms": [
+   "Pico Occidental de la Cascada",
+   "Pico de la Espalda",
+   "Punda dera Ula",
+   "Picos de la Cascada Occidental"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250025769"
+  },
+  "wikidata": "Q3382405"
+ },
+ {
+  "id": "pic-brulle-cascade-centrale",
+  "nom": "Pic Brulle (Cascade centrale)",
+  "altitude": 3106,
+  "latitude": 42.6888393,
+  "longitude": 0.0051176,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 029",
+  "altitudeCarte": 3111,
+  "autresNoms": [
+   "Pico Central de la Cascada",
+   "Pico Brulle",
+   "Picos de la Cascada Central",
+   "Pic Brulle"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160019"
+  },
+  "wikidata": "Q3382290"
+ },
+ {
+  "id": "pic-oriental-de-la-cascade",
+  "nom": "Pic oriental de la Cascade",
+  "altitude": 3161,
+  "latitude": 42.6899584,
+  "longitude": 0.0078224,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 030",
+  "altitudeCarte": 3161,
+  "autresNoms": [
+   "Pico Oriental de la Cascada",
+   "Pic Oriental",
+   "Punda deras Crepas",
+   "Picos de la Cascada Oriental"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160018"
+  },
+  "wikidata": "Q3382406"
+ },
+ {
+  "id": "pic-du-marbore",
+  "nom": "Pic du Marboré",
+  "altitude": 3248,
+  "latitude": 42.6928281,
+  "longitude": 0.0116476,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 031",
+  "altitudeCarte": 3251,
+  "autresNoms": [
+   "Pico del Marboré",
+   "Pico Plan de Marmorés",
+   "Marboré",
+   "Pico Marboré"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2192182895"
+  },
+  "wikidata": "Q2746829"
+ },
+ {
+  "id": "petit-astazou",
+  "nom": "Petit Astazou",
+  "altitude": 3012,
+  "latitude": 42.7018762,
+  "longitude": 0.014493,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 032",
+  "altitudeCarte": 3015,
+  "autresNoms": [
+   "Pico Occidental de Astazou",
+   "Astazu Occidental",
+   "Marmorés d'el Cul Chicot",
+   "Astazu Chico"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250020141"
+  },
+  "wikidata": "Q3377091"
+ },
+ {
+  "id": "grand-astazou",
+  "nom": "Grand Astazou",
+  "altitude": 3071,
+  "latitude": 42.7025107,
+  "longitude": 0.0238808,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 033",
+  "altitudeCarte": 3071,
+  "autresNoms": [
+   "Pico Oriental de Astazou",
+   "Astazu Oriental",
+   "Marmorés d´el Cul Gran",
+   "Astazu E.",
+   "Astazu Gran"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/734648025"
+  },
+  "wikidata": "Q3113515"
+ },
+ {
+  "id": "cylindre-du-marbore",
+  "nom": "Cylindre du Marboré",
+  "altitude": 3328,
+  "latitude": 42.6847945,
+  "longitude": 0.0238657,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 034",
+  "altitudeCarte": 3325,
+  "autresNoms": [
+   "Cilindro del Marboré",
+   "Mallo de Marmorés",
+   "Cilindro de Marboré"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1092109785"
+  },
+  "wikidata": "Q507593"
+ },
+ {
+  "id": "piton-sud-ouest-du-cylindre",
+  "nom": "Piton sud-ouest du Cylindre",
+  "altitude": 3194,
+  "latitude": 42.6810391,
+  "longitude": 0.020907,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "secondaire",
+  "reference": "secondaire 014",
+  "altitudeCarte": 3194,
+  "autresNoms": [
+   "Pitón SW del Cilindro",
+   "Pundeta de Peña Roya",
+   "Piton SW del Cilindro",
+   "Piton SO du Cylindre"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4321262141"
+  },
+  "wikidata": "Q11941768"
+ },
+ {
+  "id": "doigt-du-mont-perdu",
+  "nom": "Doigt du Mont Perdu",
+  "altitude": 3188,
+  "latitude": 42.6790915,
+  "longitude": 0.0315817,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "secondaire",
+  "reference": "secondaire 015",
+  "altitudeCarte": 3185,
+  "autresNoms": [
+   "Dedo del Monte Perdido",
+   "Mallet dero Portiello"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160016"
+  },
+  "wikidata": "Q17584187"
+ },
+ {
+  "id": "mont-perdu",
+  "nom": "Mont Perdu",
+  "altitude": 3355,
+  "latitude": 42.6755485,
+  "longitude": 0.0343568,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 035",
+  "altitudeCarte": 3349,
+  "autresNoms": [
+   "Monte Perdido",
+   "Punta de Treserols"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/948790896"
+  },
+  "wikidata": "Q215662"
+ },
+ {
+  "id": "punta-de-las-escaleras",
+  "nom": "Punta de las Escaleras",
+  "altitude": 3027,
+  "latitude": 42.6698029,
+  "longitude": 0.029876,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "secondaire",
+  "reference": "secondaire 016",
+  "altitudeCarte": 3027,
+  "autresNoms": [
+   "Peña dero Baste",
+   "Punta Escaleras"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4321471712"
+  },
+  "wikidata": "Q11943909"
+ },
+ {
+  "id": "soum-de-ramond-pic-d-anisclo",
+  "nom": "Soum de Ramond (Pic d'Añisclo)",
+  "altitude": 3254,
+  "latitude": 42.6695882,
+  "longitude": 0.0431364,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 036",
+  "altitudeCarte": 3257,
+  "autresNoms": [
+   "Pico de Añisclo",
+   "Soum de Ramond",
+   "Pico d'Añisclo",
+   "Pico de Añisclo o Soum de Ramond",
+   "Pic d'Aniscle ou Soum de Ramond"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250031353"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "epaule-d-esparets",
+  "nom": "Épaule d'Esparets",
+  "altitude": 3077,
+  "latitude": 42.6772465,
+  "longitude": 0.0430264,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "secondaire",
+  "reference": "secondaire 017",
+  "altitudeCarte": 3078,
+  "autresNoms": [
+   "Espalda de Esparets",
+   "Repunta de las Neveras",
+   "Epaule d'Esparets"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160012"
+  },
+  "wikidata": "Q11920627"
+ },
+ {
+  "id": "pic-baudrimont-nord-ouest",
+  "nom": "Pic Baudrimont nord-ouest",
+  "altitude": 3045,
+  "latitude": 42.6732435,
+  "longitude": 0.046563,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 037",
+  "altitudeCarte": 3045,
+  "autresNoms": [
+   "Pico NW Baudrimont",
+   "Mallo de Tormosa",
+   "Baudrimont NW"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160013"
+  },
+  "wikidata": "Q11908830"
+ },
+ {
+  "id": "pic-baudrimont-sud-est",
+  "nom": "Pic Baudrimont sud-est",
+  "altitude": 3026,
+  "latitude": 42.6695604,
+  "longitude": 0.0520873,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 038",
+  "altitudeCarte": 3026,
+  "autresNoms": [
+   "Pico SE Baudrimont",
+   "Punta de Tormosa",
+   "Baudrimont SE"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003160014"
+  },
+  "wikidata": "Q11908832"
+ },
+ {
+  "id": "punta-de-las-olas",
+  "nom": "Punta de las Olas",
+  "altitude": 3002,
+  "latitude": 42.6621893,
+  "longitude": 0.0534743,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Mont-Perdu",
+  "categorie": "principal",
+  "reference": "principal 039",
+  "altitudeCarte": 3022,
+  "autresNoms": [
+   "Punda deras Solas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250022420"
+  },
+  "wikidata": "Q11943985"
+ },
+ {
+  "id": "pic-heid",
+  "nom": "Pic Heid",
+  "altitude": 3022,
+  "latitude": 42.7286951,
+  "longitude": 0.135119,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "La Munia",
+  "categorie": "principal",
+  "reference": "principal 040",
+  "altitudeCarte": 3022,
+  "autresNoms": [
+   "Pico Heid"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1809407554"
+  },
+  "wikidata": "Q3382307"
+ },
+ {
+  "id": "pic-de-troumouse",
+  "nom": "Pic de Troumouse",
+  "altitude": 3085,
+  "latitude": 42.7224452,
+  "longitude": 0.1367431,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "La Munia",
+  "categorie": "principal",
+  "reference": "principal 041",
+  "altitudeCarte": 3085,
+  "autresNoms": [
+   "Pico de Troumouse",
+   "Punta de Tormoseta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/494174406"
+  },
+  "wikidata": "Q2420237"
+ },
+ {
+  "id": "pic-de-serre-mourene",
+  "nom": "Pic de Serre Mourène",
+  "altitude": 3090,
+  "latitude": 42.7207426,
+  "longitude": 0.1353078,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "La Munia",
+  "categorie": "principal",
+  "reference": "principal 042",
+  "altitudeCarte": 3090,
+  "autresNoms": [
+   "Sierra Morena",
+   "Pic de Serre de Mourène",
+   "Punta de las Loseras"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250019173"
+  },
+  "wikidata": "Q3382389"
+ },
+ {
+  "id": "petite-munia",
+  "nom": "Petite Munia",
+  "altitude": 3096,
+  "latitude": 42.7160792,
+  "longitude": 0.1334718,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "La Munia",
+  "categorie": "secondaire",
+  "reference": "secondaire 018",
+  "altitudeCarte": 3096,
+  "autresNoms": [
+   "Pequeña Munia",
+   "Pico de l'Almunia Chica"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003093298"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-la-munia",
+  "nom": "Pic de la Munia",
+  "altitude": 3133,
+  "latitude": 42.7148957,
+  "longitude": 0.1319236,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "La Munia",
+  "categorie": "principal",
+  "reference": "principal 043",
+  "altitudeCarte": 3133,
+  "autresNoms": [
+   "La Munia",
+   "Munia",
+   "Almunia Gran",
+   "Pico de l'Almunia Gran",
+   "Pico de la Munia"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1092110351"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "robinera",
+  "nom": "Robiñera",
+  "altitude": 3003,
+  "latitude": 42.703989,
+  "longitude": 0.1325404,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "La Munia",
+  "categorie": "principal",
+  "reference": "principal 044",
+  "altitudeCarte": 3001,
+  "autresNoms": [
+   "Pico de Rubiñera",
+   "Pico de la Robiñera"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250021228"
+  },
+  "wikidata": "Q15845539"
+ },
+ {
+  "id": "pic-de-neouvielle",
+  "nom": "Pic de Néouvielle",
+  "altitude": 3091,
+  "latitude": 42.8353661,
+  "longitude": 0.1151204,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 045",
+  "altitudeCarte": 3091,
+  "autresNoms": [
+   "Pico de Néouvielle"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1825431806"
+  },
+  "wikidata": "Q3088745"
+ },
+ {
+  "id": "pic-ramougn",
+  "nom": "Pic Ramougn",
+  "altitude": 3011,
+  "latitude": 42.8348178,
+  "longitude": 0.1201617,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 046",
+  "altitudeCarte": 3011,
+  "autresNoms": [
+   "Punta Ramougn"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2927071009"
+  },
+  "wikidata": "Q3088783"
+ },
+ {
+  "id": "pic-des-trois-conseillers",
+  "nom": "Pic des Trois Conseillers",
+  "altitude": 3039,
+  "latitude": 42.831159,
+  "longitude": 0.1129302,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 047",
+  "altitudeCarte": 3039,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097482"
+  },
+  "wikidata": "Q3382420"
+ },
+ {
+  "id": "turon-de-neouvielle",
+  "nom": "Turon de Néouvielle",
+  "altitude": 3035,
+  "latitude": 42.8277711,
+  "longitude": 0.1077501,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 048",
+  "altitudeCarte": 3035,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097490"
+  },
+  "wikidata": "Q3542372"
+ },
+ {
+  "id": "pointe-reboul-vidal",
+  "nom": "Pointe Reboul-Vidal",
+  "altitude": 3007,
+  "latitude": 42.8275569,
+  "longitude": 0.1076067,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "secondaire",
+  "reference": "secondaire 019",
+  "altitudeCarte": 3007,
+  "autresNoms": [
+   "Punta Reboul-Vidal"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/13159582396"
+  },
+  "wikidata": "Q11943916"
+ },
+ {
+  "id": "pale-crabounouse",
+  "nom": "Pale Crabounouse",
+  "altitude": 3021,
+  "latitude": 42.8031583,
+  "longitude": 0.0880206,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 049",
+  "altitudeCarte": 3021,
+  "autresNoms": [
+   "Pale de Crabounouse"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4930071380"
+  },
+  "wikidata": "Q3382363"
+ },
+ {
+  "id": "pic-de-bugarret",
+  "nom": "Pic de Bugarret",
+  "altitude": 3031,
+  "latitude": 42.8010064,
+  "longitude": 0.0915211,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 050",
+  "altitudeCarte": 3031,
+  "autresNoms": [
+   "Pico de Bugarret",
+   "Bugarret"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4930071381"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "dent-d-estibere-male",
+  "nom": "Dent d'Estibère Male",
+  "altitude": 3017,
+  "latitude": 42.800697,
+  "longitude": 0.0944013,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 051",
+  "altitudeCarte": 3017,
+  "autresNoms": [
+   "Dent D'Estibère Male"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4930071382"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-tourrat",
+  "nom": "Aiguille Tourrat",
+  "altitude": 3014,
+  "latitude": 42.8048196,
+  "longitude": 0.1036836,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "secondaire",
+  "reference": "secondaire 020",
+  "altitudeCarte": 3014,
+  "autresNoms": [
+   "Aguja Tourrát",
+   "Aguja Tourrat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4999107332"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-maubic",
+  "nom": "Pic Maubic",
+  "altitude": 3058,
+  "latitude": 42.8027444,
+  "longitude": 0.1029226,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "secondaire",
+  "reference": "secondaire 021",
+  "altitudeCarte": 3058,
+  "autresNoms": [
+   "Pico Maubic"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4999107333"
+  },
+  "wikidata": "Q3382316"
+ },
+ {
+  "id": "pic-long",
+  "nom": "Pic Long",
+  "altitude": 3192,
+  "latitude": 42.8008266,
+  "longitude": 0.1001273,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 052",
+  "altitudeCarte": 3192,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/26864248"
+  },
+  "wikidata": "Q3141369"
+ },
+ {
+  "id": "aiguille-badet",
+  "nom": "Aiguille Badet",
+  "altitude": 3135,
+  "latitude": 42.7988645,
+  "longitude": 0.102117,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "secondaire",
+  "reference": "secondaire 022",
+  "altitudeCarte": 3135,
+  "autresNoms": [
+   "Aguja Badet"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003088278"
+  },
+  "wikidata": "Q17587486"
+ },
+ {
+  "id": "pic-badet",
+  "nom": "Pic Badet",
+  "altitude": 3160,
+  "latitude": 42.7977717,
+  "longitude": 0.1042392,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 053",
+  "altitudeCarte": 3160,
+  "autresNoms": [
+   "Pico Badet",
+   "Pic de Campbeilh"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097434"
+  },
+  "wikidata": "Q572681"
+ },
+ {
+  "id": "pic-maou",
+  "nom": "Pic Maou",
+  "altitude": 3074,
+  "latitude": 42.7941054,
+  "longitude": 0.1058456,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 054",
+  "altitudeCarte": 3074,
+  "autresNoms": [
+   "Pico Maou"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097444"
+  },
+  "wikidata": "Q3382315"
+ },
+ {
+  "id": "pic-de-campbieil",
+  "nom": "Pic de Campbieil",
+  "altitude": 3173,
+  "latitude": 42.792033,
+  "longitude": 0.1197083,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 055",
+  "altitudeCarte": 3173,
+  "autresNoms": [
+   "Pico Campbieil"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097413"
+  },
+  "wikidata": "Q3382361"
+ },
+ {
+  "id": "pic-d-estaragne",
+  "nom": "Pic d'Estaragne",
+  "altitude": 3006,
+  "latitude": 42.7971603,
+  "longitude": 0.1302987,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Néouvielle - Pic Long",
+  "categorie": "principal",
+  "reference": "principal 056",
+  "altitudeCarte": 3006,
+  "autresNoms": [
+   "Pico de Estaragne"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2287097469"
+  },
+  "wikidata": "Q3382347"
+ },
+ {
+  "id": "pic-de-lustou",
+  "nom": "Pic de Lustou",
+  "altitude": 3023,
+  "latitude": 42.7347815,
+  "longitude": 0.3600008,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 057",
+  "altitudeCarte": 3023,
+  "autresNoms": [
+   "Pico Lustou"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/734648028"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "culfreda-nord-est",
+  "nom": "Culfreda nord-est",
+  "altitude": 3032,
+  "latitude": 42.7105028,
+  "longitude": 0.3395033,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "secondaire",
+  "reference": "secondaire 023",
+  "altitudeCarte": 3033,
+  "autresNoms": [
+   "Pico NE de Culfreda",
+   "Punta Culfreda Norte",
+   "Punta Batouta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003172157"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "culfreda-central",
+  "nom": "Culfreda central",
+  "altitude": 3028,
+  "latitude": 42.7099313,
+  "longitude": 0.3380227,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "secondaire",
+  "reference": "secondaire 024",
+  "altitudeCarte": 3031,
+  "autresNoms": [
+   "Pico Central de Culfreda",
+   "Punta Culfreda d'el Medio",
+   "Pico Culfreda Central"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003172158"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-batoua-culfreda",
+  "nom": "Pic de Batoua (Culfreda)",
+  "altitude": 3034,
+  "latitude": 42.7087042,
+  "longitude": 0.336307,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 058",
+  "altitudeCarte": 3034,
+  "autresNoms": [
+   "Pico de Culfreda",
+   "Punta Culfreda",
+   "Culfreda",
+   "Batoua",
+   "Punta Culfreda Sur",
+   "Pic de Batoua"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1400940495"
+  },
+  "wikidata": "Q31651797"
+ },
+ {
+  "id": "pic-du-port-de-la-pez",
+  "nom": "Pic du Port de la Pez",
+  "altitude": 3018,
+  "latitude": 42.7111269,
+  "longitude": 0.384987,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 059",
+  "altitudeCarte": 3018,
+  "autresNoms": [
+   "Pico del Puerto de la Pez",
+   "Punta d'el Puerto",
+   "Pico Puerto de la Pez"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/7799247626"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-la-pez",
+  "nom": "Pic de la Pez",
+  "altitude": 3024,
+  "latitude": 42.7106706,
+  "longitude": 0.3846791,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 060",
+  "altitudeCarte": 3024,
+  "autresNoms": [
+   "Pico de la Pez",
+   "Punta de la Pez"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/7799247627"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-l-abeille",
+  "nom": "Pic de l'Abeillé",
+  "altitude": 3029,
+  "latitude": 42.7132443,
+  "longitude": 0.3928154,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 061",
+  "altitudeCarte": 3025,
+  "autresNoms": [
+   "Abeille",
+   "Punta de l'Abella"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/45197008"
+  },
+  "wikidata": "Q11903838"
+ },
+ {
+  "id": "pic-marcos-feliu",
+  "nom": "Pic Marcos Feliu",
+  "altitude": 3057,
+  "latitude": 42.7097798,
+  "longitude": 0.3936125,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 062",
+  "altitudeCarte": 3051,
+  "autresNoms": [
+   "Pico Marcos Feliu",
+   "Marcos Feliú",
+   "Pequeño Bachimala",
+   "Punta de l'Ibón Chico"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250034375"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "petit-batchimale",
+  "nom": "Petit Batchimale",
+  "altitude": 3061,
+  "latitude": 42.7063983,
+  "longitude": 0.3935444,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "secondaire",
+  "reference": "secondaire 025",
+  "altitudeCarte": 3052,
+  "autresNoms": [
+   "Pequeño Bachimala",
+   "Bachimala Chicot S",
+   "Punta del Ibón"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6887996037"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "punta-del-ibon",
+  "nom": "Punta del Ibón",
+  "altitude": 3100,
+  "latitude": 42.7033866,
+  "longitude": 0.3950628,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "secondaire",
+  "reference": "secondaire 026",
+  "altitudeCarte": 3096,
+  "autresNoms": [
+   "Punta de l'Ibón Gran Norte"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250015908"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-ledormeur",
+  "nom": "Pointe Ledormeur",
+  "altitude": 3120,
+  "latitude": 42.6999105,
+  "longitude": 0.3952905,
+  "departement": "Hautes-Pyrénées / Huesca",
+  "departements": [
+   "Hautes-Pyrénées",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 063",
+  "altitudeCarte": 3107,
+  "autresNoms": [
+   "Punta Ledormeur",
+   "Punta de la Cruz"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003172156"
+  },
+  "wikidata": "Q17584205"
+ },
+ {
+  "id": "grand-batchimale-pic-schrader",
+  "nom": "Grand Batchimale (Pic Schrader)",
+  "altitude": 3177,
+  "latitude": 42.6985749,
+  "longitude": 0.3943185,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 064",
+  "altitudeCarte": 3177,
+  "autresNoms": [
+   "Gran Bachimala",
+   "Pico Schrader",
+   "Grand Batchimale",
+   "Bachimala",
+   "Schrader",
+   "Punta de Bachimala"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/26863008"
+  },
+  "wikidata": "Q2092038"
+ },
+ {
+  "id": "pointe-du-sabre",
+  "nom": "Pointe du Sabre",
+  "altitude": 3136,
+  "latitude": 42.6944365,
+  "longitude": 0.3964367,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Batoua - Batchimale",
+  "categorie": "principal",
+  "reference": "principal 065",
+  "altitudeCarte": 3134,
+  "autresNoms": [
+   "Punta del Sabre",
+   "Punta de la Gatera",
+   "Punta del Sable"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250028985"
+  },
+  "wikidata": "Q11831820"
+ },
+ {
+  "id": "pic-des-veterans",
+  "nom": "Pic des Vétérans",
+  "altitude": 3125,
+  "latitude": 42.6651595,
+  "longitude": 0.4374824,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 066",
+  "altitudeCarte": 3129,
+  "autresNoms": [
+   "Pico de los Veteranos",
+   "Pico de la Montañeta",
+   "Veteranos",
+   "Tuca d'els Chiminucs N"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250021543"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-des-jumeaux-ravier",
+  "nom": "Pic des Jumeaux Ravier",
+  "altitude": 3160,
+  "latitude": 42.6614912,
+  "longitude": 0.4351469,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 067",
+  "altitudeCarte": 3167,
+  "autresNoms": [
+   "Pico de los Gemelos Ravier",
+   "Gemelos",
+   "Punta de las Mardaneras",
+   "Tuca de'ls Chiminucs S",
+   "Pico de los Gemelos",
+   "Pic des Jumeaux"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250020179"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "posets",
+  "nom": "Posets",
+  "altitude": 3375,
+  "latitude": 42.6546289,
+  "longitude": 0.4352271,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 068",
+  "altitudeCarte": 3369,
+  "autresNoms": [
+   "Pico de Posets",
+   "Punta de Lardana",
+   "Punta de Llardana",
+   "Pointe de Llardana",
+   "Tuca de Posets",
+   "Pic de Posets",
+   "Pic des Posets"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/26864263"
+  },
+  "wikidata": "Q282981"
+ },
+ {
+  "id": "pic-inferieur-de-la-paul",
+  "nom": "Pic inférieur de la Paúl",
+  "altitude": 3073,
+  "latitude": 42.6586091,
+  "longitude": 0.4434197,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "secondaire",
+  "reference": "secondaire 027",
+  "altitudeCarte": 3073,
+  "autresNoms": [
+   "Pico Inferior de la Paúl",
+   "Tuca de la Collada de la Paúl"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250039537"
+  },
+  "wikidata": "Q11941429"
+ },
+ {
+  "id": "pic-de-la-paul",
+  "nom": "Pic de la Paúl",
+  "altitude": 3078,
+  "latitude": 42.6605688,
+  "longitude": 0.4462766,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 069",
+  "altitudeCarte": 3079,
+  "autresNoms": [
+   "Pico de la Paúl",
+   "Tuca de la Paúl"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003215082"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-bardamina",
+  "nom": "Pic de Bardamina",
+  "altitude": 3079,
+  "latitude": 42.6624312,
+  "longitude": 0.4509654,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 070",
+  "altitudeCarte": 3068,
+  "autresNoms": [
+   "Pico de Bardamina",
+   "Tuca de Bardamina",
+   "Tuca de Posets de Benás",
+   "Tuca de Pocets de Benasc"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250033046"
+  },
+  "wikidata": "Q17584182"
+ },
+ {
+  "id": "dent-de-llardana",
+  "nom": "Dent de Llardana",
+  "altitude": 3085,
+  "latitude": 42.6462169,
+  "longitude": 0.4351016,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 071",
+  "altitudeCarte": 3085,
+  "autresNoms": [
+   "Diente de Llardana",
+   "Tucón de la Canal Fonda",
+   "Dien de Llardana",
+   "Tucón de la Canal"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250038304"
+  },
+  "wikidata": "Q17584184"
+ },
+ {
+  "id": "tuqueta-roya",
+  "nom": "Tuqueta Roya",
+  "altitude": 3273,
+  "latitude": 42.6531,
+  "longitude": 0.4327481,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "secondaire",
+  "reference": "secondaire 028",
+  "altitudeCarte": 3266,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003215081"
+  },
+  "wikidata": "Q11953392"
+ },
+ {
+  "id": "tuca-de-llardaneta",
+  "nom": "Tuca de Llardaneta",
+  "altitude": 3311,
+  "latitude": 42.6525327,
+  "longitude": 0.4305682,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 072",
+  "altitudeCarte": 3311,
+  "autresNoms": [
+   "Mallo de la Lit",
+   "El Tuconet"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003215080"
+  },
+  "wikidata": "Q11953345"
+ },
+ {
+  "id": "pic-d-espadas",
+  "nom": "Pic d'Espadas",
+  "altitude": 3332,
+  "latitude": 42.6498359,
+  "longitude": 0.4265655,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 073",
+  "altitudeCarte": 3328,
+  "autresNoms": [
+   "Las Espadas",
+   "Punta Llardaneta o Pico Espadas",
+   "Tuca de les Espades",
+   "Punta de Llardaneta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250034030"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "tuca-del-forao-de-la-neu",
+  "nom": "Tuca del Forao de la Neu",
+  "altitude": 3080,
+  "latitude": 42.644025,
+  "longitude": 0.4280192,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "secondaire",
+  "reference": "secondaire 029",
+  "altitudeCarte": 3076,
+  "autresNoms": [
+   "Tuca d'el Forau de la Neu",
+   "Tuca Forau de la Neu"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003215079"
+  },
+  "wikidata": "Q11953343"
+ },
+ {
+  "id": "pic-de-pavots",
+  "nom": "Pic de Pavots",
+  "altitude": 3121,
+  "latitude": 42.6408124,
+  "longitude": 0.4239258,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 074",
+  "altitudeCarte": 3122,
+  "autresNoms": [
+   "Pico de Pavots",
+   "Tucón Royo",
+   "Tucón Royo o Pavots"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250023802"
+  },
+  "wikidata": "Q11813889"
+ },
+ {
+  "id": "diente-royo",
+  "nom": "Diente Royo",
+  "altitude": 3010,
+  "latitude": 42.6361506,
+  "longitude": 0.4280744,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "secondaire",
+  "reference": "secondaire 030",
+  "altitudeCarte": 2943,
+  "autresNoms": [
+   "Dien Royo"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6278684246"
+  },
+  "wikidata": "Q11916902"
+ },
+ {
+  "id": "pic-de-la-forqueta",
+  "nom": "Pic de la Forqueta",
+  "altitude": 3007,
+  "latitude": 42.6315714,
+  "longitude": 0.4256967,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 075",
+  "altitudeCarte": 3011,
+  "autresNoms": [
+   "La Forqueta",
+   "Tuca de la Forqueta Norte",
+   "Tuca de la Forqueta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/577199656"
+  },
+  "wikidata": "Q17584190"
+ },
+ {
+  "id": "pointe-sud-est-de-la-forqueta",
+  "nom": "Pointe sud-est de la Forqueta",
+  "altitude": 3004,
+  "latitude": 42.6307304,
+  "longitude": 0.4266166,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "secondaire",
+  "reference": "secondaire 031",
+  "altitudeCarte": 3007,
+  "autresNoms": [
+   "Punta SE de la Forqueta",
+   "Tuca de la Forqueta Sur",
+   "Tuca de la Forqueta S"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003215077"
+  },
+  "wikidata": "Q17584191"
+ },
+ {
+  "id": "pic-d-eriste-nord-beraldi",
+  "nom": "Pic d'Eriste nord (Beraldi)",
+  "altitude": 3025,
+  "latitude": 42.6266401,
+  "longitude": 0.4130425,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 076",
+  "altitudeCarte": 3031,
+  "autresNoms": [
+   "Pico Eriste N",
+   "Pico Beraldi",
+   "Pico Eriste Norte o Beraldi",
+   "Tuca de Bagüeñola N"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250021974"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "grand-pic-d-eriste",
+  "nom": "Grand Pic d'Eriste",
+  "altitude": 3053,
+  "latitude": 42.6250692,
+  "longitude": 0.4093213,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 077",
+  "altitudeCarte": 3056,
+  "autresNoms": [
+   "Gran Pico de Eriste",
+   "Punta Alta d'es Leners",
+   "Tuca de Bagüeñola Gran",
+   "Pico Eriste Gran"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250025913"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-eriste-sud",
+  "nom": "Pic d'Eriste sud",
+  "altitude": 3045,
+  "latitude": 42.6231408,
+  "longitude": 0.4090307,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Posets - Eriste",
+  "categorie": "principal",
+  "reference": "principal 078",
+  "altitudeCarte": 3041,
+  "autresNoms": [
+   "Pico Eriste S",
+   "Punta de Peña Solana",
+   "Tuca de Bagüeñola S",
+   "Pico de Bagüeñola"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6886018973"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-occidental-de-clarabide",
+  "nom": "Pic occidental de Clarabide",
+  "altitude": 3008,
+  "latitude": 42.6944619,
+  "longitude": 0.4661541,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 032",
+  "altitudeCarte": 3008,
+  "autresNoms": [
+   "Pico Occidental de Clarabide"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6880618013"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-de-clarabide",
+  "nom": "Pic de Clarabide",
+  "altitude": 3020,
+  "latitude": 42.6947878,
+  "longitude": 0.4674603,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 079",
+  "altitudeCarte": 3019,
+  "autresNoms": [
+   "Pico de Clarabide",
+   "Tuca de Cllarabida"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570438"
+  },
+  "wikidata": "Q11941460"
+ },
+ {
+  "id": "pic-de-gias",
+  "nom": "Pic de Gias",
+  "altitude": 3011,
+  "latitude": 42.693425,
+  "longitude": 0.4701595,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 080",
+  "altitudeCarte": 3013,
+  "autresNoms": [
+   "Pico de Gías",
+   "Tuca d'O",
+   "Tuca de Chíes"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250039684"
+  },
+  "wikidata": "Q17584199"
+ },
+ {
+  "id": "pic-oriental-de-clarabide",
+  "nom": "Pic oriental de Clarabide",
+  "altitude": 3012,
+  "latitude": 42.6965039,
+  "longitude": 0.4686528,
+  "departement": "Huesca / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 033",
+  "altitudeCarte": 3017,
+  "autresNoms": [
+   "Pico Oriental de Clarabide",
+   "Tuca d'el Puerto de Puixebres",
+   "Pic Oriental de Clarabide"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1377651606"
+  },
+  "wikidata": "Q17584213"
+ },
+ {
+  "id": "pic-saint-saud",
+  "nom": "Pic Saint-Saud",
+  "altitude": 3003,
+  "latitude": 42.7022129,
+  "longitude": 0.4678845,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 081",
+  "altitudeCarte": 3003,
+  "autresNoms": [
+   "Pico de Saint-Saud",
+   "Pico Saint-Saud"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256557"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-camboue",
+  "nom": "Pic Camboué",
+  "altitude": 3043,
+  "latitude": 42.7023469,
+  "longitude": 0.4715431,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 082",
+  "altitudeCarte": 3043,
+  "autresNoms": [
+   "Pico Camboué"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256556"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-lourde-rocheblave",
+  "nom": "Pointe Lourde Rocheblave",
+  "altitude": 3104,
+  "latitude": 42.7000919,
+  "longitude": 0.4740858,
+  "departement": "Huesca / Haute-Garonne / Hautes-Pyrénées",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 034",
+  "altitudeCarte": 3104,
+  "autresNoms": [
+   "Punta Lourde-Rocheblave",
+   "Tuca de Puixebres",
+   "Punta Lourde Rocheblave"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256555"
+  },
+  "wikidata": "Q11943914"
+ },
+ {
+  "id": "tour-armengaud",
+  "nom": "Tour Armengaud",
+  "altitude": 3114,
+  "latitude": 42.7000247,
+  "longitude": 0.4764121,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 035",
+  "altitudeCarte": 3114,
+  "autresNoms": [
+   "Torre Armengaud"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256554"
+  },
+  "wikidata": "Q11952228"
+ },
+ {
+  "id": "pic-des-gourgs-blancs",
+  "nom": "Pic des Gourgs Blancs",
+  "altitude": 3129,
+  "latitude": 42.700022,
+  "longitude": 0.4777227,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 083",
+  "altitudeCarte": 3129,
+  "autresNoms": [
+   "Pico de los Gourgs-Blancs",
+   "Tuca de Gorgs Bllancs",
+   "Guargas Blancas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/988137856"
+  },
+  "wikidata": "Q11701147"
+ },
+ {
+  "id": "pic-du-port-d-oo-jean-arlaud",
+  "nom": "Pic du Port d'Oô (Jean Arlaud)",
+  "altitude": 3065,
+  "latitude": 42.6996336,
+  "longitude": 0.4811743,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 084",
+  "altitudeCarte": 3065,
+  "autresNoms": [
+   "Pico del Puerto de Oô",
+   "Pico Jean Arlaud",
+   "Tuca de O",
+   "Tuca d'el Puerto d'O"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256553"
+  },
+  "wikidata": "Q11941436"
+ },
+ {
+  "id": "pic-belloc",
+  "nom": "Pic Belloc",
+  "altitude": 3008,
+  "latitude": 42.7138699,
+  "longitude": 0.4793732,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 085",
+  "altitudeCarte": 3008,
+  "autresNoms": [
+   "Pico Belloc"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256552"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-belloc-centrale",
+  "nom": "Pointe Belloc centrale",
+  "altitude": 3006,
+  "latitude": 42.7131173,
+  "longitude": 0.479742,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 036",
+  "altitudeCarte": 3006,
+  "autresNoms": [
+   "Punta Belloc Central",
+   "Pointe Belloc Central"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256551"
+  },
+  "wikidata": "Q11908935"
+ },
+ {
+  "id": "pointe-belloc-sud",
+  "nom": "Pointe Belloc sud",
+  "altitude": 3007,
+  "latitude": 42.7126732,
+  "longitude": 0.4800128,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 037",
+  "altitudeCarte": 3007,
+  "autresNoms": [
+   "Punta Belloc S",
+   "Pointe Belloc Sud"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256550"
+  },
+  "wikidata": "Q11908939"
+ },
+ {
+  "id": "pic-des-spijeoles",
+  "nom": "Pic des Spijeoles",
+  "altitude": 3065,
+  "latitude": 42.7101212,
+  "longitude": 0.4848204,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 086",
+  "altitudeCarte": 3065,
+  "autresNoms": [
+   "Spijeoles",
+   "Pico de Espijeoles"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/909351801"
+  },
+  "wikidata": "Q3382423"
+ },
+ {
+  "id": "pic-gourdon",
+  "nom": "Pic Gourdon",
+  "altitude": 3034,
+  "latitude": 42.7053053,
+  "longitude": 0.4830237,
+  "departement": "Haute-Garonne / Hautes-Pyrénées",
+  "departements": [
+   "Haute-Garonne",
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 087",
+  "altitudeCarte": 3034,
+  "autresNoms": [
+   "Pico Noir"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1060153609"
+  },
+  "wikidata": "Q11941432"
+ },
+ {
+  "id": "pic-audoubert",
+  "nom": "Pic Audoubert",
+  "altitude": 3045,
+  "latitude": 42.6962004,
+  "longitude": 0.4892999,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 038",
+  "altitudeCarte": 3045,
+  "autresNoms": [
+   "Pico Audoubert"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256548"
+  },
+  "wikidata": "Q17584181"
+ },
+ {
+  "id": "cap-du-seil-de-la-baque-occidental",
+  "nom": "Cap du Seil de la Baque occidental",
+  "altitude": 3097,
+  "latitude": 42.6952671,
+  "longitude": 0.4915277,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 039",
+  "altitudeCarte": 3097,
+  "autresNoms": [
+   "Cap dera Baquo Occidental",
+   "Tuca del Cabo de la Vaca Oeste",
+   "Tuca d'el Cabo de la Vaca O.",
+   "Tuca del Cap de la Vaca Oest",
+   "Cap Dera Baquo Occidental"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570467"
+  },
+  "wikidata": "Q17584186"
+ },
+ {
+  "id": "cap-du-seil-de-la-baque-oriental",
+  "nom": "Cap du Seil de la Baque oriental",
+  "altitude": 3103,
+  "latitude": 42.693036,
+  "longitude": 0.4928785,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 040",
+  "altitudeCarte": 3104,
+  "autresNoms": [
+   "Cap dera Baquo Oriental",
+   "Tuca del Sellán de la Vaca",
+   "Tuca d'el Sellán de la Vaca",
+   "Cap Dera Baquo Oriental"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256549"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-du-seil-de-la-baque",
+  "nom": "Pic du Seil de la Baque",
+  "altitude": 3110,
+  "latitude": 42.6923462,
+  "longitude": 0.4962553,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 088",
+  "altitudeCarte": 3108,
+  "autresNoms": [
+   "Gran Pico del Seil dera Baquo",
+   "Tuca de'l Sellàn de la Vaca",
+   "Pico Sellam de la Baca"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570452"
+  },
+  "wikidata": "Q17584221"
+ },
+ {
+  "id": "petit-pic-du-portillon-d-oo",
+  "nom": "Petit Pic du Portillon d'Oô",
+  "altitude": 3000,
+  "latitude": 42.6928076,
+  "longitude": 0.5026976,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 041",
+  "altitudeCarte": 3000,
+  "autresNoms": [
+   "Pequeño Pico del Portillón",
+   "Pequeño Pico Portillón"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256547"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-du-portillon-d-oo",
+  "nom": "Pic du Portillon d'Oô",
+  "altitude": 3050,
+  "latitude": 42.6927035,
+  "longitude": 0.5073666,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 089",
+  "altitudeCarte": 3050,
+  "autresNoms": [
+   "Pico del Portillón de Oô",
+   "Pico Ollivier",
+   "Tuca d'el Portillón d'O",
+   "Tuca d'el Portillón d'el Molsero",
+   "Pico Portillón de Oô"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256546"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "hito-occidental-du-perdiguere",
+  "nom": "Hito occidental du Perdiguère",
+  "altitude": 3176,
+  "latitude": 42.6913811,
+  "longitude": 0.51529,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 042",
+  "altitudeCarte": 3176,
+  "autresNoms": [
+   "Hito W de Perdiguero",
+   "Tuca del Molsero",
+   "Tuca d'el Molsero",
+   "Hito Occidental del Perdiguero",
+   "Hito Occidental Perdiguère"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2294126949"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-perdiguere",
+  "nom": "Pic Perdiguère",
+  "altitude": 3222,
+  "latitude": 42.6919482,
+  "longitude": 0.5188552,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 090",
+  "altitudeCarte": 3222,
+  "autresNoms": [
+   "Pico de Perdiguero",
+   "Tuca de'l Perdiguero",
+   "Pico Perdiguero"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/8280351615"
+  },
+  "wikidata": "Q2746833"
+ },
+ {
+  "id": "hito-oriental-du-perdiguere",
+  "nom": "Hito oriental du Perdiguère",
+  "altitude": 3170,
+  "latitude": 42.6909214,
+  "longitude": 0.5220792,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 043",
+  "altitudeCarte": 3171,
+  "autresNoms": [
+   "Hito E de Perdiguero",
+   "Fita d'el Perdiguero",
+   "Hito Oriental del Perdiguero",
+   "Hito Oriental du Perdiguère"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2634949996"
+  },
+  "wikidata": "Q11922139"
+ },
+ {
+  "id": "grand-quayrat",
+  "nom": "Grand Quayrat",
+  "altitude": 3060,
+  "latitude": 42.7133834,
+  "longitude": 0.5150965,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 091",
+  "altitudeCarte": 3060,
+  "autresNoms": [
+   "Gran Quayrat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570462"
+  },
+  "wikidata": "Q2717767"
+ },
+ {
+  "id": "pic-lezat",
+  "nom": "Pic Lézat",
+  "altitude": 3107,
+  "latitude": 42.7073572,
+  "longitude": 0.516697,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 092",
+  "altitudeCarte": 3101,
+  "autresNoms": [
+   "Pico Lézat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570487"
+  },
+  "wikidata": "Q3382314"
+ },
+ {
+  "id": "aiguille-superieure-de-lezat",
+  "nom": "Aiguille supérieure de Lézat",
+  "altitude": 3069,
+  "latitude": 42.7062007,
+  "longitude": 0.518787,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 044",
+  "altitudeCarte": 3069,
+  "autresNoms": [
+   "Aguja Superior de Lézat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256543"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-centrale-nord-ouest-de-lezat",
+  "nom": "Aiguille centrale nord-ouest de Lézat",
+  "altitude": 3058,
+  "latitude": 42.7058207,
+  "longitude": 0.5192036,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 045",
+  "altitudeCarte": 3058,
+  "autresNoms": [
+   "Aguja Central NW de Lézat",
+   "Aiguille centrale NO Lézat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256542"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-centrale-sud-est-de-lezat",
+  "nom": "Aiguille centrale sud-est de Lézat",
+  "altitude": 3037,
+  "latitude": 42.7054724,
+  "longitude": 0.5198332,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 046",
+  "altitudeCarte": 3037,
+  "autresNoms": [
+   "Aguja Central SE de Lézat",
+   "Aiguille centrale SE de Lézat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256541"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-inferieure-de-lezat",
+  "nom": "Aiguille inférieure de Lézat",
+  "altitude": 3023,
+  "latitude": 42.7050096,
+  "longitude": 0.5203008,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 047",
+  "altitudeCarte": 3023,
+  "autresNoms": [
+   "Aguja Inferior de Lézat"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256540"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-lacq",
+  "nom": "Pointe Lacq",
+  "altitude": 3010,
+  "latitude": 42.7039186,
+  "longitude": 0.5234295,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 048",
+  "altitudeCarte": 3010,
+  "autresNoms": [
+   "Punta Lacq"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256539"
+  },
+  "wikidata": "Q11943912"
+ },
+ {
+  "id": "pointe-mamy",
+  "nom": "Pointe Mamy",
+  "altitude": 3048,
+  "latitude": 42.7030128,
+  "longitude": 0.5252877,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 049",
+  "altitudeCarte": 3048,
+  "autresNoms": [
+   "Punta Mamy"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/10089409665"
+  },
+  "wikidata": "Q11943913"
+ },
+ {
+  "id": "pic-occidental-des-crabioules",
+  "nom": "Pic occidental des Crabioules",
+  "altitude": 3106,
+  "latitude": 42.7026745,
+  "longitude": 0.5266251,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 093",
+  "altitudeCarte": 3102,
+  "autresNoms": [
+   "Pico Occidental de Crabioules",
+   "Tuca de l'Estraperlo",
+   "Crabioles Occidental",
+   "Crabioules Occidental",
+   "Crabieues"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6790492466"
+  },
+  "wikidata": "Q11915991"
+ },
+ {
+  "id": "pic-oriental-des-crabioules",
+  "nom": "Pic oriental des Crabioules",
+  "altitude": 3116,
+  "latitude": 42.7026531,
+  "longitude": 0.5299847,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 094",
+  "altitudeCarte": 3107,
+  "autresNoms": [
+   "Pico Oriental de Crabioules",
+   "Pic des Crabioules",
+   "Pico de Crabioules Oriental",
+   "Tuca de Crabioles",
+   "Es Crabieues"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1089570448"
+  },
+  "wikidata": "Q3382419"
+ },
+ {
+  "id": "aiguille-de-literole",
+  "nom": "Aiguille de Litérole",
+  "altitude": 3028,
+  "latitude": 42.7004867,
+  "longitude": 0.526188,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 050",
+  "altitudeCarte": 3035,
+  "autresNoms": [
+   "Aguja de Lliterola",
+   "Aguja Lliterola",
+   "Agulla de Lliterola"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/7183756565"
+  },
+  "wikidata": "Q17584206"
+ },
+ {
+  "id": "pointe-de-literole",
+  "nom": "Pointe de Litérole",
+  "altitude": 3132,
+  "latitude": 42.6988654,
+  "longitude": 0.5228297,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 095",
+  "altitudeCarte": 3133,
+  "autresNoms": [
+   "Punta de Lliterola",
+   "Tuca de Lliterola"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1060153613"
+  },
+  "wikidata": "Q3393625"
+ },
+ {
+  "id": "pic-royo",
+  "nom": "Pic Royo",
+  "altitude": 3121,
+  "latitude": 42.6976332,
+  "longitude": 0.5208907,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 096",
+  "altitudeCarte": 3122,
+  "autresNoms": [
+   "Pico Royo",
+   "Tuca Roya de Lliterola"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1060153574"
+  },
+  "wikidata": "Q3382386"
+ },
+ {
+  "id": "tuca-de-lliterola",
+  "nom": "Tuca de Lliterola",
+  "altitude": 3095,
+  "latitude": 42.695402,
+  "longitude": 0.5211923,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 051",
+  "altitudeCarte": 3097,
+  "autresNoms": [
+   "Tuca d'el Paso d'Alto de Lliterola"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250019942"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-jean-garnier",
+  "nom": "Aiguille Jean Garnier",
+  "altitude": 3025,
+  "latitude": 42.701251,
+  "longitude": 0.5330515,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 052",
+  "altitudeCarte": 3025,
+  "autresNoms": [
+   "Aguja Jean Garnier"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003256545"
+  },
+  "wikidata": "Q11904363"
+ },
+ {
+  "id": "tusse-de-remune",
+  "nom": "Tusse de Remuñe",
+  "altitude": 3041,
+  "latitude": 42.6997746,
+  "longitude": 0.5356424,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 053",
+  "altitudeCarte": 3041,
+  "autresNoms": [
+   "Tuca d'el Cabo d'els Arenals"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2294147403"
+  },
+  "wikidata": "Q17584225"
+ },
+ {
+  "id": "pic-rabada",
+  "nom": "Pic Rabadá",
+  "altitude": 3045,
+  "latitude": 42.700052,
+  "longitude": 0.5367927,
+  "departement": "Huesca / Haute-Garonne",
+  "departements": [
+   "Huesca",
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 054",
+  "altitudeCarte": 3045,
+  "autresNoms": [
+   "Pico Rabadá",
+   "Tuca de Rabadá"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2294147390"
+  },
+  "wikidata": "Q11941440"
+ },
+ {
+  "id": "pic-navarro",
+  "nom": "Pic Navarro",
+  "altitude": 3043,
+  "latitude": 42.7002331,
+  "longitude": 0.5396271,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "secondaire",
+  "reference": "secondaire 055",
+  "altitudeCarte": 3039,
+  "autresNoms": [
+   "Pico Navarro",
+   "Tuca de Navarro"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6875982172"
+  },
+  "wikidata": "Q18005120"
+ },
+ {
+  "id": "pic-de-maupas",
+  "nom": "Pic de Maupas",
+  "altitude": 3109,
+  "latitude": 42.701356,
+  "longitude": 0.5455527,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 097",
+  "altitudeCarte": 3109,
+  "autresNoms": [
+   "Pico de Maupas",
+   "Pico de Maupás",
+   "Tuca de Malpás"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/988137873"
+  },
+  "wikidata": "Q3382382"
+ },
+ {
+  "id": "pic-de-boum",
+  "nom": "Pic de Boum",
+  "altitude": 3006,
+  "latitude": 42.6993707,
+  "longitude": 0.5575771,
+  "departement": "Haute-Garonne / Huesca",
+  "departements": [
+   "Haute-Garonne",
+   "Huesca"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Clarabide - Perdiguère - Boum",
+  "categorie": "principal",
+  "reference": "principal 098",
+  "altitudeCarte": 3006,
+  "autresNoms": [
+   "Pico de Boum",
+   "Tuca d'el Bom"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5155428041"
+  },
+  "wikidata": "Q17588351"
+ },
+ {
+  "id": "gendarme-d-alba",
+  "nom": "Gendarme d'Alba",
+  "altitude": 3054,
+  "latitude": 42.6556001,
+  "longitude": 0.6186632,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 056",
+  "altitudeCarte": 3054,
+  "autresNoms": [
+   "Gendarme de Alba",
+   "Aguja de Alba"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/10090048941"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-d-alba",
+  "nom": "Pic d'Alba",
+  "altitude": 3118,
+  "latitude": 42.6556735,
+  "longitude": 0.6209677,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 099",
+  "altitudeCarte": 3112,
+  "autresNoms": [
+   "Pico de Alba",
+   "Tuca d'Alba",
+   "Pico del Alba",
+   "Pic d'Albe"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2411007271"
+  },
+  "wikidata": "Q17584177"
+ },
+ {
+  "id": "dent-d-alba",
+  "nom": "Dent d'Alba",
+  "altitude": 3136,
+  "latitude": 42.6539813,
+  "longitude": 0.6244318,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 100",
+  "altitudeCarte": 3121,
+  "autresNoms": [
+   "Diente de Alba",
+   "Dien d'Alba",
+   "Dent d'Albe"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3208807850"
+  },
+  "wikidata": "Q11916901"
+ },
+ {
+  "id": "muela-de-alba",
+  "nom": "Muela de Alba",
+  "altitude": 3118,
+  "latitude": 42.6536537,
+  "longitude": 0.625245,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 057",
+  "altitudeCarte": 3118,
+  "autresNoms": [
+   "Quixal d'Alba"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3208807851"
+  },
+  "wikidata": "Q17584209"
+ },
+ {
+  "id": "pointe-delmas",
+  "nom": "Pointe Delmás",
+  "altitude": 3170,
+  "latitude": 42.6539008,
+  "longitude": 0.6284564,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 058",
+  "altitudeCarte": 3163,
+  "autresNoms": [
+   "Punta Delmás"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250023594"
+  },
+  "wikidata": "Q11943910"
+ },
+ {
+  "id": "pic-mir",
+  "nom": "Pic Mir",
+  "altitude": 3185,
+  "latitude": 42.6531147,
+  "longitude": 0.628693,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 101",
+  "altitudeCarte": 3187,
+  "autresNoms": [
+   "Tercer Pico Occidental de la Maladeta",
+   "Pico Mir",
+   "Tuca de Mur"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473141"
+  },
+  "wikidata": "Q11951567"
+ },
+ {
+  "id": "pic-sayo",
+  "nom": "Pic Sayó",
+  "altitude": 3220,
+  "latitude": 42.6517457,
+  "longitude": 0.6296264,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 102",
+  "altitudeCarte": 3215,
+  "autresNoms": [
+   "Segundo Pico Occidental de la Maladeta",
+   "Pico Sayó",
+   "Tuca de Sayó"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250021817"
+  },
+  "wikidata": "Q17584220"
+ },
+ {
+  "id": "pic-le-bondidier",
+  "nom": "Pic Le Bondidier",
+  "altitude": 3185,
+  "latitude": 42.6480865,
+  "longitude": 0.6274156,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 103",
+  "altitudeCarte": 3153,
+  "autresNoms": [
+   "Pico Le Bondidier",
+   "Tuca d'el Morro de Cregüeña S"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250032653"
+  },
+  "wikidata": "Q17584204"
+ },
+ {
+  "id": "pic-cordier",
+  "nom": "Pic Cordier",
+  "altitude": 3254,
+  "latitude": 42.6492081,
+  "longitude": 0.6334432,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 104",
+  "altitudeCarte": 3266,
+  "autresNoms": [
+   "Primer Pico Occidental de la Maladeta",
+   "Pico Cordier",
+   "Tuca d'el Cabo de la Tartera"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3208885324"
+  },
+  "wikidata": "Q11942729"
+ },
+ {
+  "id": "pic-du-col-de-la-rimaya",
+  "nom": "Pic du Col de la Rimaya",
+  "altitude": 3265,
+  "latitude": 42.6477308,
+  "longitude": 0.6369312,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 059",
+  "altitudeCarte": 3261,
+  "autresNoms": [
+   "Pico del Collado de la Rimaya",
+   "Pico Collado de la Rimaya",
+   "Tuca d'el Cuello de la Rimalla",
+   "Tuca del Cuello de la Rimalla"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473139"
+  },
+  "wikidata": "Q11941551"
+ },
+ {
+  "id": "pic-de-la-maladeta",
+  "nom": "Pic de la Maladeta",
+  "altitude": 3308,
+  "latitude": 42.6464323,
+  "longitude": 0.6402759,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 105",
+  "altitudeCarte": 3312,
+  "autresNoms": [
+   "Pico de la Maladeta",
+   "Tuca de la Maladeta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/623866300"
+  },
+  "wikidata": "Q1510073"
+ },
+ {
+  "id": "pic-abadias",
+  "nom": "Pic Abadías",
+  "altitude": 3279,
+  "latitude": 42.6431951,
+  "longitude": 0.6384666,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 060",
+  "altitudeCarte": 3272,
+  "autresNoms": [
+   "Pico Abadías",
+   "Tuca d'Abadías",
+   "Roca de Cregüeña",
+   "Pic Abadias"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250037829"
+  },
+  "wikidata": "Q17584169"
+ },
+ {
+  "id": "gendarme-schmidt-endell",
+  "nom": "Gendarme Schmidt-Endell",
+  "altitude": 3335,
+  "latitude": 42.6398847,
+  "longitude": 0.6409541,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 061",
+  "altitudeCarte": 3335,
+  "autresNoms": [
+   "Aguja Schmidt-Endell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/7797043599"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-maudit",
+  "nom": "Pic Maudit",
+  "altitude": 3350,
+  "latitude": 42.639574,
+  "longitude": 0.641336,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 106",
+  "altitudeCarte": 3354,
+  "autresNoms": [
+   "Pico Maldito",
+   "Pic Maleïto"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/255545541"
+  },
+  "wikidata": "Q3110793"
+ },
+ {
+  "id": "aiguille-haurillon",
+  "nom": "Aiguille Haurillon",
+  "altitude": 3075,
+  "latitude": 42.6351901,
+  "longitude": 0.6370246,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 062",
+  "altitudeCarte": 3073,
+  "autresNoms": [
+   "Aguja Haurillon",
+   "Aguja Haurillón",
+   "Agulla d'Haurillon"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473135"
+  },
+  "wikidata": "Q17584174"
+ },
+ {
+  "id": "aiguille-de-creguena",
+  "nom": "Aiguille de Cregüeña",
+  "altitude": 3043,
+  "latitude": 42.6346691,
+  "longitude": 0.6357372,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 063",
+  "altitudeCarte": 3041,
+  "autresNoms": [
+   "Aguja de Cregüeña",
+   "Agulla de Juncadella"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473134"
+  },
+  "wikidata": "Q11904355"
+ },
+ {
+  "id": "aiguille-juncadella",
+  "nom": "Aiguille Juncadella",
+  "altitude": 3021,
+  "latitude": 42.6336309,
+  "longitude": 0.6333055,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 064",
+  "altitudeCarte": 3022,
+  "autresNoms": [
+   "Aguja Juncadella",
+   "Tucón de la Crencha de Cregüeña"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473133"
+  },
+  "wikidata": "Q11904365"
+ },
+ {
+  "id": "pic-d-araguells",
+  "nom": "Pic d'Aragüells",
+  "altitude": 3037,
+  "latitude": 42.6313761,
+  "longitude": 0.6278267,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 107",
+  "altitudeCarte": 3048,
+  "autresNoms": [
+   "Pico de Aragüells",
+   "Pico Aragüells",
+   "Tuca de la Collada de Cregüeña"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/626949784"
+  },
+  "wikidata": "Q17584178"
+ },
+ {
+  "id": "pointe-d-astorg",
+  "nom": "Pointe d'Astorg",
+  "altitude": 3355,
+  "latitude": 42.6394682,
+  "longitude": 0.6426351,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 108",
+  "altitudeCarte": 3354,
+  "autresNoms": [
+   "Punta d'Astorg",
+   "Punta de Astorg"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250020206"
+  },
+  "wikidata": "Q11943924"
+ },
+ {
+  "id": "pic-du-milieu",
+  "nom": "Pic du Milieu",
+  "altitude": 3346,
+  "latitude": 42.6386072,
+  "longitude": 0.6451899,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 109",
+  "altitudeCarte": 3349,
+  "autresNoms": [
+   "Pico del Medio",
+   "Tuca d'el Mich"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250020531"
+  },
+  "wikidata": "Q11941553"
+ },
+ {
+  "id": "pic-de-coronas",
+  "nom": "Pic de Coronas",
+  "altitude": 3293,
+  "latitude": 42.6371502,
+  "longitude": 0.6493722,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 110",
+  "altitudeCarte": 3297,
+  "autresNoms": [
+   "Pico de Coronas",
+   "Tuca de Corones"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/623866271"
+  },
+  "wikidata": "Q11941468"
+ },
+ {
+  "id": "tuca-du-col-de-coronas",
+  "nom": "Tuca du Col de Coronas",
+  "altitude": 3286,
+  "latitude": 42.6359083,
+  "longitude": 0.6509936,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 065",
+  "altitudeCarte": 3286,
+  "autresNoms": [
+   "Tuca del Collado de Coronas",
+   "Tuca de la Collada de Corones",
+   "Tuc del Collado de Coronas"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473132"
+  },
+  "wikidata": "Q11953351"
+ },
+ {
+  "id": "pointe-oliveras-arenas",
+  "nom": "Pointe Oliveras-Arenas",
+  "altitude": 3298,
+  "latitude": 42.6337629,
+  "longitude": 0.6545126,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 066",
+  "altitudeCarte": 3302,
+  "autresNoms": [
+   "Punta Oliveras-Arenas",
+   "Tuqueta de la Crus"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/2933054393"
+  },
+  "wikidata": "Q17584212"
+ },
+ {
+  "id": "aneto",
+  "nom": "Aneto",
+  "altitude": 3404,
+  "latitude": 42.6311462,
+  "longitude": 0.6566507,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 111",
+  "altitudeCarte": 3404,
+  "autresNoms": [
+   "Pico de Aneto",
+   "Pic de la Maleïda",
+   "Tuca d'Aneto",
+   "Maladeta de Corones",
+   "Maleïda",
+   "Pico Aneto",
+   "Pic d'Anéto"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4252339778"
+  },
+  "wikidata": "Q208081"
+ },
+ {
+  "id": "aiguille-daviu",
+  "nom": "Aiguille Daviu",
+  "altitude": 3350,
+  "latitude": 42.6304122,
+  "longitude": 0.655618,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 067",
+  "altitudeCarte": 3350,
+  "autresNoms": [
+   "Aguja Daviu"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473130"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-escudier",
+  "nom": "Aiguille Escudier",
+  "altitude": 3315,
+  "latitude": 42.6302501,
+  "longitude": 0.6547218,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 068",
+  "altitudeCarte": 3340,
+  "autresNoms": [
+   "Aguja Escudier"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473129"
+  },
+  "wikidata": "Q17584171"
+ },
+ {
+  "id": "aiguille-franqueville",
+  "nom": "Aiguille Franqueville",
+  "altitude": 3065,
+  "latitude": 42.6251144,
+  "longitude": 0.6468218,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 069",
+  "altitudeCarte": 3061,
+  "autresNoms": [
+   "Aguja Franqueville",
+   "Agulla de Franqueville"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473128"
+  },
+  "wikidata": "Q11904360"
+ },
+ {
+  "id": "aiguille-tchihatcheff",
+  "nom": "Aiguille Tchihatcheff",
+  "altitude": 3052,
+  "latitude": 42.624652,
+  "longitude": 0.6448567,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 070",
+  "altitudeCarte": 3052,
+  "autresNoms": [
+   "Aguja Tchihatcheff",
+   "Forqueta de Llosás",
+   "Agulla de Tchihatcheff"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473127"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-argarot",
+  "nom": "Aiguille Argarot",
+  "altitude": 3035,
+  "latitude": 42.6242901,
+  "longitude": 0.6448056,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 071",
+  "altitudeCarte": 3036,
+  "autresNoms": [
+   "Aguja Argarot",
+   "Agulla d'Argarot"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473126"
+  },
+  "wikidata": "Q11904351"
+ },
+ {
+  "id": "epaule-de-l-aneto",
+  "nom": "Épaule de l'Aneto",
+  "altitude": 3350,
+  "latitude": 42.6293104,
+  "longitude": 0.6596985,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 112",
+  "altitudeCarte": 3345,
+  "autresNoms": [
+   "Espalda de Aneto",
+   "Cap de los 5 Hermanos Cadier",
+   "Esquena de l'Aneto",
+   "Epaule de Aneto"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473125"
+  },
+  "wikidata": "Q17584188"
+ },
+ {
+  "id": "pointe-de-la-breche-des-tempetes",
+  "nom": "Pointe de la Brèche des Tempêtes",
+  "altitude": 3274,
+  "latitude": 42.6272543,
+  "longitude": 0.6615774,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 072",
+  "altitudeCarte": 3272,
+  "autresNoms": [
+   "Punta de la Brecha de Tempestades",
+   "Tuca de la Brecha de Tempestats"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1241886631"
+  },
+  "wikidata": "Q17584183"
+ },
+ {
+  "id": "pic-des-tempetes",
+  "nom": "Pic des Tempêtes",
+  "altitude": 3290,
+  "latitude": 42.6261131,
+  "longitude": 0.6627674,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 113",
+  "altitudeCarte": 3289,
+  "autresNoms": [
+   "Pico de Tempestades",
+   "Tuca de Tempestats",
+   "Tuca Gran de Llosás"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/255545807"
+  },
+  "wikidata": "Q11941512"
+ },
+ {
+  "id": "forca-estasen",
+  "nom": "Forca Estasen",
+  "altitude": 3028,
+  "latitude": 42.62547,
+  "longitude": 0.6722557,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 073",
+  "altitudeCarte": 3045,
+  "autresNoms": [
+   "Forca d'Estasen"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003473123"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "tour-de-salenques",
+  "nom": "Tour de Salenques",
+  "altitude": 3111,
+  "latitude": 42.6256095,
+  "longitude": 0.6705106,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 074",
+  "altitudeCarte": 3111,
+  "autresNoms": [
+   "Gendarme-Torre de Salenques",
+   "Torre d'Ixalenques",
+   "Torre de Salenques"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/10821777526"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "premier-ressaut-de-salenques",
+  "nom": "Premier ressaut de Salenques",
+  "altitude": 3127,
+  "latitude": 42.6253317,
+  "longitude": 0.6685005,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 075",
+  "altitudeCarte": 3132,
+  "autresNoms": [
+   "Primer Resalte de Salenques",
+   "Agulla d'Ixalenques"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/10821759993"
+  },
+  "wikidata": "Q11942730"
+ },
+ {
+  "id": "second-ressaut-de-salenques",
+  "nom": "Second ressaut de Salenques",
+  "altitude": 3148,
+  "latitude": 42.6253584,
+  "longitude": 0.6674406,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 076",
+  "altitudeCarte": 3148,
+  "autresNoms": [
+   "Segundo Resalte de Salenques"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/13269758410"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-margalide",
+  "nom": "Pic Margalide",
+  "altitude": 3241,
+  "latitude": 42.6244528,
+  "longitude": 0.6659243,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 114",
+  "altitudeCarte": 3251,
+  "autresNoms": [
+   "Pico Margalide",
+   "Tuca d'el Cabo de Barrancs",
+   "Tuca del Cap de Barrancs",
+   "Margalida"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/255545818"
+  },
+  "wikidata": "Q11941434"
+ },
+ {
+  "id": "pointe-de-la-breche-russell",
+  "nom": "Pointe de la Brèche Russell",
+  "altitude": 3192,
+  "latitude": 42.6216887,
+  "longitude": 0.6675911,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 077",
+  "altitudeCarte": 3197,
+  "autresNoms": [
+   "Punta de la Brecha Russell",
+   "Cap de la Vall",
+   "Punta de la Brecha de Russell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003470419"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pic-russell",
+  "nom": "Pic Russell",
+  "altitude": 3207,
+  "latitude": 42.6185204,
+  "longitude": 0.6705522,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 115",
+  "altitudeCarte": 3205,
+  "autresNoms": [
+   "Pico Russell",
+   "Tuca d'el Cap de la Vall",
+   "Pic de Russell",
+   "Pico de Russell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/626949753"
+  },
+  "wikidata": "Q3102596"
+ },
+ {
+  "id": "antecime-sud-est-du-russell",
+  "nom": "Antécime sud-est du Russell",
+  "altitude": 3205,
+  "latitude": 42.6174057,
+  "longitude": 0.6719174,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 078",
+  "altitudeCarte": 3206,
+  "autresNoms": [
+   "Antecima SE de Russell",
+   "Antecime SE de Russell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003470418"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "aiguille-sud-du-russell",
+  "nom": "Aiguille sud du Russell",
+  "altitude": 3146,
+  "latitude": 42.6160365,
+  "longitude": 0.6724256,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 079",
+  "altitudeCarte": 3146,
+  "autresNoms": [
+   "Aguja S Russell",
+   "Aguja Sur Rusell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/6535636066"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "pointe-orientale-du-russell",
+  "nom": "Pointe orientale du Russell",
+  "altitude": 3034,
+  "latitude": 42.6165797,
+  "longitude": 0.6770269,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 080",
+  "altitudeCarte": 3051,
+  "autresNoms": [
+   "Punta Oriental de Russell",
+   "Cap de la Tartereta",
+   "Punta Russell Oriental",
+   "Pointe orientale de Russell"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5003470416"
+  },
+  "wikidata": "Q11943922"
+ },
+ {
+  "id": "aiguille-sud-ouest-du-russell",
+  "nom": "Aiguille sud-ouest du Russell",
+  "altitude": 3029,
+  "latitude": 42.6169465,
+  "longitude": 0.6676464,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "secondaire",
+  "reference": "secondaire 081",
+  "altitudeCarte": 3034,
+  "autresNoms": [
+   "Aguja SW de Russell",
+   "Agulla de la Solaneta"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/10819411215"
+  },
+  "wikidata": "Q17584176"
+ },
+ {
+  "id": "tuca-de-las-culebras",
+  "nom": "Tuca de las Culebras",
+  "altitude": 3062,
+  "latitude": 42.5939764,
+  "longitude": 0.6514085,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 116",
+  "altitudeCarte": 3053,
+  "autresNoms": [
+   "Tuca de Culebres"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3429961790"
+  },
+  "wikidata": "Q11953344"
+ },
+ {
+  "id": "pic-de-vallibierna",
+  "nom": "Pic de Vallibierna",
+  "altitude": 3067,
+  "latitude": 42.5940416,
+  "longitude": 0.6530895,
+  "departement": "Huesca",
+  "departements": [
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 117",
+  "altitudeCarte": 3059,
+  "autresNoms": [
+   "Pico de Vallibierna",
+   "Tuca de Vallibierna",
+   "Roca Bllanca"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1250040083"
+  },
+  "wikidata": "Q3100806"
+ },
+ {
+  "id": "tuc-de-molieres-mulleres",
+  "nom": "Tuc de Molières (Mulleres)",
+  "altitude": 3010,
+  "latitude": 42.6294706,
+  "longitude": 0.6985652,
+  "departement": "Lérida / Huesca",
+  "departements": [
+   "Lérida",
+   "Huesca"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Maladeta - Aneto",
+  "categorie": "principal",
+  "reference": "principal 118",
+  "altitudeCarte": 3010,
+  "autresNoms": [
+   "Tuc de Mulleres",
+   "Pic de Molières",
+   "Tuc de Molières",
+   "Tuca de Mulleres",
+   "Cap de Mulleres"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/255545933"
+  },
+  "wikidata": "Q6743484"
+ },
+ {
+  "id": "besiberri-nord",
+  "nom": "Besiberri nord",
+  "altitude": 3014,
+  "latitude": 42.605262,
+  "longitude": 0.8263044,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 119",
+  "altitudeCarte": 3008,
+  "autresNoms": [
+   "Besiberri N",
+   "Besiberri Nord"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/575756036"
+  },
+  "wikidata": "Q4896265"
+ },
+ {
+  "id": "besiberri-del-mig-nord-simo",
+  "nom": "Besiberri del Mig nord (Simó)",
+  "altitude": 3002,
+  "latitude": 42.6006235,
+  "longitude": 0.8256757,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 120",
+  "altitudeCarte": 2996,
+  "autresNoms": [
+   "Besiberri del Mig N",
+   "Pico Simó"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/5001911313"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "besiberri-del-mig-sud-jolis",
+  "nom": "Besiberri del Mig sud (Jolis)",
+  "altitude": 3003,
+  "latitude": 42.5998934,
+  "longitude": 0.8249398,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 121",
+  "altitudeCarte": 2995,
+  "autresNoms": [
+   "Besiberri del Mig S",
+   "Pico Jolis",
+   "Pic Jolís",
+   "Besiberri del Mig"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/575756029"
+  },
+  "wikidata": "Q4896263"
+ },
+ {
+  "id": "besiberri-sud",
+  "nom": "Besiberri sud",
+  "altitude": 3030,
+  "latitude": 42.5938062,
+  "longitude": 0.8259905,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 122",
+  "altitudeCarte": 3023,
+  "autresNoms": [
+   "Besiberri S",
+   "Besiberri Sud"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/575756027"
+  },
+  "wikidata": "Q8531381"
+ },
+ {
+  "id": "pico-de-comaloforno",
+  "nom": "Pico de Comaloforno",
+  "altitude": 3033,
+  "latitude": 42.5913788,
+  "longitude": 0.827831,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 123",
+  "altitudeCarte": 3029,
+  "autresNoms": [
+   "Pic de Comaloforno"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/26862732"
+  },
+  "wikidata": "Q2984642"
+ },
+ {
+  "id": "pointe-celestin-passet",
+  "nom": "Pointe Célestin Passet",
+  "altitude": 3003,
+  "latitude": 42.589379,
+  "longitude": 0.8271458,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 124",
+  "altitudeCarte": 2998,
+  "autresNoms": [
+   "Pico Célestin Passet",
+   "Punta de Passet"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3706616071"
+  },
+  "wikidata": "Q17482929"
+ },
+ {
+  "id": "punta-alta-de-comalesbienes",
+  "nom": "Punta Alta de Comalesbienes",
+  "altitude": 3014,
+  "latitude": 42.5857601,
+  "longitude": 0.8803745,
+  "departement": "Lérida",
+  "departements": [
+   "Lérida"
+  ],
+  "pays": [
+   "Espagne"
+  ],
+  "massif": "Besiberris",
+  "categorie": "principal",
+  "reference": "principal 125",
+  "altitudeCarte": 3014,
+  "autresNoms": [],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/3707866584"
+  },
+  "wikidata": "Q7260504"
+ },
+ {
+  "id": "pic-de-sotllo-port-de-sullo",
+  "nom": "Pic de Sotllo (Port de Sullo)",
+  "altitude": 3072,
+  "latitude": 42.668714,
+  "longitude": 1.3874615,
+  "departement": "Ariège / Lérida",
+  "departements": [
+   "Ariège",
+   "Lérida"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "principal",
+  "reference": "principal 126",
+  "altitudeCarte": 3072,
+  "autresNoms": [
+   "Pico de Sotllo",
+   "Pic de Sotllo",
+   "Pic du Port de Sullo"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/45194103"
+  },
+  "wikidata": "Q3087278"
+ },
+ {
+  "id": "pic-du-montcalm",
+  "nom": "Pic du Montcalm",
+  "altitude": 3077,
+  "latitude": 42.671885,
+  "longitude": 1.4059884,
+  "departement": "Ariège",
+  "departements": [
+   "Ariège"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "principal",
+  "reference": "principal 127",
+  "altitudeCarte": 3077,
+  "autresNoms": [
+   "Montcalm"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/445583481"
+  },
+  "wikidata": "Q1479975"
+ },
+ {
+  "id": "pic-verdaguer",
+  "nom": "Pic Verdaguer",
+  "altitude": 3131,
+  "latitude": 42.6680459,
+  "longitude": 1.3968487,
+  "departement": "Ariège / Lérida",
+  "departements": [
+   "Ariège",
+   "Lérida"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "principal",
+  "reference": "principal 128",
+  "altitudeCarte": 3129,
+  "autresNoms": [
+   "Pico Verdaguer",
+   "Pic de Verdaguer"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/4358885290"
+  },
+  "wikidata": "Q7190457"
+ },
+ {
+  "id": "pique-d-estats",
+  "nom": "Pique d'Estats",
+  "altitude": 3143,
+  "latitude": 42.666952,
+  "longitude": 1.3978986,
+  "departement": "Ariège / Lérida",
+  "departements": [
+   "Ariège",
+   "Lérida"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "principal",
+  "reference": "principal 129",
+  "altitudeCarte": 3143,
+  "autresNoms": [
+   "Pica d' Estats",
+   "Pui de Sotllo",
+   "Pica d'Estats"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/26864258"
+  },
+  "wikidata": "Q1537733"
+ },
+ {
+  "id": "pointe-gabarro",
+  "nom": "Pointe Gabarró",
+  "altitude": 3115,
+  "latitude": 42.6654709,
+  "longitude": 1.3998801,
+  "departement": "Ariège / Lérida",
+  "departements": [
+   "Ariège",
+   "Lérida"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "secondaire",
+  "reference": "secondaire 082",
+  "altitudeCarte": 3115,
+  "autresNoms": [
+   "Punta Gabarró",
+   "Pointe Gabarro",
+   "Punta de Gabarró"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/1868861762"
+  },
+  "wikidata": "Q7260524"
+ },
+ {
+  "id": "rodo-de-canalbona",
+  "nom": "Rodó de Canalbona",
+  "altitude": 3004,
+  "latitude": 42.6625418,
+  "longitude": 1.4017216,
+  "departement": "Ariège / Lérida",
+  "departements": [
+   "Ariège",
+   "Lérida"
+  ],
+  "pays": [
+   "France",
+   "Espagne"
+  ],
+  "massif": "Estats - Montcalm",
+  "categorie": "secondaire",
+  "reference": "secondaire 083",
+  "altitudeCarte": 3004,
+  "autresNoms": [
+   "Pic Rodó de Canalbona"
+  ],
+  "source": {
+   "altitude": "Liste UIAA (Buyse, Los tresmiles del Pirineo, 3e éd., 1993)",
+   "position": "https://www.openstreetmap.org/node/45193909"
+  },
+  "wikidata": "Q7357513"
+ },
+ {
+  "id": "bugarach",
+  "nom": "Bugarach",
+  "altitude": 1231,
+  "latitude": 42.8637712,
+  "longitude": 2.3791036,
+  "departement": "Aude",
+  "departements": [
+   "Aude"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Corbières",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 1231,
+  "autresNoms": [
+   "Pech de Bugarach"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864194",
+   "position": "https://www.openstreetmap.org/node/26864194"
+  },
+  "wikidata": "Q73420"
+ },
+ {
+  "id": "carlit",
+  "nom": "Carlit",
+  "altitude": 2921,
+  "latitude": 42.569841,
+  "longitude": 1.932093,
+  "departement": "Pyrénées-Orientales",
+  "departements": [
+   "Pyrénées-Orientales"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif du Carlit",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2921,
+  "autresNoms": [
+   "Pic Carlit",
+   "Mont Carlit"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864229",
+   "position": "https://www.openstreetmap.org/node/26864229"
+  },
+  "wikidata": "Q2476121"
+ },
+ {
+  "id": "pic-d-anie",
+  "nom": "Pic d'Anie",
+  "altitude": 2504,
+  "latitude": 42.9442932,
+  "longitude": -0.7206725,
+  "departement": "Pyrénées-Atlantiques",
+  "departements": [
+   "Pyrénées-Atlantiques"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Larra - Belagua",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2504,
+  "autresNoms": [
+   "Auñamendi",
+   "Pic d'Ania"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864230",
+   "position": "https://www.openstreetmap.org/node/26864230"
+  },
+  "wikidata": "Q2030914"
+ },
+ {
+  "id": "pic-de-cagire",
+  "nom": "Pic de Cagire",
+  "altitude": 1912,
+  "latitude": 42.9465968,
+  "longitude": 0.7658842,
+  "departement": "Haute-Garonne",
+  "departements": [
+   "Haute-Garonne"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif du Cagire",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 1912,
+  "autresNoms": [],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864232",
+   "position": "https://www.openstreetmap.org/node/26864232"
+  },
+  "wikidata": "Q3382354"
+ },
+ {
+  "id": "pic-du-midi-d-ossau",
+  "nom": "Pic du Midi d'Ossau",
+  "altitude": 2884,
+  "latitude": 42.8430012,
+  "longitude": -0.4380593,
+  "departement": "Pyrénées-Atlantiques",
+  "departements": [
+   "Pyrénées-Atlantiques"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif de l'Ossau",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2884,
+  "autresNoms": [
+   "Grand Pic;Pointe d'Espagne"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864244",
+   "position": "https://www.openstreetmap.org/node/26864244"
+  },
+  "wikidata": "Q73077"
+ },
+ {
+  "id": "pic-du-midi-de-bigorre",
+  "nom": "Pic du Midi de Bigorre",
+  "altitude": 2877,
+  "latitude": 42.9367764,
+  "longitude": 0.1416107,
+  "departement": "Hautes-Pyrénées",
+  "departements": [
+   "Hautes-Pyrénées"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif du Pic du Midi de Bigorre",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2877,
+  "autresNoms": [],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/26864245",
+   "position": "https://www.openstreetmap.org/node/26864245"
+  },
+  "wikidata": "Q1139060"
+ },
+ {
+  "id": "canigou",
+  "nom": "Canigou",
+  "altitude": 2784,
+  "latitude": 42.5189047,
+  "longitude": 2.4565596,
+  "departement": "Pyrénées-Orientales",
+  "departements": [
+   "Pyrénées-Orientales"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif du Canigou",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2785,
+  "autresNoms": [
+   "Pic du Canigou",
+   "Pic del Canigó"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/35308286",
+   "position": "https://www.openstreetmap.org/node/35308286"
+  },
+  "wikidata": null
+ },
+ {
+  "id": "mont-valier",
+  "nom": "Mont Valier",
+  "altitude": 2838,
+  "latitude": 42.7978573,
+  "longitude": 1.0857291,
+  "departement": "Ariège",
+  "departements": [
+   "Ariège"
+  ],
+  "pays": [
+   "France"
+  ],
+  "massif": "Massif du Mont Valier",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2838,
+  "autresNoms": [],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/986027125",
+   "position": "https://www.openstreetmap.org/node/986027125"
+  },
+  "wikidata": "Q2420742"
+ },
+ {
+  "id": "puigmal",
+  "nom": "Puigmal",
+  "altitude": 2910,
+  "latitude": 42.3832668,
+  "longitude": 2.1167923,
+  "departement": "Gérone / Pyrénées-Orientales",
+  "departements": [
+   "Gérone",
+   "Pyrénées-Orientales"
+  ],
+  "pays": [
+   "Espagne",
+   "France"
+  ],
+  "massif": "Massif du Puigmal",
+  "categorie": "emblématique",
+  "reference": null,
+  "altitudeCarte": 2910,
+  "autresNoms": [
+   "Puigmal d'Err",
+   "Puigmal d'Er"
+  ],
+  "source": {
+   "altitude": "https://www.openstreetmap.org/node/11646994234",
+   "position": "https://www.openstreetmap.org/node/11646994234"
+  },
+  "wikidata": "Q17477"
+ }
+]

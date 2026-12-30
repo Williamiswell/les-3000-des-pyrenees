@@ -1,0 +1,285 @@
+[
+ {
+  "id": "2026-10-31-canigou-27e2",
+  "nom": "Canigou",
+  "activite": "rando",
+  "date": "2026-10-31T06:16:37.000Z",
+  "sommets": [
+   "canigou"
+  ],
+  "recit": "",
+  "stats": {
+   "distance": 30042,
+   "dplus": 1879,
+   "dmoins": 1965,
+   "altMax": 2783,
+   "altMin": 1127,
+   "dureeTotale": 29247,
+   "dureeMouvement": 24211,
+   "debut": "2026-10-31T06:16:37.000Z",
+   "boucle": false
+  },
+  "photos": [
+   {
+    "id": "016f904006",
+    "legende": "",
+    "lat": 42.519023,
+    "lon": 2.456713,
+    "placement": "heure",
+    "date": "2026-10-31T09:37:49.000Z"
+   },
+   {
+    "id": "0482a3b64a",
+    "legende": "",
+    "lat": 42.519055,
+    "lon": 2.456612,
+    "placement": "heure",
+    "date": "2026-10-31T09:40:13.000Z"
+   },
+   {
+    "id": "33eaca7804",
+    "legende": "",
+    "lat": 42.519053,
+    "lon": 2.456603,
+    "placement": "heure",
+    "date": "2026-10-31T09:44:34.000Z"
+   },
+   {
+    "id": "919628c6d8",
+    "legende": "",
+    "lat": 42.518981,
+    "lon": 2.456584,
+    "placement": "heure",
+    "date": "2026-10-31T09:47:48.000Z"
+   },
+   {
+    "id": "3be6e982f7",
+    "legende": "",
+    "lat": 42.51897,
+    "lon": 2.456582,
+    "placement": "heure",
+    "date": "2026-10-31T09:48:03.000Z"
+   }
+  ],
+  "meteo": {
+   "source": "Open-Meteo, prévisions historiques",
+   "releve": "2026-12-29",
+   "lieux": [
+    {
+     "nom": "Départ",
+     "altitude": 1212,
+     "passage": "2026-10-31T06:16:37.000Z",
+     "heures": [
+      {
+       "t": "2026-10-31T06:00:00Z",
+       "temperature": 5.2,
+       "ressenti": 1.2,
+       "vent": 5.8,
+       "rafales": 10.1,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T07:00:00Z",
+       "temperature": 5.6,
+       "ressenti": 2.1,
+       "vent": 4.9,
+       "rafales": 6.5,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T08:00:00Z",
+       "temperature": 6.6,
+       "ressenti": 3.1,
+       "vent": 4.6,
+       "rafales": 5,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T09:00:00Z",
+       "temperature": 8.4,
+       "ressenti": 5.9,
+       "vent": 2.6,
+       "rafales": 4.7,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T10:00:00Z",
+       "temperature": 9.9,
+       "ressenti": 7.4,
+       "vent": 0,
+       "rafales": 5.4,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T11:00:00Z",
+       "temperature": 10.8,
+       "ressenti": 8.1,
+       "vent": 2.9,
+       "rafales": 13,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T12:00:00Z",
+       "temperature": 11.4,
+       "ressenti": 8.9,
+       "vent": 4.3,
+       "rafales": 14.4,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T13:00:00Z",
+       "temperature": 11.7,
+       "ressenti": 8.9,
+       "vent": 6.5,
+       "rafales": 16.2,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T14:00:00Z",
+       "temperature": 11.3,
+       "ressenti": 9.2,
+       "vent": 5.2,
+       "rafales": 15.5,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T15:00:00Z",
+       "temperature": 10.6,
+       "ressenti": 9.1,
+       "vent": 4.2,
+       "rafales": 12.2,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 5
+      }
+     ]
+    },
+    {
+     "nom": "Point le plus haut",
+     "altitude": 2783,
+     "passage": "2026-10-31T09:45:18.000Z",
+     "heures": [
+      {
+       "t": "2026-10-31T06:00:00Z",
+       "temperature": -2.6,
+       "ressenti": -5.8,
+       "vent": 4,
+       "rafales": 9.4,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T07:00:00Z",
+       "temperature": -2.3,
+       "ressenti": -5.7,
+       "vent": 3,
+       "rafales": 10.1,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T08:00:00Z",
+       "temperature": -0.5,
+       "ressenti": -4.5,
+       "vent": 2.6,
+       "rafales": 14.8,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T09:00:00Z",
+       "temperature": 0.8,
+       "ressenti": -3.8,
+       "vent": 1.8,
+       "rafales": 10.1,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T10:00:00Z",
+       "temperature": 1.2,
+       "ressenti": -3.1,
+       "vent": 2.4,
+       "rafales": 10.1,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T11:00:00Z",
+       "temperature": 1.8,
+       "ressenti": -2.7,
+       "vent": 3.1,
+       "rafales": 14.8,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T12:00:00Z",
+       "temperature": 2.2,
+       "ressenti": -3,
+       "vent": 4.8,
+       "rafales": 15.8,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 14
+      },
+      {
+       "t": "2026-10-31T13:00:00Z",
+       "temperature": 2.3,
+       "ressenti": -2.9,
+       "vent": 7.8,
+       "rafales": 16.9,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T14:00:00Z",
+       "temperature": 1.6,
+       "ressenti": -3.2,
+       "vent": 6.6,
+       "rafales": 19.8,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 0
+      },
+      {
+       "t": "2026-10-31T15:00:00Z",
+       "temperature": 0.4,
+       "ressenti": -3.9,
+       "vent": 9.2,
+       "rafales": 21.2,
+       "pluie": 0,
+       "neige": 0,
+       "nuages": 43
+      }
+     ]
+    }
+   ]
+  }
+ }
+]
